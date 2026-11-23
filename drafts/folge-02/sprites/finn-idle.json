@@ -1,0 +1,16 @@
+{
+  "id": "cmwennqry013g14g7wefr5j1l",
+  "kind": "idle",
+  "name": "idle",
+  "characterId": "cmwenhzcn001s9d76laqdvp4y",
+  "sourceVideoId": "cmwenlk4u007a9e54xrt82ra5",
+  "status": "succeeded",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 25,
+  "columns": 5,
+  "loopStart": null,
+  "loopEnd": null,
+  "speedMultiplier": 1,
+  "createdAt": "2026-11-13T07:28:30.287Z"
+}

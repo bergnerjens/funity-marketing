@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #14100e;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .feat-shot {
+      position: absolute;
+      left: 80px;
+      top: 90px;
+      width: 1120px;
+      height: 900px;
+      object-fit: cover;
+      object-position: top left;
+      border-radius: 16px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+      background: #1a120f;
+    }
+    .feat-panel {
+      position: absolute;
+      right: 90px;
+      top: 280px;
+      width: 560px;
+    }
+    .feat-kicker {
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #f2994a;
+      margin-bottom: 18px;
+    }
+    .feat-title {
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+    }
+    .feat-line {
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .feat-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="feature-beat"
+    data-width="1920"
+    data-height="1080"
+    data-duration="3.4"
+    data-layout-allow-overflow
+  >
+    <img
+      id="feat-shot"
+      class="clip feat-shot"
+      src="assets/images/admin-dashboard.png"
+      data-var-src="featShot"
+      data-start="0"
+      data-duration="3.4"
+      data-track-index="0"
+      alt=""
+    />
+    <div id="feat-panel" class="clip feat-panel" data-start="0" data-duration="3.4" data-track-index="1">
+      <div class="feat-inner" id="feat-copy">
+        <div class="feat-kicker" data-var-text="featKicker">Modul</div>
+        <div class="feat-title" data-var-text="featTitle">Titel</div>
+        <div class="feat-line" data-var-text="featLine">Nutzenzeile</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#feat-shot", { opacity: 0, scale: 1.06, transformOrigin: "left center" });
+    tl.to("#feat-shot", { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 0.05);
+    tl.fromTo(
+      "#feat-copy",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" },
+      0.35,
+    );
+    window.__timelines["feature-beat"] = tl;
+  </script>
+</template>

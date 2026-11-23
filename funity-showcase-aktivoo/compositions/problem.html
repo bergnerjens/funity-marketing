@@ -1,0 +1,142 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #120e0c;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .prob-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 20% 30%, rgba(242, 153, 74, 0.12), transparent 55%),
+        linear-gradient(180deg, #1a120f 0%, #0c0908 100%);
+    }
+    .prob-kicker {
+      position: absolute;
+      left: 140px;
+      top: 160px;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .prob-title {
+      position: absolute;
+      left: 140px;
+      top: 220px;
+      width: 1100px;
+      font-weight: 800;
+      font-size: 64px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+    .prob-cards {
+      position: absolute;
+      left: 140px;
+      top: 480px;
+      display: flex;
+      gap: 28px;
+    }
+    .prob-card {
+      width: 520px;
+      padding: 36px 34px;
+      border-radius: 18px;
+      background: rgba(247, 241, 232, 0.06);
+      border: 1px solid rgba(247, 241, 232, 0.12);
+    }
+    .prob-card h3 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .prob-card p {
+      font-size: 24px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.78);
+      font-weight: 500;
+    }
+    .prob-punch {
+      position: absolute;
+      left: 140px;
+      bottom: 120px;
+      width: 1600px;
+      font-size: 36px;
+      font-weight: 700;
+      color: rgba(247, 241, 232, 0.92);
+    }
+    .prob-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="problem"
+    data-width="1920"
+    data-height="1080"
+    data-duration="5"
+    data-layout-allow-overflow
+  >
+    <div id="prob-wash" class="clip prob-wash" data-start="0" data-duration="5" data-track-index="0"></div>
+    <div id="prob-kicker" class="clip prob-kicker" data-start="0" data-duration="5" data-track-index="1">
+      <div class="prob-inner" id="prob-kicker-inner">Das Problem</div>
+    </div>
+    <div
+      id="prob-title"
+      class="clip prob-title"
+      data-start="0"
+      data-duration="5"
+      data-track-index="1"
+      data-layout-allow-caption-zone
+    >
+      <div class="prob-inner" id="prob-title-inner">
+        Vereinsalltag in Tabellen,<br />Mails und Messenger.
+      </div>
+    </div>
+    <div id="prob-cards" class="clip prob-cards" data-start="0" data-duration="5" data-track-index="2">
+      <div class="prob-card">
+        <div class="prob-inner" id="prob-card-a">
+          <h3>Verstreute Daten</h3>
+          <p>Mitglieder, Trainings, Events und Kasse liegen an unterschiedlichen Orten.</p>
+        </div>
+      </div>
+      <div class="prob-card">
+        <div class="prob-inner" id="prob-card-b">
+          <h3>Unklare Rollen</h3>
+          <p>Wer darf freigeben? Wer sieht SEPA? Freigaben bleiben im Chat stecken.</p>
+        </div>
+      </div>
+      <div class="prob-card">
+        <div class="prob-inner" id="prob-card-c">
+          <h3>Weniger Vereinsleben</h3>
+          <p>Verwaltung frisst Zeit, die eigentlich dem Training und den Mitgliedern gehört.</p>
+        </div>
+      </div>
+    </div>
+    <div
+      id="prob-punch"
+      class="clip prob-punch"
+      data-start="0"
+      data-duration="5"
+      data-track-index="3"
+      data-layout-allow-caption-zone
+    >
+      <div class="prob-inner" id="prob-punch-inner">Medienbrüche statt Überblick.</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#prob-kicker-inner", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.15);
+    tl.fromTo("#prob-title-inner", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.35);
+    tl.fromTo("#prob-card-a", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.1);
+    tl.fromTo("#prob-card-b", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.45);
+    tl.fromTo("#prob-card-c", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.8);
+    tl.fromTo("#prob-punch-inner", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 3.2);
+    window.__timelines["problem"] = tl;
+  </script>
+</template>

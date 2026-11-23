@@ -1,0 +1,16 @@
+{
+  "id": "cmweo2nio00tj8k4il36bya4j",
+  "kind": "custom",
+  "name": "Idle 3D",
+  "characterId": "cmwenhzcn001s9d76laqdvp4y",
+  "sourceVideoId": "cmweo1tz401a214g7butch9sl",
+  "status": "succeeded",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 25,
+  "columns": 5,
+  "loopStart": null,
+  "loopEnd": null,
+  "speedMultiplier": 1,
+  "createdAt": "2026-11-13T07:40:05.904Z"
+}

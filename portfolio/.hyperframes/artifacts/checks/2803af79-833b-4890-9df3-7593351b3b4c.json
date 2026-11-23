@@ -1,0 +1,634 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 7 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/portfolio/compositions/case-aktivoo.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/portfolio/compositions/case-pcube.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/portfolio/compositions/case-stavrakis.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/portfolio/compositions/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/portfolio/compositions/hook.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 1,
+    "findings": [
+      {
+        "selector": "#csh-accessible",
+        "dataAttributes": {},
+        "sourceFile": "compositions/code-slice-hero/code-slice-hero.html",
+        "bbox": {
+          "x": 0,
+          "y": 656,
+          "width": 122.67,
+          "height": 36
+        },
+        "time": 1.889,
+        "rect": {
+          "left": 0,
+          "top": 656,
+          "right": 122.67,
+          "bottom": 692,
+          "width": 122.67,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "FUNITY",
+        "message": "<h1> \"FUNITY\" is outside the safe area: Instagram Reels (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.889,
+        "lastSeen": 5.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.889,
+          5.667
+        ]
+      },
+      {
+        "selector": "#aktivoo-title-inner",
+        "dataAttributes": {
+          "data-var-text": "aktivooTitle"
+        },
+        "sourceFile": "compositions/case-aktivoo.html",
+        "bbox": {
+          "x": 120,
+          "y": 1224,
+          "width": 185.88,
+          "height": 71
+        },
+        "time": 13.222,
+        "rect": {
+          "left": 120,
+          "top": 1224,
+          "right": 305.88,
+          "bottom": 1295,
+          "width": 185.88,
+          "height": 71
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "aktivoo",
+        "message": "<div> \"aktivoo\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.222,
+        "lastSeen": 17,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13.222,
+          17
+        ]
+      },
+      {
+        "selector": "#aktivoo-line-inner",
+        "dataAttributes": {
+          "data-var-text": "aktivooLine"
+        },
+        "sourceFile": "compositions/case-aktivoo.html",
+        "bbox": {
+          "x": 120,
+          "y": 1420,
+          "width": 806.44,
+          "height": 81.59
+        },
+        "time": 13.222,
+        "rect": {
+          "left": 120,
+          "top": 1420,
+          "right": 926.44,
+          "bottom": 1501.59,
+          "width": 806.44,
+          "height": 81.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Mitglieder, Kurse, Events und Finanzen — ein Sys",
+        "message": "<div> \"Mitglieder, Kurse, Events und Finanzen — ein Sys\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.222,
+        "lastSeen": 17,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13.222,
+          17
+        ]
+      },
+      {
+        "selector": "#pcube-title-inner",
+        "dataAttributes": {
+          "data-var-text": "pcubeTitle"
+        },
+        "sourceFile": "compositions/case-pcube.html",
+        "bbox": {
+          "x": 120,
+          "y": 1224,
+          "width": 175.8,
+          "height": 71
+        },
+        "time": 20.778,
+        "rect": {
+          "left": 120,
+          "top": 1224,
+          "right": 295.8,
+          "bottom": 1295,
+          "width": 175.8,
+          "height": 71
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "p-cube",
+        "message": "<div> \"p-cube\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.778,
+        "lastSeen": 20.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.778
+        ]
+      },
+      {
+        "selector": "#pcube-line-inner",
+        "dataAttributes": {
+          "data-var-text": "pcubeLine"
+        },
+        "sourceFile": "compositions/case-pcube.html",
+        "bbox": {
+          "x": 120,
+          "y": 1420,
+          "width": 799.72,
+          "height": 81.59
+        },
+        "time": 20.778,
+        "rect": {
+          "left": 120,
+          "top": 1420,
+          "right": 919.72,
+          "bottom": 1501.59,
+          "width": 799.72,
+          "height": 81.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Equipment, Räume und Dokumente als ein Modell — ",
+        "message": "<div> \"Equipment, Räume und Dokumente als ein Modell — \" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 20.778,
+        "lastSeen": 20.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          20.778
+        ]
+      },
+      {
+        "selector": "#stav-title-inner",
+        "dataAttributes": {
+          "data-var-text": "stavTitle"
+        },
+        "sourceFile": "compositions/case-stavrakis.html",
+        "bbox": {
+          "x": 120,
+          "y": 1225,
+          "width": 466.08,
+          "height": 66
+        },
+        "time": 28.333,
+        "rect": {
+          "left": 120,
+          "top": 1225,
+          "right": 586.08,
+          "bottom": 1291,
+          "width": 466.08,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Stavrakis Aesthetics",
+        "message": "<div> \"Stavrakis Aesthetics\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.333,
+        "lastSeen": 28.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.333
+        ]
+      },
+      {
+        "selector": "#stav-line-inner",
+        "dataAttributes": {
+          "data-var-text": "stavLine"
+        },
+        "sourceFile": "compositions/case-stavrakis.html",
+        "bbox": {
+          "x": 120,
+          "y": 1420,
+          "width": 832.27,
+          "height": 81.59
+        },
+        "time": 28.333,
+        "rect": {
+          "left": 120,
+          "top": 1420,
+          "right": 952.27,
+          "bottom": 1501.59,
+          "width": 832.27,
+          "height": 81.59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Klarer Praxis-Auftritt — digitaler Erstkontakt m",
+        "message": "<div> \"Klarer Praxis-Auftritt — digitaler Erstkontakt m\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 28.333,
+        "lastSeen": 28.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          28.333
+        ]
+      },
+      {
+        "selector": "#cta-note-inner",
+        "dataAttributes": {
+          "data-var-text": "ctaNote"
+        },
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 279.14,
+          "y": 1321,
+          "width": 521.7,
+          "height": 35
+        },
+        "time": 32.111,
+        "rect": {
+          "left": 279.14,
+          "top": 1321,
+          "right": 800.84,
+          "bottom": 1356,
+          "width": 521.7,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Digitalisierungspartner für KMU in Bayern",
+        "message": "<div> \"Digitalisierungspartner für KMU in Bayern\" is outside the safe area: Instagram Reels (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 32.111,
+        "lastSeen": 32.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          32.111
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "info",
+        "time": 24.556,
+        "selector": "#case-stavrakis > div:nth-of-type(1)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {
+          "data-hf-inner-root": "true",
+          "data-hf-authored-id": "root",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-layout-allow-overflow": ""
+        },
+        "sourceFile": "compositions/case-stavrakis.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 24.556,
+        "lastSeen": 24.556,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.556
+        ]
+      }
+    ],
+    "duration": 34,
+    "samples": [
+      1.889,
+      5.667,
+      9.444,
+      13.222,
+      17,
+      20.778,
+      24.556,
+      28.333,
+      32.111
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.9:1; WCAG AA requires 3:1.",
+        "text": "funity.io",
+        "fg": "rgb(242,153,74)",
+        "bg": "rgb(242,236,227)",
+        "ratio": 1.9,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(190,120,58)",
+        "large": true,
+        "selector": "#cta-url-inner",
+        "dataAttributes": {
+          "data-var-text": "ctaUrl"
+        },
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 120,
+          "y": 1180,
+          "width": 840,
+          "height": 66
+        },
+        "time": 32.111,
+        "times": [
+          32.111
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.889,
+      9.444,
+      17,
+      24.556,
+      32.111
+    ],
+    "checked": 9,
+    "passed": 8
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.00 s (3.88–7.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 3.875,
+        "seconds": 4,
+        "floorSeconds": 3,
+        "until": 7.875
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Sport & Vereine\" renders at 26 px for 5.50 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Sport & Vereine",
+        "selector": "#aktivoo-label-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/case-aktivoo.html",
+        "bbox": {
+          "x": 120,
+          "y": 1182.44,
+          "width": 260.38,
+          "height": 33
+        },
+        "time": 12.5,
+        "times": [
+          12.5
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 5.5,
+        "elements": [
+          {
+            "selector": "#aktivoo-label-inner",
+            "text": "Sport & Vereine",
+            "fontPx": 26,
+            "time": 12.5,
+            "seconds": 5.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"GMP & Facility\" renders at 26 px for 5.63 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "GMP & Facility",
+        "selector": "#pcube-label-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/case-pcube.html",
+        "bbox": {
+          "x": 120,
+          "y": 1185.06,
+          "width": 234.78,
+          "height": 33
+        },
+        "time": 18.625,
+        "times": [
+          18.625
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 5.625,
+        "elements": [
+          {
+            "selector": "#pcube-label-inner",
+            "text": "GMP & Facility",
+            "fontPx": 26,
+            "time": 18.625,
+            "seconds": 5.625
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Praxis & Erstkontakt\" renders at 26 px for 5.25 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Praxis & Erstkontakt",
+        "selector": "#stav-label-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/case-stavrakis.html",
+        "bbox": {
+          "x": 120,
+          "y": 1186.28,
+          "width": 356.19,
+          "height": 33
+        },
+        "time": 24.75,
+        "times": [
+          24.75
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 5.25,
+        "elements": [
+          {
+            "selector": "#stav-label-inner",
+            "text": "Praxis & Erstkontakt",
+            "fontPx": 26,
+            "time": 24.75,
+            "seconds": 5.25
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 272
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,1343 @@
+{
+  "version": 1,
+  "historyId": "4cebeab5-da6b-4d3d-9ced-12f3096a375b",
+  "currentRevision": "77eda3a9-0df9-4763-8ad8-d294bfc01e6f",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/fonts/Manrope-Medium.ttf": {
+      "hash": "a25ddf572687145fc42befcefca8e6461f2d668650a481da95c1e43908bb8305",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/a2/a25ddf572687145fc42befcefca8e6461f2d668650a481da95c1e43908bb8305"
+    },
+    "assets/fonts/Outfit-Bold.ttf": {
+      "hash": "0a994493364592a741aa6c86a33e2827671b092722fb3c3365043ea1708659fe",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/0a/0a994493364592a741aa6c86a33e2827671b092722fb3c3365043ea1708659fe"
+    },
+    "assets/images/funity-logo.png": {
+      "hash": "42c6bed9ff847da978dc03bce0c346a7a82f3b7b3ed188d1b603566057c55fdb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/42/42c6bed9ff847da978dc03bce0c346a7a82f3b7b3ed188d1b603566057c55fdb"
+    },
+    "compositions/schluss.html": {
+      "hash": "aec28fc81e8532efe96ba1760db9b7a8f873a4abaf6a6d5e9989590673e19559",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ae/aec28fc81e8532efe96ba1760db9b7a8f873a4abaf6a6d5e9989590673e19559"
+    },
+    "compositions/wand.html": {
+      "hash": "123a41d3266933b3c46e702ed880939fbf4358fbf4e3c192819dc81b10a61c63",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/12/123a41d3266933b3c46e702ed880939fbf4358fbf4e3c192819dc81b10a61c63"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/35/35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "4a4ada9d2f7000cdb10c6b4880a3b274cea4ebf322f5e1e4ac151f82a936a0bb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4a/4a4ada9d2f7000cdb10c6b4880a3b274cea4ebf322f5e1e4ac151f82a936a0bb"
+    },
+    "meta.json": {
+      "hash": "d0b6c82805d3e361d535a9b14e2c87ab44f7eff4c46d86fd263a0aa061858ed3",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/d0/d0b6c82805d3e361d535a9b14e2c87ab44f7eff4c46d86fd263a0aa061858ed3"
+    },
+    "package.json": {
+      "hash": "3a991f2da66b2088f809edce4921ed3bd52427b19d3f3504fc1f2413c2bcfc23",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/3a/3a991f2da66b2088f809edce4921ed3bd52427b19d3f3504fc1f2413c2bcfc23"
+    },
+    "assets/audio/outro_musicgen.wav": {
+      "hash": "c7392c9ffc6364b11dd986c3bcd2d78ccd4dcb0532611967900e5e6f4b6873bf",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/c7/c7392c9ffc6364b11dd986c3bcd2d78ccd4dcb0532611967900e5e6f4b6873bf"
+    },
+    "assets/images/office.png": {
+      "hash": "ccc47c7fe8b88d447d2b64682997edaa63bd69aed96e3581232fdfbc315183fb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/cc/ccc47c7fe8b88d447d2b64682997edaa63bd69aed96e3581232fdfbc315183fb"
+    },
+    "REVIEW.md": {
+      "hash": "b9026801c5a5833dfae12d1869e49597e0654b28a8f22f2bf8e4728f720db222",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/b9/b9026801c5a5833dfae12d1869e49597e0654b28a8f22f2bf8e4728f720db222"
+    },
+    "lib/three.module.js": {
+      "hash": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ce/ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    "lib/three/addons/loaders/GLTFLoader.js": {
+      "hash": "05c81a9b8713dbcbd6c45718dc731baac56377c705a08dee0e683ef47061f385",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/05/05c81a9b8713dbcbd6c45718dc731baac56377c705a08dee0e683ef47061f385"
+    },
+    "lib/three/addons/utils/BufferGeometryUtils.js": {
+      "hash": "bae5aed08deded8ab666e40aaa2506c3397239df755cd6fc76f77a066373777c",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ba/bae5aed08deded8ab666e40aaa2506c3397239df755cd6fc76f77a066373777c"
+    },
+    "compositions/mittel-3d.html": {
+      "hash": "8a6058709584e91c2aac7c59e491c703341cc8ccf58c673c750e5f550798982f",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/8a/8a6058709584e91c2aac7c59e491c703341cc8ccf58c673c750e5f550798982f"
+    },
+    "assets/models/wilhelm-3d-meta.json": {
+      "hash": "bcff45aaf903f0c43d0daf30d91a82143ecdfb4931c482fe8c1af8d59df733fe",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/bc/bcff45aaf903f0c43d0daf30d91a82143ecdfb4931c482fe8c1af8d59df733fe"
+    },
+    "assets/models/wilhelm.glb": {
+      "hash": "31ade5444af2083e6b941e945e7434c1b22bc338dbbf6f1bb21058db715756bb",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/31/31ade5444af2083e6b941e945e7434c1b22bc338dbbf6f1bb21058db715756bb"
+    },
+    "assets/models/view-wilhelm.html": {
+      "hash": "c96da24349a26a8f6f63107c1f25c42092cd4882fceadce81d64fe7e31cd8da5",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/c9/c96da24349a26a8f6f63107c1f25c42092cd4882fceadce81d64fe7e31cd8da5"
+    },
+    "lib/three/addons/controls/OrbitControls.js": {
+      "hash": "58fcd554e85a717a09edda89314a6bab06d1792904e0e288966087f991bbcf77",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/58/58fcd554e85a717a09edda89314a6bab06d1792904e0e288966087f991bbcf77"
+    },
+    "assets/images/tex_blinds.png": {
+      "hash": "34f801c814faec290de32a8d8753a500f2ec8922cb594e91015f9cf7d1ad767c",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/34/34f801c814faec290de32a8d8753a500f2ec8922cb594e91015f9cf7d1ad767c"
+    },
+    "assets/images/tex_desk.png": {
+      "hash": "658a4e8ce65e4bce16c624c33411066ffe5867e5a2c923e3e7a4911f382fd5fd",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/65/658a4e8ce65e4bce16c624c33411066ffe5867e5a2c923e3e7a4911f382fd5fd"
+    },
+    "assets/images/tex_floor.png": {
+      "hash": "19fd9ef1f3de0046d1fb04f9ccd78043b1593135e0e3e3915996bf1c9c78e92f",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/19/19fd9ef1f3de0046d1fb04f9ccd78043b1593135e0e3e3915996bf1c9c78e92f"
+    },
+    "assets/images/tex_wood.png": {
+      "hash": "5dc2370d8c5e2b416dbf76af0b71142a6a5d7e8f4b5540c0a1b620c03a976160",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/5d/5dc2370d8c5e2b416dbf76af0b71142a6a5d7e8f4b5540c0a1b620c03a976160"
+    },
+    "assets/models/view-wilhelm-office.html": {
+      "hash": "1707ec1df2c693b98784913e57a86f124c5ff4fa72c8c72a899adb637e9b52d1",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/17/1707ec1df2c693b98784913e57a86f124c5ff4fa72c8c72a899adb637e9b52d1"
+    },
+    "assets/images/tex_blinds_panel.png": {
+      "hash": "64169d72ff7ac4f9aa24caac34a3996c0e8b8968cb63704a44ece92f1776007d",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/64/64169d72ff7ac4f9aa24caac34a3996c0e8b8968cb63704a44ece92f1776007d"
+    },
+    "assets/images/tex_desk_face.png": {
+      "hash": "1a36ed930b5834eb2db70973b48dcdcc7d17367298cb6fa38ec6be4ce170bda3",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/1a/1a36ed930b5834eb2db70973b48dcdcc7d17367298cb6fa38ec6be4ce170bda3"
+    },
+    "assets/images/tex_floor_wide.png": {
+      "hash": "f940f9bbe9da3a86d957d6309e03d23e480c1c5f996607ebf5c9f8576fd8d93f",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/f9/f940f9bbe9da3a86d957d6309e03d23e480c1c5f996607ebf5c9f8576fd8d93f"
+    },
+    "assets/images/tex_wood_wall.png": {
+      "hash": "b743baa9a941616b51db91dcbe650aad78f496a07c05b7903d6a606f49eb9532",
+      "content": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/b7/b743baa9a941616b51db91dcbe650aad78f496a07c05b7903d6a606f49eb9532"
+    }
+  },
+  "revisions": {
+    "0fe312e8-a6c0-4901-bd8b-b7e968c86e25": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439363585,
+      "endedAt": 1795439363588,
+      "files": {
+        "compositions/schluss.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/25/25698bba987ef8c494c00bbd4e17db55674932c56a3187768edcc9b4517e1a13",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4a/4a9a1db7dd99e90aeb7c16e0e2fc1055ee826203bf388e50b2a58aefebb015ee"
+        },
+        "compositions/wand.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/b9/b9d62bdf94413a4413f01dd4f5e3be22bf66e438391eb126f68c010f3b2c9cf7",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4f/4fe82ed07b30e605ba6f73179ccc83789bd8270637af17bd5f5110df56860ab2"
+        },
+        "index.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/cf/cf917826ed82cb93381180c2fb26ae4f4fd377d4a72a9f37f208dd0673cd59e9",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/aa/aa816d983e72381e44f1a81f25903a3605f299e0d7013f8854fa47ed13dfcacf"
+        }
+      }
+    },
+    "65376094-02ab-42d4-a685-3a423d505ad4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439440861,
+      "endedAt": 1795439440862,
+      "files": {
+        "compositions/wand.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4f/4fe82ed07b30e605ba6f73179ccc83789bd8270637af17bd5f5110df56860ab2",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/2d/2dca2d5595e2de13f17723458f846c8ba20f9d536dafdd7920c913f8e18bf3a1"
+        }
+      }
+    },
+    "823d995a-4343-4af5-bcf2-2491ec97ca95": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439520040,
+      "endedAt": 1795439520044,
+      "files": {
+        "compositions/schluss.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4a/4a9a1db7dd99e90aeb7c16e0e2fc1055ee826203bf388e50b2a58aefebb015ee",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ae/aec28fc81e8532efe96ba1760db9b7a8f873a4abaf6a6d5e9989590673e19559"
+        },
+        "compositions/wand.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/2d/2dca2d5595e2de13f17723458f846c8ba20f9d536dafdd7920c913f8e18bf3a1",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/12/123a41d3266933b3c46e702ed880939fbf4358fbf4e3c192819dc81b10a61c63"
+        }
+      }
+    },
+    "7a7b4cc0-ab31-44d2-9a31-5a137cf99ff1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439551700,
+      "endedAt": 1795439551700,
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/b9/b9026801c5a5833dfae12d1869e49597e0654b28a8f22f2bf8e4728f720db222"
+        }
+      }
+    },
+    "853e8914-ed8b-466f-b72e-f93d34b173a9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439939056,
+      "endedAt": 1795439941060,
+      "files": {
+        "lib/three.module.js": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ce/ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+        },
+        "lib/three/addons/loaders/GLTFLoader.js": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/45/45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+        }
+      }
+    },
+    "b6c521d3-e85b-4805-98e5-55414071227f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439945347,
+      "endedAt": 1795439947348,
+      "files": {
+        "lib/three/addons/loaders/GLTFLoader.js": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/45/45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/05/05c81a9b8713dbcbd6c45718dc731baac56377c705a08dee0e683ef47061f385"
+        },
+        "lib/three/addons/utils/BufferGeometryUtils.js": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/ba/bae5aed08deded8ab666e40aaa2506c3397239df755cd6fc76f77a066373777c"
+        }
+      }
+    },
+    "c95414aa-fe2a-43ca-aa6d-c2273824d67f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439963816,
+      "endedAt": 1795439965816,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/66/667d455f18339fe22d9a4ffa4fbda7e23fc3d6514dd67a01c84e3a00ac929cc0"
+        }
+      }
+    },
+    "f7262bb8-3365-476f-8295-bf6d1dd210c5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795439966087,
+      "endedAt": 1795439968087,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/aa/aa816d983e72381e44f1a81f25903a3605f299e0d7013f8854fa47ed13dfcacf",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/36/36fa5e43ed1c26c3753c60e5c23f67c92fce6f499ab4cc2d5973e3437aa8d7fa"
+        }
+      }
+    },
+    "44a9bb74-1f50-4318-893c-5b8810698341": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440226420,
+      "endedAt": 1795440228421,
+      "files": {
+        "assets/models/wilhelm-3d-meta.json": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/bc/bcff45aaf903f0c43d0daf30d91a82143ecdfb4931c482fe8c1af8d59df733fe"
+        },
+        "assets/models/wilhelm.glb": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/31/31ade5444af2083e6b941e945e7434c1b22bc338dbbf6f1bb21058db715756bb"
+        }
+      }
+    },
+    "f03387fe-7100-4a8b-90cf-96974ac60eb9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440529554,
+      "endedAt": 1795440531554,
+      "files": {
+        "assets/models/view-wilhelm.html": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/a3/a3760505aff5b6660c718e519537cfc77719e04b8a7d4c8d2440b594227dc104"
+        }
+      }
+    },
+    "4e3e84c8-be12-458a-90e8-c2e9876ae5a2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440540208,
+      "endedAt": 1795440542209,
+      "files": {
+        "assets/models/view-wilhelm.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/a3/a3760505aff5b6660c718e519537cfc77719e04b8a7d4c8d2440b594227dc104",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/c9/c96da24349a26a8f6f63107c1f25c42092cd4882fceadce81d64fe7e31cd8da5"
+        }
+      }
+    },
+    "2e76a600-b517-4e3e-bea9-b43fb3379296": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440546951,
+      "endedAt": 1795440548951,
+      "files": {
+        "lib/three/addons/controls/OrbitControls.js": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/58/58fcd554e85a717a09edda89314a6bab06d1792904e0e288966087f991bbcf77"
+        }
+      }
+    },
+    "8b02d312-1599-4202-8a50-19027c4f5da5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440840524,
+      "endedAt": 1795440842834,
+      "files": {
+        "assets/images/tex_blinds.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/34/34f801c814faec290de32a8d8753a500f2ec8922cb594e91015f9cf7d1ad767c"
+        },
+        "assets/images/tex_desk.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/65/658a4e8ce65e4bce16c624c33411066ffe5867e5a2c923e3e7a4911f382fd5fd"
+        },
+        "assets/images/tex_floor.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/19/19fd9ef1f3de0046d1fb04f9ccd78043b1593135e0e3e3915996bf1c9c78e92f"
+        },
+        "assets/images/tex_wood.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/5d/5dc2370d8c5e2b416dbf76af0b71142a6a5d7e8f4b5540c0a1b620c03a976160"
+        }
+      }
+    },
+    "3218021a-7e88-4aac-aa22-240969e52558": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440888176,
+      "endedAt": 1795440890176,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/66/667d455f18339fe22d9a4ffa4fbda7e23fc3d6514dd67a01c84e3a00ac929cc0",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/87/8793a1d12890686ad320a941906d917f15926a880849aeafb26c69ebc46bad29"
+        }
+      }
+    },
+    "cf261cd3-5985-463a-a617-0cfcbcc2ff9c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795440905256,
+      "endedAt": 1795440907258,
+      "files": {
+        "assets/models/view-wilhelm-office.html": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/9f/9f1e7b064dc3ce3e416878fbd46d0f52a75d2b769a739a0d2db4ac6230f2e8b3"
+        }
+      }
+    },
+    "47285e3a-f4e3-49ef-a861-1e25fb078884": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441023934,
+      "endedAt": 1795441026559,
+      "files": {
+        "assets/images/tex_blinds_panel.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/64/64169d72ff7ac4f9aa24caac34a3996c0e8b8968cb63704a44ece92f1776007d"
+        },
+        "assets/images/tex_desk_face.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/1a/1a36ed930b5834eb2db70973b48dcdcc7d17367298cb6fa38ec6be4ce170bda3"
+        },
+        "assets/images/tex_floor_wide.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/f9/f940f9bbe9da3a86d957d6309e03d23e480c1c5f996607ebf5c9f8576fd8d93f"
+        },
+        "assets/images/tex_wood_wall.png": {
+          "before": null,
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/b7/b743baa9a941616b51db91dcbe650aad78f496a07c05b7903d6a606f49eb9532"
+        }
+      }
+    },
+    "9199ee80-e4e9-4aae-9363-9356b0d43013": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441046561,
+      "endedAt": 1795441048562,
+      "files": {
+        "assets/models/view-wilhelm-office.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/9f/9f1e7b064dc3ce3e416878fbd46d0f52a75d2b769a739a0d2db4ac6230f2e8b3",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/17/1707ec1df2c693b98784913e57a86f124c5ff4fa72c8c72a899adb637e9b52d1"
+        }
+      }
+    },
+    "4af56e4d-4834-40d0-95e2-6a598bdef3c7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441057548,
+      "endedAt": 1795441059547,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/87/8793a1d12890686ad320a941906d917f15926a880849aeafb26c69ebc46bad29",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/15/157b8c8229f64aa44a5e4d7b0213a9030f86defcb345aa3f35c20620b0c95bd0"
+        }
+      }
+    },
+    "d61bb37b-173e-49de-a212-4c1694f850bc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441226074,
+      "endedAt": 1795441228074,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/15/157b8c8229f64aa44a5e4d7b0213a9030f86defcb345aa3f35c20620b0c95bd0",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/6b/6b9fc0b2172dcb66cbc62f2bc716db8f8ae85d957d31a648b0d318a63c18add2"
+        }
+      }
+    },
+    "b1f87ec8-4166-445d-9753-f48deacba35c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441230284,
+      "endedAt": 1795441232284,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/36/36fa5e43ed1c26c3753c60e5c23f67c92fce6f499ab4cc2d5973e3437aa8d7fa",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/4a/4a4ada9d2f7000cdb10c6b4880a3b274cea4ebf322f5e1e4ac151f82a936a0bb"
+        }
+      }
+    },
+    "60856ae0-70df-41b8-b77b-4eb0be07a0cf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441499100,
+      "endedAt": 1795441501101,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/6b/6b9fc0b2172dcb66cbc62f2bc716db8f8ae85d957d31a648b0d318a63c18add2",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/32/3226cd531362dba276acbadf39a460f2e68997789d7b68a702e320c9a80c7134"
+        }
+      }
+    },
+    "77eda3a9-0df9-4763-8ad8-d294bfc01e6f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795441507362,
+      "endedAt": 1795441509361,
+      "files": {
+        "compositions/mittel-3d.html": {
+          "before": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/32/3226cd531362dba276acbadf39a460f2e68997789d7b68a702e320c9a80c7134",
+          "after": "/home/gizmo/.cache/hyperframes/history/4cebeab5-da6b-4d3d-9ced-12f3096a375b/blobs/8a/8a6058709584e91c2aac7c59e491c703341cc8ccf58c673c750e5f550798982f"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "b1f87ec8-4166-445d-9753-f48deacba35c",
+      "id": "478609ec-8a28-4a00-90c1-2167e518d4f7"
+    },
+    "revisions": {
+      "0fe312e8-a6c0-4901-bd8b-b7e968c86e25": [
+        {
+          "id": "a25412c4-892c-406c-b5a3-f39b29e4deb3",
+          "scope": "project",
+          "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/a25412c4-892c-406c-b5a3-f39b29e4deb3.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795439365062,
+          "contentHash": "b1b11cbcc48323c9baaccff0753c95bc02f3cee488bc1e48c43ce473af3bc8e3",
+          "revision": "0fe312e8-a6c0-4901-bd8b-b7e968c86e25",
+          "inputFingerprint": "547245293d22969854033f1ed8e741aed6fbe20370d974d6fdd7096402c8d11d",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "65376094-02ab-42d4-a685-3a423d505ad4": [
+        {
+          "id": "334562e6-1426-423f-8706-6fb8e82f9167",
+          "scope": "project",
+          "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/334562e6-1426-423f-8706-6fb8e82f9167.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795439442533,
+          "contentHash": "4f0deea7375e8cc28861159b2c0978102542ca9a5c3b4c788e758e84b5516174",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "823d995a-4343-4af5-bcf2-2491ec97ca95": [
+        {
+          "id": "93b1c323-fb4b-45e2-a0ea-03cc89c8ce53",
+          "scope": "project",
+          "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/93b1c323-fb4b-45e2-a0ea-03cc89c8ce53.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795439521633,
+          "contentHash": "4f0deea7375e8cc28861159b2c0978102542ca9a5c3b4c788e758e84b5516174",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "44a9bb74-1f50-4318-893c-5b8810698341": [
+        {
+          "id": "90b17794-50fb-4766-96c4-46363ac06acf",
+          "scope": "project",
+          "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/90b17794-50fb-4766-96c4-46363ac06acf.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795440250103,
+          "contentHash": "b8beceeabb2c570886c132e517d18155d7734d998d21ddbbb98f2ebcca433525",
+          "revision": "44a9bb74-1f50-4318-893c-5b8810698341",
+          "inputFingerprint": "9665d9c59e7bc54f4c07eb08e47fe9d831f43cf06a2834c0f1c22c34585bf9f4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "b1f87ec8-4166-445d-9753-f48deacba35c": [
+        {
+          "id": "478609ec-8a28-4a00-90c1-2167e518d4f7",
+          "scope": "project",
+          "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/478609ec-8a28-4a00-90c1-2167e518d4f7.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "reels"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795441258049,
+          "contentHash": "5ed10af96d66ba99d321f82b54170c8923d3319318f3048bc65fd5ec3eea4c76",
+          "revision": "b1f87ec8-4166-445d-9753-f48deacba35c",
+          "inputFingerprint": "53fd07e01cdf24ba6fe0a6070f3cd02a16e8c16d0359c0b6b28d83ac5a5b77ea",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "4f9b502e-8934-4765-8f98-28770f852b64",
+        "scope": "project",
+        "report": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/checks/4f9b502e-8934-4765-8f98-28770f852b64.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "reels"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795439316372,
+        "contentHash": "87307855676bb5abe372cc84aa8a37528177e95f1923ac72167779ae8fd587e7",
+        "revision": null,
+        "inputFingerprint": "71eb0d645b5c05686e00b6a9779d6f7e13d512fd31f99117887ed3c58c20c9a6",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "cf261cd3-5985-463a-a617-0cfcbcc2ff9c",
+      "id": "34ed8585-51a0-40ff-a337-dbccd80fe643-3"
+    },
+    "revisions": {
+      "65376094-02ab-42d4-a685-3a423d505ad4": [
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-0",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/beat-01-at-0.3s.png",
+          "time": 0.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "wand"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "5393ee3cb342a340060b3c4f1269d1c859f61aedcedb717ccfff71e7547fe70d",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-1",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/beat-02-at-5.75s.png",
+          "time": 5.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "wand mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "bda45c3de6ef2064725b24493c6a2dfc4833a6963f3990d7b04ace5ef3781fc7",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-2",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/beat-03-at-11.8s.png",
+          "time": 11.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "schluss"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "982bb34c5e800ef9e2e07624db5ada928986fb8ed74089e0d43ddb09a87fba59",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-3",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/beat-04-at-12.75s.png",
+          "time": 12.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "beat",
+              "label": "schluss mid"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "2418f9240289a3d53fe633f1dd03e21a51d8ce9357c9114a08b0da605b63b813",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-4",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/seam-01-1-at-11.3s.png",
+          "time": 11.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut -0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "63bd3a865419b23dfff230671cb39ef10ab2c6a25fcc78c6df1cbbacfd3791ae",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-5",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/seam-01-2-at-11.4s.png",
+          "time": 11.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "-0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449942,
+          "contentHash": "0457efc375bc37901c55ae60f13803a29ed05d3e644bccb2ebd8d97480de89d4",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-6",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/seam-01-3-at-11.5s.png",
+          "time": 11.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "cut wand -> schluss"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449943,
+          "contentHash": "28863ed7d836eb77773425bd012a691ec8995ee6a3b9d6e5a1083677d4afd770",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-7",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/seam-01-4-at-11.6s.png",
+          "time": 11.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.1"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449943,
+          "contentHash": "28863ed7d836eb77773425bd012a691ec8995ee6a3b9d6e5a1083677d4afd770",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8ab61470-4992-41ec-b543-70df4ce61869-8",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/775a1d12-93c9-4c24-af60-dc86f933b814/seam-01-5-at-11.7s.png",
+          "time": 11.7,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "review": {
+              "role": "seam",
+              "label": "+0.2"
+            },
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439449943,
+          "contentHash": "0f94ba03685d962ecfd77c79f257e483aaa8dd08793e5aa6016267ac64aeb9e9",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-0",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481050,
+          "contentHash": "5393ee3cb342a340060b3c4f1269d1c859f61aedcedb717ccfff71e7547fe70d",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-1",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-01-at-4.2s.png",
+          "time": 4.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481051,
+          "contentHash": "2405f43faf8a73f189f49cf152bf2d221a08a0697dcd3a9da66c845723b9cc1f",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-2",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-02-at-8.4s.png",
+          "time": 8.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481051,
+          "contentHash": "a42cc750fb24cdb7095c630883c673444f853fbf0909b5b52d6149cb92579bce",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-3",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-03-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481051,
+          "contentHash": "98351fdd0edb68325d8fbf8232adc55a115ba6539198674026bc0c5063aa9115",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-4",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-04-at-11.2s.png",
+          "time": 11.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481051,
+          "contentHash": "98351fdd0edb68325d8fbf8232adc55a115ba6539198674026bc0c5063aa9115",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "936c0015-8fb1-4640-a020-d22a4610af03-5",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/5e9eb41d-7c1c-4f54-8df3-aaa0afd23fc9/frame-05-at-13.75s.png",
+          "time": 13.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439481051,
+          "contentHash": "2418f9240289a3d53fe633f1dd03e21a51d8ce9357c9114a08b0da605b63b813",
+          "revision": "65376094-02ab-42d4-a685-3a423d505ad4",
+          "inputFingerprint": "1bfdbf3352c66232d149657ccc45127375216da33a2508f1119651919bd4b98c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "823d995a-4343-4af5-bcf2-2491ec97ca95": [
+        {
+          "scope": "full",
+          "id": "3c10944a-d55b-4880-8189-4268cf3d33a1-0",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a784c475-362f-4ff5-a433-b5fe10fda326/frame-00-at-0.5s.png",
+          "time": 0.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439527239,
+          "contentHash": "f26b1c6a8ab4f96454339a2638d8df83a73c656b05851939476589842c72bfd4",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3c10944a-d55b-4880-8189-4268cf3d33a1-1",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a784c475-362f-4ff5-a433-b5fe10fda326/frame-01-at-5.8s.png",
+          "time": 5.8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439527239,
+          "contentHash": "cd6bbf2374292705365864a7a2ed708975ab16290253e9db414c76058552e23f",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3c10944a-d55b-4880-8189-4268cf3d33a1-2",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a784c475-362f-4ff5-a433-b5fe10fda326/frame-02-at-9.2s.png",
+          "time": 9.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439527240,
+          "contentHash": "18cff6cf69ad6b1eae6af1082cb8f07a7256ec57a53358210047d8212efb624e",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3c10944a-d55b-4880-8189-4268cf3d33a1-3",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a784c475-362f-4ff5-a433-b5fe10fda326/frame-03-at-12.5s.png",
+          "time": 12.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439527240,
+          "contentHash": "6fe97d431e115356c84085dd8f061f2b786ff9b02b988d154b3b6e4476ab1d90",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "3c10944a-d55b-4880-8189-4268cf3d33a1-4",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a784c475-362f-4ff5-a433-b5fe10fda326/frame-04-at-13.75s.png",
+          "time": 13.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795439527240,
+          "contentHash": "6fe97d431e115356c84085dd8f061f2b786ff9b02b988d154b3b6e4476ab1d90",
+          "revision": "823d995a-4343-4af5-bcf2-2491ec97ca95",
+          "inputFingerprint": "15f776539b6036a07532e2b3546a4d62052fd2cd74e90109d3e82b5edfaa1311",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "44a9bb74-1f50-4318-893c-5b8810698341": [
+        {
+          "scope": "full",
+          "id": "39e0286b-e5b6-40fe-ac7f-f17f15b4f89b-0",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a4e6c8e8-f582-4fc6-862f-e60806441e4d/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440256592,
+          "contentHash": "f424d105cbbe3e1140c5037dd07bfc92d08ebd58e75f4f18fb4f62325e10f343",
+          "revision": "44a9bb74-1f50-4318-893c-5b8810698341",
+          "inputFingerprint": "9665d9c59e7bc54f4c07eb08e47fe9d831f43cf06a2834c0f1c22c34585bf9f4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "39e0286b-e5b6-40fe-ac7f-f17f15b4f89b-1",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a4e6c8e8-f582-4fc6-862f-e60806441e4d/frame-01-at-1.5s.png",
+          "time": 1.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440256592,
+          "contentHash": "a2380e10593cb2e804dd7cef1050cc4adfaa89dfcb7c3ddfbeadb28c9ddcca67",
+          "revision": "44a9bb74-1f50-4318-893c-5b8810698341",
+          "inputFingerprint": "9665d9c59e7bc54f4c07eb08e47fe9d831f43cf06a2834c0f1c22c34585bf9f4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "39e0286b-e5b6-40fe-ac7f-f17f15b4f89b-2",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a4e6c8e8-f582-4fc6-862f-e60806441e4d/frame-02-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440256592,
+          "contentHash": "9f634fa318ef926fd69e8b6412ed382af2ce8c1478a392ae68a2c5bbf677e2d7",
+          "revision": "44a9bb74-1f50-4318-893c-5b8810698341",
+          "inputFingerprint": "9665d9c59e7bc54f4c07eb08e47fe9d831f43cf06a2834c0f1c22c34585bf9f4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "39e0286b-e5b6-40fe-ac7f-f17f15b4f89b-3",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/a4e6c8e8-f582-4fc6-862f-e60806441e4d/frame-03-at-7.76s.png",
+          "time": 7.76,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440256592,
+          "contentHash": "bceadd1ecafc666c5c0331803d0e022fceb7bb20a95ae48edb9d017d3d029239",
+          "revision": "44a9bb74-1f50-4318-893c-5b8810698341",
+          "inputFingerprint": "9665d9c59e7bc54f4c07eb08e47fe9d831f43cf06a2834c0f1c22c34585bf9f4",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "cf261cd3-5985-463a-a617-0cfcbcc2ff9c": [
+        {
+          "scope": "full",
+          "id": "34ed8585-51a0-40ff-a337-dbccd80fe643-0",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/1ba97cb2-6fe9-443b-a67a-b9bbf0b5b8f3/frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440918640,
+          "contentHash": "ee6f29da3277f977dcc481a61aa499afb9fe3db296f92ee8d73865221b746426",
+          "revision": "cf261cd3-5985-463a-a617-0cfcbcc2ff9c",
+          "inputFingerprint": "d0116e628601bc7e83affdf8db3c13584bb68d81f6dd503e3e1c7cd3af43f666",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34ed8585-51a0-40ff-a337-dbccd80fe643-1",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/1ba97cb2-6fe9-443b-a67a-b9bbf0b5b8f3/frame-01-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440918640,
+          "contentHash": "ac033e292a7aa7aeb338041a84b8e4610f2753981fcd2780c51b596080e4f4d3",
+          "revision": "cf261cd3-5985-463a-a617-0cfcbcc2ff9c",
+          "inputFingerprint": "d0116e628601bc7e83affdf8db3c13584bb68d81f6dd503e3e1c7cd3af43f666",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34ed8585-51a0-40ff-a337-dbccd80fe643-2",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/1ba97cb2-6fe9-443b-a67a-b9bbf0b5b8f3/frame-02-at-5s.png",
+          "time": 5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440918640,
+          "contentHash": "2ba40a521d5a15707a11baa98f8036a7c33c16e16e097f24395937065bbbf158",
+          "revision": "cf261cd3-5985-463a-a617-0cfcbcc2ff9c",
+          "inputFingerprint": "d0116e628601bc7e83affdf8db3c13584bb68d81f6dd503e3e1c7cd3af43f666",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "34ed8585-51a0-40ff-a337-dbccd80fe643-3",
+          "image": "/home/gizmo/Data/web/funity-marketing/folge-02/.hyperframes/artifacts/snapshots/1ba97cb2-6fe9-443b-a67a-b9bbf0b5b8f3/frame-03-at-7.76s.png",
+          "time": 7.76,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795440918640,
+          "contentHash": "d23fe660da9879722b743ab22399a33d425aa5b0cec8ef8231d703adcd1b73b0",
+          "revision": "cf261cd3-5985-463a-a617-0cfcbcc2ff9c",
+          "inputFingerprint": "d0116e628601bc7e83affdf8db3c13584bb68d81f6dd503e3e1c7cd3af43f666",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

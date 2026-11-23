@@ -1,0 +1,142 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #14100e;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .wa-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 65% 50% at 40% 40%, rgba(79, 110, 247, 0.14), transparent 62%),
+        linear-gradient(180deg, #1a120f 0%, #0f0b09 100%);
+    }
+    .wa-browser {
+      position: absolute;
+      left: 80px;
+      top: 90px;
+      width: 1180px;
+      height: 780px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #1c1816;
+      box-shadow: 0 32px 64px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .wa-chrome {
+      height: 44px;
+      background: #2a2420;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 16px;
+    }
+    .wa-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #5a5048;
+    }
+    .wa-dot:nth-child(1) {
+      background: #e8796a;
+    }
+    .wa-dot:nth-child(2) {
+      background: #e6b35a;
+    }
+    .wa-dot:nth-child(3) {
+      background: #6fbf7a;
+    }
+    .wa-url {
+      margin-left: 14px;
+      flex: 1;
+      height: 26px;
+      border-radius: 8px;
+      background: #161210;
+      color: rgba(247, 241, 232, 0.55);
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+    }
+    .wa-screen {
+      width: 100%;
+      height: calc(100% - 44px);
+      object-fit: cover;
+      object-position: top left;
+      display: block;
+      background: #fff;
+    }
+    .wa-copy {
+      position: absolute;
+      right: 90px;
+      top: 280px;
+      width: 520px;
+    }
+    .wa-kicker {
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #4f6ef7;
+      margin-bottom: 18px;
+    }
+    .wa-title {
+      font-weight: 800;
+      font-size: 52px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+    }
+    .wa-line {
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .wa-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="webapp-showcase"
+    data-width="1920"
+    data-height="1080"
+    data-duration="6.5"
+    data-layout-allow-overflow
+  >
+    <div id="wa-bg" class="clip wa-bg" data-start="0" data-duration="6.5" data-track-index="0"></div>
+    <div id="wa-browser" class="clip wa-browser" data-start="0" data-duration="6.5" data-track-index="1">
+      <div class="wa-chrome">
+        <span class="wa-dot"></span>
+        <span class="wa-dot"></span>
+        <span class="wa-dot"></span>
+        <div class="wa-url">app.aktivoo.de</div>
+      </div>
+      <img class="wa-screen" src="assets/images/admin-dashboard.png" alt="aktivoo Web-App" />
+    </div>
+    <div id="wa-copy" class="clip wa-copy" data-start="0" data-duration="6.5" data-track-index="2">
+      <div class="wa-inner" id="wa-copy-inner">
+        <div class="wa-kicker">Web-App</div>
+        <div class="wa-title">Vorstand &amp; Verwaltung im Browser.</div>
+        <div class="wa-line">
+          Dieselbe Aktivoo-Welt am Desktop — Mitglieder, Kurse, Events und Finanzen mit klaren Rollen.
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#wa-browser", { opacity: 0, y: 36, scale: 0.96 });
+    gsap.set("#wa-copy-inner", { opacity: 0, y: 20 });
+    tl.to("#wa-browser", { opacity: 1, y: 0, scale: 1, duration: 0.75, ease: "power3.out" }, 0.1);
+    tl.to("#wa-copy-inner", { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.45);
+    tl.to("#wa-browser", { y: -12, duration: 4.2, ease: "sine.inOut" }, 1.0);
+    window.__timelines["webapp-showcase"] = tl;
+  </script>
+</template>

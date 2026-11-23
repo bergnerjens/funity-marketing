@@ -1,0 +1,130 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .asc-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 46%, rgba(79, 110, 247, 0.22), transparent 64%),
+        linear-gradient(180deg, #1a120f 0%, #0f0b09 100%);
+    }
+    .asc-kicker {
+      position: absolute;
+      left: 0;
+      top: 320px;
+      width: 1920px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 26px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #4f6ef7;
+    }
+    .asc-logo-wrap {
+      position: absolute;
+      left: 50%;
+      top: 420px;
+      width: 560px;
+      height: 160px;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .asc-logo {
+      width: 520px;
+      height: auto;
+      position: relative;
+      z-index: 1;
+    }
+    .asc-shine {
+      position: absolute;
+      inset: -20% -10%;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        115deg,
+        transparent 32%,
+        rgba(255, 255, 255, 0) 40%,
+        rgba(255, 255, 255, 0.55) 50%,
+        rgba(79, 110, 247, 0.55) 54%,
+        rgba(255, 255, 255, 0) 62%,
+        transparent 70%
+      );
+      mix-blend-mode: screen;
+      opacity: 0;
+      transform: translateX(-120%);
+    }
+    .asc-glow {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 520px;
+      height: 80px;
+      transform: translate(-50%, -50%);
+      border-radius: 999px;
+      background: radial-gradient(ellipse at center, rgba(79, 110, 247, 0.45), transparent 70%);
+      filter: blur(18px);
+      opacity: 0;
+      z-index: 0;
+    }
+    .asc-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="aktivoo-story-card"
+    data-width="1920"
+    data-height="1080"
+    data-duration="3.4"
+    data-layout-allow-overflow
+  >
+    <div id="asc-wash" class="clip asc-wash" data-start="0" data-duration="3.4" data-track-index="0"></div>
+    <div id="asc-kicker" class="clip asc-kicker" data-start="0" data-duration="3.4" data-track-index="1">
+      <div class="asc-inner" id="asc-kicker-inner">Showcase Story</div>
+    </div>
+    <div id="asc-logo-wrap" class="clip asc-logo-wrap" data-start="0" data-duration="3.4" data-track-index="2">
+      <div id="asc-glow" class="asc-glow"></div>
+      <img
+        id="asc-logo"
+        class="asc-logo asc-inner"
+        src="assets/images/aktivoo-wordmark-white.png"
+        alt="aktivoo"
+      />
+      <div id="asc-shine" class="asc-shine"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#asc-wash", { opacity: 0 });
+    gsap.set("#asc-kicker-inner", { opacity: 0, y: 14 });
+    gsap.set("#asc-logo", { opacity: 0, y: 18, scale: 0.94 });
+    gsap.set("#asc-glow", { opacity: 0 });
+    gsap.set("#asc-shine", { opacity: 0, x: "-120%" });
+
+    tl.to("#asc-wash", { opacity: 1, duration: 0.5, ease: "power2.out" }, 0);
+    tl.to("#asc-kicker-inner", { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.2);
+    tl.to(
+      "#asc-logo",
+      { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: "back.out(1.35)" },
+      0.45,
+    );
+    tl.to("#asc-glow", { opacity: 0.95, duration: 0.5, ease: "power2.out" }, 0.7);
+    tl.to(
+      "#asc-shine",
+      { opacity: 1, x: "130%", duration: 1.15, ease: "power2.inOut" },
+      1.05,
+    );
+    tl.to("#asc-shine", { opacity: 0, duration: 0.2 }, 2.1);
+    tl.to("#asc-glow", { opacity: 0.5, duration: 0.8, ease: "sine.inOut" }, 1.8);
+    window.__timelines["aktivoo-story-card"] = tl;
+  </script>
+</template>

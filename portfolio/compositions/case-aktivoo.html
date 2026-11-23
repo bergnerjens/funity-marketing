@@ -1,0 +1,189 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #14100e;
+    }
+    .case-bg {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .case-veil {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(20, 16, 14, 0.55) 0%,
+        rgba(20, 16, 14, 0.35) 35%,
+        rgba(20, 16, 14, 0.88) 68%,
+        rgba(20, 16, 14, 0.98) 100%
+      );
+    }
+    .case-ui {
+      position: absolute;
+      left: 90px;
+      top: 300px;
+      width: 900px;
+      height: 520px;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 18px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+    }
+    .case-mobile {
+      position: absolute;
+      right: 70px;
+      top: 620px;
+      width: 280px;
+      height: auto;
+      border-radius: 22px;
+      box-shadow: 0 22px 40px rgba(0, 0, 0, 0.5);
+    }
+    .case-label {
+      position: absolute;
+      left: 120px;
+      top: 1180px;
+      font-family: Outfit, sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .case-title {
+      position: absolute;
+      left: 120px;
+      top: 1230px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #f7f1e8;
+    }
+    .case-line {
+      position: absolute;
+      left: 120px;
+      top: 1420px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 1.3;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .case-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="case-aktivoo"
+    data-width="1080"
+    data-height="1920"
+    data-duration="6.2"
+    data-layout-allow-overflow
+  >
+    <img
+      id="aktivoo-bg"
+      class="clip case-bg"
+      src="assets/images/aktivoo-cover.png"
+      data-var-src="aktivooCover"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="0"
+      alt=""
+    />
+    <div id="case-veil" class="clip case-veil" data-start="0" data-duration="6.2" data-track-index="1"></div>
+    <img
+      id="aktivoo-ui"
+      class="clip case-ui"
+      src="assets/images/aktivoo-ui.png"
+      data-var-src="aktivooUi"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="2"
+      alt="aktivoo Admin"
+    />
+    <img
+      id="aktivoo-mobile"
+      class="clip case-mobile"
+      src="assets/images/aktivoo-mobile.png"
+      data-var-src="aktivooMobile"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="3"
+      alt="aktivoo App"
+    />
+    <div id="case-label" class="clip case-label" data-start="0" data-duration="6.2" data-track-index="4">
+      <div class="case-inner" id="aktivoo-label-inner">Sport &amp; Vereine</div>
+    </div>
+    <div id="case-title"
+      class="clip case-title"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="4"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="aktivoo-title-inner" data-var-text="aktivooTitle">aktivoo</div>
+    </div>
+    <div id="case-line"
+      class="clip case-line"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="4"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="aktivoo-line-inner" data-var-text="aktivooLine">
+        Mitglieder, Kurse, Events und Finanzen — ein System statt Flickenteppich.
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#aktivoo-bg",
+      { scale: 1.08 },
+      { scale: 1.0, duration: 6.2, ease: "none" },
+      0,
+    );
+    tl.fromTo(
+      "#aktivoo-ui",
+      { opacity: 0, y: 40, scale: 0.96 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power3.out" },
+      0.2,
+    );
+    tl.fromTo(
+      "#aktivoo-mobile",
+      { opacity: 0, y: 50, scale: 0.94 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: "power3.out" },
+      0.45,
+    );
+    tl.fromTo(
+      "#aktivoo-label-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.55,
+    );
+    tl.fromTo(
+      "#aktivoo-title-inner",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.65,
+    );
+    tl.fromTo(
+      "#aktivoo-line-inner",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.8,
+    );
+    window.__timelines["case-aktivoo"] = tl;
+  </script>
+</template>

@@ -1,0 +1,149 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #12100f;
+    }
+    .case-shot {
+      position: absolute;
+      left: 70px;
+      top: 260px;
+      width: 940px;
+      height: 1000px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 20px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+    }
+    .case-veil {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(18, 16, 15, 0.15) 0%,
+        rgba(18, 16, 15, 0.05) 40%,
+        rgba(18, 16, 15, 0.75) 70%,
+        rgba(18, 16, 15, 0.97) 100%
+      );
+      pointer-events: none;
+    }
+    .case-label {
+      position: absolute;
+      left: 120px;
+      top: 1180px;
+      font-family: Outfit, sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .case-title {
+      position: absolute;
+      left: 120px;
+      top: 1230px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 800;
+      font-size: 52px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #f7f1e8;
+    }
+    .case-line {
+      position: absolute;
+      left: 120px;
+      top: 1420px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 1.3;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .case-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="case-stavrakis"
+    data-width="1080"
+    data-height="1920"
+    data-duration="5.8"
+    data-layout-allow-overflow
+  >
+    <img
+      id="stav-shot"
+      class="clip case-shot"
+      src="assets/images/stavrakis.png"
+      data-var-src="stavrakisShot"
+      data-start="0"
+      data-duration="5.8"
+      data-track-index="0"
+      alt="Stavrakis Aesthetics"
+    />
+    <div id="case-veil" class="clip case-veil" data-start="0" data-duration="5.8" data-track-index="1"></div>
+    <div id="case-label" class="clip case-label" data-start="0" data-duration="5.8" data-track-index="2">
+      <div class="case-inner" id="stav-label-inner">Praxis &amp; Erstkontakt</div>
+    </div>
+    <div id="case-title"
+      class="clip case-title"
+      data-start="0"
+      data-duration="5.8"
+      data-track-index="2"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="stav-title-inner" data-var-text="stavTitle">
+        Stavrakis Aesthetics
+      </div>
+    </div>
+    <div id="case-line"
+      class="clip case-line"
+      data-start="0"
+      data-duration="5.8"
+      data-track-index="2"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="stav-line-inner" data-var-text="stavLine">
+        Klarer Praxis-Auftritt — digitaler Erstkontakt mit Fokus auf Conversion.
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#stav-shot",
+      { scale: 1.08, y: 24 },
+      { scale: 1.0, y: 0, duration: 5.8, ease: "none" },
+      0,
+    );
+    tl.fromTo(
+      "#stav-shot",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.45, ease: "power2.out" },
+      0.05,
+    );
+    tl.fromTo(
+      "#stav-label-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.45,
+    );
+    tl.fromTo(
+      "#stav-title-inner",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.55,
+    );
+    tl.fromTo(
+      "#stav-line-inner",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.7,
+    );
+    window.__timelines["case-stavrakis"] = tl;
+  </script>
+</template>

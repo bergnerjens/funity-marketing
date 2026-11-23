@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .res-wash {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse 70% 55% at 50% 35%,
+        rgba(242, 153, 74, 0.16),
+        transparent 60%
+      );
+    }
+    .res-kicker {
+      position: absolute;
+      left: 160px;
+      top: 160px;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .res-title {
+      position: absolute;
+      left: 160px;
+      top: 230px;
+      width: 1600px;
+      font-weight: 800;
+      font-size: 56px;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    .res-list {
+      position: absolute;
+      left: 160px;
+      top: 400px;
+      width: 1600px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    .res-item {
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.25;
+      padding-left: 28px;
+      border-left: 4px solid #f2994a;
+    }
+    .res-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="result"
+    data-width="1920"
+    data-height="1080"
+    data-duration="5"
+    data-layout-allow-overflow
+  >
+    <div id="res-wash" class="clip res-wash" data-start="0" data-duration="5" data-track-index="0"></div>
+    <div id="res-kicker" class="clip res-kicker" data-start="0" data-duration="5" data-track-index="1">
+      <div class="res-inner" id="res-kicker-inner">Das Ergebnis</div>
+    </div>
+    <div
+      id="res-title"
+      class="clip res-title"
+      data-start="0"
+      data-duration="5"
+      data-track-index="1"
+      data-layout-allow-caption-zone
+    >
+      <div class="res-inner" id="res-title-inner">Weniger Verwaltung. Mehr Vereinsleben.</div>
+    </div>
+    <div id="res-list" class="clip res-list" data-start="0" data-duration="5" data-track-index="2">
+      <div class="res-item">
+        <div class="res-inner" id="res-a">Ein System statt Tabellen-, E-Mail- und Messenger-Flickenteppich.</div>
+      </div>
+      <div class="res-item">
+        <div class="res-inner" id="res-b">Rollen &amp; Freigaben nachvollziehbar für Vorstand und Verwaltung.</div>
+      </div>
+      <div class="res-item">
+        <div class="res-inner" id="res-c">Mitglieder melden sich mobil an — ohne Doppelpflege.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#res-kicker-inner", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.fromTo("#res-title-inner", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.3);
+    tl.fromTo("#res-a", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 1.0);
+    tl.fromTo("#res-b", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 1.55);
+    tl.fromTo("#res-c", { opacity: 0, x: -16 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 2.1);
+    window.__timelines["result"] = tl;
+  </script>
+</template>

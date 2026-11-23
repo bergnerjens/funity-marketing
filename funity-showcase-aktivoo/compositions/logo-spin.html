@@ -1,0 +1,112 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #ffffff;
+      perspective: 1400px;
+      font-family: Outfit, sans-serif;
+    }
+    .spin-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 55% 50% at 42% 48%, rgba(242, 153, 74, 0.12), transparent 62%),
+        linear-gradient(180deg, #ffffff 0%, #f7f4ef 100%);
+    }
+    .spin-row {
+      position: absolute;
+      left: 280px;
+      top: 340px;
+      width: 1360px;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 56px;
+      transform-style: preserve-3d;
+    }
+    .spin-logo-wrap {
+      width: 280px;
+      height: 280px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      transform-style: preserve-3d;
+    }
+    .spin-logo {
+      width: 260px;
+      height: 260px;
+      transform-style: preserve-3d;
+      backface-visibility: hidden;
+    }
+    .spin-word {
+      flex: 0 0 auto;
+      font-weight: 800;
+      font-size: 148px;
+      letter-spacing: -0.04em;
+      color: #101010;
+      line-height: 1;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="logo-spin"
+    data-width="1920"
+    data-height="1080"
+    data-duration="3.6"
+    data-layout-allow-overflow
+  >
+    <div id="spin-wash" class="clip spin-wash" data-start="0" data-duration="3.6" data-track-index="0"></div>
+    <div
+      id="spin-row"
+      class="clip spin-row"
+      data-start="0"
+      data-duration="3.6"
+      data-track-index="1"
+    >
+      <div class="spin-logo-wrap">
+        <img
+          id="spin-logo"
+          class="spin-logo"
+          src="assets/images/funity-mark.svg"
+          alt="funity"
+        />
+      </div>
+      <div id="spin-word" class="spin-word">funity</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#spin-logo", {
+      opacity: 0,
+      scale: 0.78,
+      rotateY: -160,
+      rotateZ: -12,
+      transformPerspective: 1400,
+    });
+    gsap.set("#spin-word", { opacity: 0, x: 36 });
+
+    tl.to(
+      "#spin-logo",
+      {
+        opacity: 1,
+        scale: 1,
+        rotateY: 0,
+        rotateZ: 0,
+        duration: 1.55,
+        ease: "power3.out",
+      },
+      0.12,
+    );
+    tl.to(
+      "#spin-word",
+      { opacity: 1, x: 0, duration: 0.7, ease: "power3.out" },
+      0.85,
+    );
+    tl.to("#spin-logo", { rotateY: 12, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.7);
+    window.__timelines["logo-spin"] = tl;
+  </script>
+</template>

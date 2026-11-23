@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wilhelm im leeren Büro</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #1a120c;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+        color: #fff8ee;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      #hint {
+        position: fixed;
+        left: 16px;
+        bottom: 16px;
+        font-size: 14px;
+        opacity: 0.75;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hint">Leeres Büro + nur Wilhelm · Ziehen = drehen · Scroll = Zoom</div>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../../lib/three.module.js",
+          "three/addons/": "../../lib/three/addons/"
+        }
+      }
+    </script>
+    <script type="module">
+      import * as THREE from "three";
+      import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+      import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x1a120c);
+      scene.fog = new THREE.Fog(0x1a120c, 7, 16);
+
+      const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.05, 50);
+      camera.position.set(1.6, 1.5, 3.8);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true });
+      renderer.setPixelRatio(devicePixelRatio);
+      renderer.setSize(innerWidth, innerHeight);
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      document.body.appendChild(renderer.domElement);
+
+      const controls = new OrbitControls(camera, renderer.domElement);
+      controls.target.set(0, 1.0, 0);
+      controls.update();
+
+      scene.add(new THREE.HemisphereLight(0xfff0d8, 0x2a1810, 1.0));
+      const key = new THREE.DirectionalLight(0xffe2b0, 1.8);
+      key.position.set(2, 4.2, 3);
+      scene.add(key);
+      const lamp = new THREE.PointLight(0xffd79a, 2.2, 9, 1.5);
+      lamp.position.set(0.1, 2.55, 0.6);
+      scene.add(lamp);
+
+      const texLoader = new THREE.TextureLoader();
+      function loadTex(url) {
+        const t = texLoader.load(url);
+        t.colorSpace = THREE.SRGBColorSpace;
+        t.wrapS = t.wrapT = THREE.ClampToEdgeWrapping;
+        return t;
+      }
+      const wood = loadTex("../images/tex_wood_wall.png");
+      const floor = loadTex("../images/tex_floor_wide.png");
+      const blinds = loadTex("../images/tex_blinds_panel.png");
+      const deskTex = loadTex("../images/tex_desk_face.png");
+
+      // Flat color fill so gaps don't show tiled junk.
+      const floorMesh = new THREE.Mesh(
+        new THREE.PlaneGeometry(10, 10),
+        new THREE.MeshStandardMaterial({ color: 0x3a2a1c, roughness: 0.95 }),
+      );
+      floorMesh.rotation.x = -Math.PI / 2;
+      scene.add(floorMesh);
+      // One floor rug/plate in front of camera — stretched once, no repeat.
+      const floorPlate = new THREE.Mesh(
+        new THREE.PlaneGeometry(4.2, 3.2),
+        new THREE.MeshStandardMaterial({ map: floor, roughness: 0.9 }),
+      );
+      floorPlate.rotation.x = -Math.PI / 2;
+      floorPlate.position.set(0, 0.01, 0.6);
+      scene.add(floorPlate);
+
+      const back = new THREE.Mesh(
+        new THREE.PlaneGeometry(6.5, 4.2),
+        new THREE.MeshStandardMaterial({ map: wood, roughness: 0.9 }),
+      );
+      back.position.set(0, 2.1, -2.2);
+      scene.add(back);
+      // Side fill as solid wood tone (no second tiled copy of the same photo).
+      const leftFill = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.5, 4.2),
+        new THREE.MeshStandardMaterial({ color: 0x4a3424, roughness: 0.95 }),
+      );
+      leftFill.position.set(-3.0, 2.1, 0.3);
+      leftFill.rotation.y = Math.PI / 2;
+      scene.add(leftFill);
+
+      const right = new THREE.Mesh(
+        new THREE.PlaneGeometry(3.4, 3.4),
+        new THREE.MeshStandardMaterial({ map: blinds, roughness: 0.75 }),
+      );
+      right.position.set(2.7, 2.0, -0.1);
+      right.rotation.y = -Math.PI / 2;
+      scene.add(right);
+
+      const desk = new THREE.Mesh(
+        new THREE.BoxGeometry(2.2, 0.85, 1.0),
+        new THREE.MeshStandardMaterial({ map: deskTex, roughness: 0.7 }),
+      );
+      desk.position.set(0.55, 0.42, -0.45);
+      scene.add(desk);
+
+      const noteColors = [0xf5d042, 0xffe68c, 0xbad69e, 0xf4b094, 0xa8c6d6];
+      let ni = 0;
+      for (let row = 0; row < 5; row++) {
+        for (let col = 0; col < 3; col++) {
+          const note = new THREE.Mesh(
+            new THREE.PlaneGeometry(0.28, 0.28),
+            new THREE.MeshStandardMaterial({
+              color: noteColors[ni % noteColors.length],
+              roughness: 0.95,
+            }),
+          );
+          note.position.set(-3.18, 2.55 - row * 0.38, 1.35 - col * 0.36);
+          note.rotation.y = Math.PI / 2;
+          scene.add(note);
+          ni++;
+        }
+      }
+
+      let mixer = null;
+      const clock = new THREE.Clock();
+      new GLTFLoader().load("./wilhelm.glb", (gltf) => {
+        const root = gltf.scene;
+        root.scale.setScalar(1.25);
+        root.position.set(-0.15, 0, 0.85);
+        root.rotation.y = Math.PI * 0.62;
+        scene.add(root);
+        mixer = new THREE.AnimationMixer(root);
+        const clip =
+          gltf.animations.find((c) => /idle/i.test(c.name)) || gltf.animations[0];
+        if (clip) mixer.clipAction(clip).play();
+      });
+
+      addEventListener("resize", () => {
+        camera.aspect = innerWidth / innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(innerWidth, innerHeight);
+      });
+
+      function tick() {
+        requestAnimationFrame(tick);
+        if (mixer) mixer.update(clock.getDelta());
+        controls.update();
+        renderer.render(scene, camera);
+      }
+      tick();
+    </script>
+  </body>
+</html>

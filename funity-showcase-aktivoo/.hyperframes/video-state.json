@@ -1,0 +1,1920 @@
+{
+  "version": 1,
+  "historyId": "22d27482-e25f-4bb9-8a9d-1a2dab2f4e16",
+  "currentRevision": "825705a0-458c-41d6-93be-b2bfbc1caa6e",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "assets/audio/bed.mp3": {
+      "hash": "028623e66395b8bc2d6dd18ba270243e300a6fcb9b97093b1492603d38b89161",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/028623e66395b8bc2d6dd18ba270243e300a6fcb9b97093b1492603d38b89161"
+    },
+    "assets/images/admin-dashboard.png": {
+      "hash": "4039dae4e2ffe64f2c998a6e39c9a861d3d490d597492c643b08708779e88178",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/40/4039dae4e2ffe64f2c998a6e39c9a861d3d490d597492c643b08708779e88178"
+    },
+    "assets/images/admin-events.png": {
+      "hash": "e28631a4f1d3815ca6323b603c2140643458458db66a9adad25ee600691652bf",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e2/e28631a4f1d3815ca6323b603c2140643458458db66a9adad25ee600691652bf"
+    },
+    "assets/images/admin-finance.png": {
+      "hash": "4322284edd575e7b44698b732131b4c979b406918b16b654696c95c3fdcc1a63",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/43/4322284edd575e7b44698b732131b4c979b406918b16b654696c95c3fdcc1a63"
+    },
+    "assets/images/admin-members-crop.png": {
+      "hash": "74d39ac436bde20d85a69bb152aaa59a297afb4d6d93ec286f4fad2e4117fed8",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/74/74d39ac436bde20d85a69bb152aaa59a297afb4d6d93ec286f4fad2e4117fed8"
+    },
+    "assets/images/admin-members.png": {
+      "hash": "ed0379a0190036dad9951225e9ad8a8deb90f410d3d1af69b6912fff6d96575c",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ed/ed0379a0190036dad9951225e9ad8a8deb90f410d3d1af69b6912fff6d96575c"
+    },
+    "assets/images/aktivoo_logo_black.png": {
+      "hash": "1df2d6662905a73134f65dda0cdc63055dff2985e9ea13773ee630b84796ccdc",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1d/1df2d6662905a73134f65dda0cdc63055dff2985e9ea13773ee630b84796ccdc"
+    },
+    "assets/images/aktivoo_logo_white.png": {
+      "hash": "b4f499b847ec819029d0c0be7f0d4a1878167874ddf5bfe375491acab749430e",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b4/b4f499b847ec819029d0c0be7f0d4a1878167874ddf5bfe375491acab749430e"
+    },
+    "assets/images/aktivoo_preview1.png": {
+      "hash": "1f4b761a2e50446124b61c383c19d0d66d91da1dfcc91421a5cff8469edd2d3d",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1f/1f4b761a2e50446124b61c383c19d0d66d91da1dfcc91421a5cff8469edd2d3d"
+    },
+    "assets/images/aktivoo_preview2.png": {
+      "hash": "f334fa9277847bd4410d8769e0bd83914af890abd1630d75f38575b7651bb4e5",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f3/f334fa9277847bd4410d8769e0bd83914af890abd1630d75f38575b7651bb4e5"
+    },
+    "assets/images/funity-logo.png": {
+      "hash": "42c6bed9ff847da978dc03bce0c346a7a82f3b7b3ed188d1b603566057c55fdb",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/42/42c6bed9ff847da978dc03bce0c346a7a82f3b7b3ed188d1b603566057c55fdb"
+    },
+    "assets/images/member-calendar.png": {
+      "hash": "3aab9063a0948b8958cbdfafaeb0ee1f6a5724244d159408c251e0f9bdfd3254",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/3a/3aab9063a0948b8958cbdfafaeb0ee1f6a5724244d159408c251e0f9bdfd3254"
+    },
+    "assets/images/mobile-kalender.png": {
+      "hash": "02fbc87da48e7cdfe364f436a77fb0a56ecc44de150bfa95bbf8231f0e61fd6f",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/02fbc87da48e7cdfe364f436a77fb0a56ecc44de150bfa95bbf8231f0e61fd6f"
+    },
+    "assets/images/mobile-set.png": {
+      "hash": "465ab62d7942ed2c169af09b6a7291ccb6ca456ef10664c489f1060d7c36ddfd",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/46/465ab62d7942ed2c169af09b6a7291ccb6ca456ef10664c489f1060d7c36ddfd"
+    },
+    "assets/images/phone-events.png": {
+      "hash": "04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/04/04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd"
+    },
+    "assets/images/phone-kalender.png": {
+      "hash": "730ff21350a7eb69013dc292e512add84443e0954b466d75c0db7a6b85a79702",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/730ff21350a7eb69013dc292e512add84443e0954b466d75c0db7a6b85a79702"
+    },
+    "assets/images/phone-login.png": {
+      "hash": "9e90b82202a13f889e5b532f343cf5795cb2fa0ac2aa17e4fc44446e71967a72",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9e/9e90b82202a13f889e5b532f343cf5795cb2fa0ac2aa17e4fc44446e71967a72"
+    },
+    "compositions/app-showcase.html": {
+      "hash": "3cd94b5febc108f7c28f77421ca000b2f8247655cceca19dea801478871f6706",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/3c/3cd94b5febc108f7c28f77421ca000b2f8247655cceca19dea801478871f6706"
+    },
+    "compositions/code-slice-hero/SKILL.md": {
+      "hash": "bb7e3a5c20ec318693ac373b18391069e583e87846b517f5937fd8d24edc5693",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/bb/bb7e3a5c20ec318693ac373b18391069e583e87846b517f5937fd8d24edc5693"
+    },
+    "compositions/code-slice-hero/assets/GSAP-NOTICE.txt": {
+      "hash": "bd9160e95a8b1de40754454659793462743dc12a0bc1e314ab7e71741e3bc362",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/bd/bd9160e95a8b1de40754454659793462743dc12a0bc1e314ab7e71741e3bc362"
+    },
+    "compositions/code-slice-hero/assets/Geist-Bold.ttf": {
+      "hash": "f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f0/f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03"
+    },
+    "compositions/code-slice-hero/assets/Geist-OFL.txt": {
+      "hash": "930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/93/930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137"
+    },
+    "compositions/code-slice-hero/assets/gsap-3.14.2.min.js": {
+      "hash": "7b2c91e3bff9022bef50054413b365a945c93f87285dcf8bdfb92076c4c56304",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7b/7b2c91e3bff9022bef50054413b365a945c93f87285dcf8bdfb92076c4c56304"
+    },
+    "compositions/code-slice-hero/code-slice-hero.html": {
+      "hash": "a58467dbbe6f089dfe4c4e28fdcc85bffeda3af619266af750d1175a127e91ef",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a5/a58467dbbe6f089dfe4c4e28fdcc85bffeda3af619266af750d1175a127e91ef"
+    },
+    "compositions/code-slice-hero/shadows.js": {
+      "hash": "53ac019d3327be2c5e90915e21d60b9701a62357ac28f2dd389cd41dbfa0a006",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/53/53ac019d3327be2c5e90915e21d60b9701a62357ac28f2dd389cd41dbfa0a006"
+    },
+    "compositions/code-slice-hero/surface.js": {
+      "hash": "9b24f3cb1730b8070c78feef833f99915e9e8a92bfd247025a9b00f01d7c4862",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9b/9b24f3cb1730b8070c78feef833f99915e9e8a92bfd247025a9b00f01d7c4862"
+    },
+    "compositions/cta.html": {
+      "hash": "ddf149ce8c8b00971bc08846b6a694bff0309624b62fd175be8e7ee8fd77c2b0",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/dd/ddf149ce8c8b00971bc08846b6a694bff0309624b62fd175be8e7ee8fd77c2b0"
+    },
+    "compositions/feature-beat.html": {
+      "hash": "98e2df5379966b7dd53a28dae1b72b6ee5373fd2896bfc4e437462e76f232b56",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/98/98e2df5379966b7dd53a28dae1b72b6ee5373fd2896bfc4e437462e76f232b56"
+    },
+    "compositions/logo-spin.html": {
+      "hash": "8bcddd9622516a08f398183d485b182f4fd11ad115307c39a277f42dc4dcd4df",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8b/8bcddd9622516a08f398183d485b182f4fd11ad115307c39a277f42dc4dcd4df"
+    },
+    "compositions/problem.html": {
+      "hash": "c6a909f16fb30a5a3dedadc5b33892d3ba844e0e9858ff55a3616fee4e8b9817",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c6/c6a909f16fb30a5a3dedadc5b33892d3ba844e0e9858ff55a3616fee4e8b9817"
+    },
+    "compositions/result.html": {
+      "hash": "cddd58b3fa3266deedce5e7b2d1feddd23d4015d81df4a1b11590a0c49110f01",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/cd/cddd58b3fa3266deedce5e7b2d1feddd23d4015d81df4a1b11590a0c49110f01"
+    },
+    "compositions/solution-setup.html": {
+      "hash": "30c65ce61657f344513c43f40964bc0a6efe35ec3841a16f666fa229b95cfa74",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/30/30c65ce61657f344513c43f40964bc0a6efe35ec3841a16f666fa229b95cfa74"
+    },
+    "hyperframes.json": {
+      "hash": "29ee42eedf8ec31ec6505e4c601714474851b2319ee94a129d8b8b4ca41b2d7a",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/29/29ee42eedf8ec31ec6505e4c601714474851b2319ee94a129d8b8b4ca41b2d7a"
+    },
+    "hyperframes.lock.json": {
+      "hash": "461cbe9d40438505f3f4b90713b223a8a2f661bc645e9a3235f6258a792c2349",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/46/461cbe9d40438505f3f4b90713b223a8a2f661bc645e9a3235f6258a792c2349"
+    },
+    "index.html": {
+      "hash": "64d0551af675975e41d08ac00484bcb16efa9a2317944c4d71eccbc18230dc7b",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/64d0551af675975e41d08ac00484bcb16efa9a2317944c4d71eccbc18230dc7b"
+    },
+    "meta.json": {
+      "hash": "32751218d6c5f65e9b4cfee17d14369c5422064d6cc68a216866153a6c730192",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/32/32751218d6c5f65e9b4cfee17d14369c5422064d6cc68a216866153a6c730192"
+    },
+    "package.json": {
+      "hash": "d9d6cb7703ff9a3ba8ab1ddaf93d9e35bf048daeaa281e2d785cfe1b5b0936bc",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/d9/d9d6cb7703ff9a3ba8ab1ddaf93d9e35bf048daeaa281e2d785cfe1b5b0936bc"
+    },
+    "assets/images/aktivoo_cover.png": {
+      "hash": "4c657a049ac2f2e40dde7e4168c803763e28c5790fd81e575d7d80d1bcebcff7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4c/4c657a049ac2f2e40dde7e4168c803763e28c5790fd81e575d7d80d1bcebcff7"
+    },
+    "assets/images/feature-graphic.png": {
+      "hash": "4c657a049ac2f2e40dde7e4168c803763e28c5790fd81e575d7d80d1bcebcff7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4c/4c657a049ac2f2e40dde7e4168c803763e28c5790fd81e575d7d80d1bcebcff7"
+    },
+    "out/f_logo.jpg": {
+      "hash": "da1605e312e5ab665b00f76684639ed3eb7e1ceda14d819203eae0a597af53d7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/da/da1605e312e5ab665b00f76684639ed3eb7e1ceda14d819203eae0a597af53d7"
+    },
+    "out/f_slice.jpg": {
+      "hash": "f62d418dd916ba052c018fba659f69bf275a540ad883f976a163e9073735ea2a",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f6/f62d418dd916ba052c018fba659f69bf275a540ad883f976a163e9073735ea2a"
+    },
+    "out/f_problem.jpg": {
+      "hash": "0b82f9e3482b9bf8a8d25a65f9e0ab738dd962b0d562e5c78b21bc38ef2e86fe",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/0b/0b82f9e3482b9bf8a8d25a65f9e0ab738dd962b0d562e5c78b21bc38ef2e86fe"
+    },
+    "out/f_app.jpg": {
+      "hash": "524134842a8f95dfd7b19410dd5cd5cf1720dc24c8b451d956027f685339b751",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/52/524134842a8f95dfd7b19410dd5cd5cf1720dc24c8b451d956027f685339b751"
+    },
+    "out/f_members.jpg": {
+      "hash": "a081cf20d2e202f8f90be855e1b4e7b53576370f35de087dba4911789210db9c",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a0/a081cf20d2e202f8f90be855e1b4e7b53576370f35de087dba4911789210db9c"
+    },
+    "out/f_result.jpg": {
+      "hash": "0fee853f9dfc5310844210ee54f8aeb33bce69aa93f973da8906b3aa6647c6fe",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/0f/0fee853f9dfc5310844210ee54f8aeb33bce69aa93f973da8906b3aa6647c6fe"
+    },
+    "assets/images/phone-home.png": {
+      "hash": "04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/04/04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd"
+    },
+    "assets/images/phone-courses.png": {
+      "hash": "50218f3577600db0c105374e4c4d2eab84bbeb55045ec873b3470be7510d6f6b",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/50/50218f3577600db0c105374e4c4d2eab84bbeb55045ec873b3470be7510d6f6b"
+    },
+    "assets/images/aktivoo_logo.png": {
+      "hash": "41aa7b248985e99d3d4df1fef40ab9cb1e6462487233452177b36613573b4ece",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/41/41aa7b248985e99d3d4df1fef40ab9cb1e6462487233452177b36613573b4ece"
+    },
+    "assets/images/aktivoo_logo.svg": {
+      "hash": "8c64811b3b43d05d30a41b61dfcb1bb8299e7111a79179e07aa6260b9a7275a9",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8c/8c64811b3b43d05d30a41b61dfcb1bb8299e7111a79179e07aa6260b9a7275a9"
+    },
+    "out/fix_slice.jpg": {
+      "hash": "8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8e/8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5"
+    },
+    "out/fix_app.jpg": {
+      "hash": "223b0ed6073517f987faad7dc6c741ac26e3a2172a2efe7b0aaa0bcb802dab3e",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/22/223b0ed6073517f987faad7dc6c741ac26e3a2172a2efe7b0aaa0bcb802dab3e"
+    },
+    "out/fix_app2.jpg": {
+      "hash": "9c72c74f40d68501fcfc167ad3a7a93cadefaaf39321b30c24ab840d0b5c047c",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9c/9c72c74f40d68501fcfc167ad3a7a93cadefaaf39321b30c24ab840d0b5c047c"
+    },
+    "out/fix_slice2.jpg": {
+      "hash": "8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8e/8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5"
+    },
+    "assets/images/aktivoo-infinity.png": {
+      "hash": "6446e3e1bb8fc9a99195fd3da8e8df597cf8a14b87c09a697f2ae346fcdcf39b",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/6446e3e1bb8fc9a99195fd3da8e8df597cf8a14b87c09a697f2ae346fcdcf39b"
+    },
+    "assets/audio/bed.CREDIT.txt": {
+      "hash": "304d0895fd5db65f0c0910ecc7926621fe5a81d66f96054da89aaca3cc73d8a7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/30/304d0895fd5db65f0c0910ecc7926621fe5a81d66f96054da89aaca3cc73d8a7"
+    },
+    "out/fix_slice30.jpg": {
+      "hash": "4900d0274b7477b144314a4c221825511fc7000014f005d37e7568350afd1666",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/4900d0274b7477b144314a4c221825511fc7000014f005d37e7568350afd1666"
+    },
+    "out/fix_phones30.jpg": {
+      "hash": "e6912382f8f4b4bfca70a39ef738d619c800212ae43d909d46870994aa09e674",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e6/e6912382f8f4b4bfca70a39ef738d619c800212ae43d909d46870994aa09e674"
+    },
+    "compositions/components/kinetic-type-swap.html": {
+      "hash": "e98407ad72306094c3f17f25043924c5214428ef290235db0409c44865e259ba",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e9/e98407ad72306094c3f17f25043924c5214428ef290235db0409c44865e259ba"
+    },
+    "assets/images/funity-mark.svg": {
+      "hash": "b100e9a23f0293a1174d75a14ddcf104052d699fd65876b03f903d7a81d53936",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b1/b100e9a23f0293a1174d75a14ddcf104052d699fd65876b03f903d7a81d53936"
+    },
+    "assets/images/funity-mark.png": {
+      "hash": "b13ff6ed045801ea1d622d1e822753c95b98cfb27353fa5fab3f8e9cfee57f5f",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b1/b13ff6ed045801ea1d622d1e822753c95b98cfb27353fa5fab3f8e9cfee57f5f"
+    },
+    "assets/images/funity-logo.svg": {
+      "hash": "a45cc53a9e97cd4438b12860490e7d26c932c46da6ba767bb58196e17813e062",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a4/a45cc53a9e97cd4438b12860490e7d26c932c46da6ba767bb58196e17813e062"
+    },
+    "assets/images/aktivoo-wordmark.png": {
+      "hash": "4904712ce2722e6bb8096769071e6b1d0c1ed5d0e59c5b463f2a79f18cde8fca",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/4904712ce2722e6bb8096769071e6b1d0c1ed5d0e59c5b463f2a79f18cde8fca"
+    },
+    "compositions/webapp-showcase.html": {
+      "hash": "19fbdc861d2e4a6428c0d1b33ea9b0d24ffa1ade31ebaf9be49e8499a8710c22",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/19/19fbdc861d2e4a6428c0d1b33ea9b0d24ffa1ade31ebaf9be49e8499a8710c22"
+    },
+    "compositions/why-summary.html": {
+      "hash": "071b9b7d3747e0e590d64173747c55c412f182d78cabcf6ecc7cbb4ccfd6aeaf",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/07/071b9b7d3747e0e590d64173747c55c412f182d78cabcf6ecc7cbb4ccfd6aeaf"
+    },
+    "out/fix_funity_mark.jpg": {
+      "hash": "86703e86ba23ca8434a6b1c7de2a80dda64a90cfd13741a1dbf970927cc23172",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/86/86703e86ba23ca8434a6b1c7de2a80dda64a90cfd13741a1dbf970927cc23172"
+    },
+    "out/fix_aktivoo_wm.jpg": {
+      "hash": "28e5c38775e301a3d51f056a6e8e1dadb2455fcdad8a28fd3a58aa2b3e15a3e5",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28e5c38775e301a3d51f056a6e8e1dadb2455fcdad8a28fd3a58aa2b3e15a3e5"
+    },
+    "out/fix_webapp.jpg": {
+      "hash": "f004a384fb8ee6636d22afcb327e4292dce073ca09551caabaab7fce47431ff0",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f0/f004a384fb8ee6636d22afcb327e4292dce073ca09551caabaab7fce47431ff0"
+    },
+    "out/fix_why.jpg": {
+      "hash": "c8a4e0441d7fdc17b75e7469b9a59ff279a325e78acbd29814e06948c44e6ac2",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c8a4e0441d7fdc17b75e7469b9a59ff279a325e78acbd29814e06948c44e6ac2"
+    },
+    "compositions/aktivoo-story-card.html": {
+      "hash": "c856436e8c65c54fc017f7ea48fde52d5b06ad22ef4d319f1af5f519159cf87d",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c856436e8c65c54fc017f7ea48fde52d5b06ad22ef4d319f1af5f519159cf87d"
+    },
+    "out/fix_intro_mark.jpg": {
+      "hash": "c1e553d1cb87ebb8f4f539bb4605ccafb9593bc195619a212f1211f2ea62e721",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c1/c1e553d1cb87ebb8f4f539bb4605ccafb9593bc195619a212f1211f2ea62e721"
+    },
+    "out/fix_intro_funity.jpg": {
+      "hash": "af59afddd97be3ded5283a7547a6934f195a8947c9381c40834ce96a5af87ad7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/af/af59afddd97be3ded5283a7547a6934f195a8947c9381c40834ce96a5af87ad7"
+    },
+    "out/fix_intro_aktivoo.jpg": {
+      "hash": "706411fcdccbb54efb23287d57c480ad3252bb736fb7885064f3357cb33e8984",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/70/706411fcdccbb54efb23287d57c480ad3252bb736fb7885064f3357cb33e8984"
+    },
+    "out/fix_funity_side.jpg": {
+      "hash": "73f627a887e65a04261d50a4ef627051c89a74fd149b21c7a3319410384c3647",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/73f627a887e65a04261d50a4ef627051c89a74fd149b21c7a3319410384c3647"
+    },
+    "out/fix_story_logo.jpg": {
+      "hash": "dec925ac1e0b228dced205f3e21151faaded8e424fb095306cd6fee461139baa",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/de/dec925ac1e0b228dced205f3e21151faaded8e424fb095306cd6fee461139baa"
+    },
+    "assets/images/aktivoo-wordmark-white.svg": {
+      "hash": "84de6624f8830f1181c8d2700eace67082ada0fe5c92c5a34fc667500cfece6e",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/84/84de6624f8830f1181c8d2700eace67082ada0fe5c92c5a34fc667500cfece6e"
+    },
+    "assets/images/aktivoo-wordmark-white.png": {
+      "hash": "a6b6d2d5f5f71fed42f5c014c15815b607330087593614ad7539896deea2419e",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a6/a6b6d2d5f5f71fed42f5c014c15815b607330087593614ad7539896deea2419e"
+    },
+    "compositions/funity-opener.html": {
+      "hash": "f1bb273615a0f5d95cce513e1c46699e55ea8dbc946c7bde1dece9cb0227c79f",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f1/f1bb273615a0f5d95cce513e1c46699e55ea8dbc946c7bde1dece9cb0227c79f"
+    },
+    "out/fix_dark_intro.jpg": {
+      "hash": "953d5175aa283d423bb03a75eef3266ade6fb6f6fd4fc40a0347a429dd5b9cba",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/95/953d5175aa283d423bb03a75eef3266ade6fb6f6fd4fc40a0347a429dd5b9cba"
+    },
+    "out/fix_dark_story.jpg": {
+      "hash": "acf710c17523f186e715831ce50aec5da8562fb0263e7ac0040d9f29dd581b3e",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ac/acf710c17523f186e715831ce50aec5da8562fb0263e7ac0040d9f29dd581b3e"
+    },
+    "out/qa_t0.jpg": {
+      "hash": "b50f5f3183c0aab891c9b8cbeb36461a3470b7d48911058b75ca96336323b9d9",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b5/b50f5f3183c0aab891c9b8cbeb36461a3470b7d48911058b75ca96336323b9d9"
+    },
+    "out/qa_t05.jpg": {
+      "hash": "4ccf1dc87529d3e3d942628e3bd5fddafcc9e3553b5aacee9a348b39b372fd39",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4c/4ccf1dc87529d3e3d942628e3bd5fddafcc9e3553b5aacee9a348b39b372fd39"
+    },
+    "out/qa_t15.jpg": {
+      "hash": "73534be1a3c174bd9c23bec950fbb7837c19c86eba1ec4ad1a81ca09f2bc5df7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/73534be1a3c174bd9c23bec950fbb7837c19c86eba1ec4ad1a81ca09f2bc5df7"
+    },
+    "out/qa_t05b.jpg": {
+      "hash": "5f6242995a19458ddd93dd2df4f5fcbafc01795ab9aa74b68e79b2776354d7d9",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/5f/5f6242995a19458ddd93dd2df4f5fcbafc01795ab9aa74b68e79b2776354d7d9"
+    },
+    "out/qa_t25b.jpg": {
+      "hash": "4b70e34708ac098c62b1586ed4ce80876cdf96f9878fe8afec5abb04c2d7c223",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4b/4b70e34708ac098c62b1586ed4ce80876cdf96f9878fe8afec5abb04c2d7c223"
+    },
+    "out/qa_cta.jpg": {
+      "hash": "ab83f02e69a47089df7ac6bbb4a5e73668e7e380601140e210dc784c94fd7db7",
+      "content": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ab/ab83f02e69a47089df7ac6bbb4a5e73668e7e380601140e210dc784c94fd7db7"
+    }
+  },
+  "revisions": {
+    "bc1c7fc9-3155-4156-8328-00ab75a32799": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795446851177,
+      "endedAt": 1795446851178,
+      "files": {
+        "compositions/logo-spin.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/eb/eb29990331c22b3964df0429f93b887f55bb1b4bbc56141202ad3268652d416e",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/00/005d8c9125c8f2c229dc660feda98adb418ecbe87f90fe53e3d78ab8c0196da6"
+        }
+      }
+    },
+    "06418c82-b100-45ad-8f7f-dc20a2ae82dd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795446883485,
+      "endedAt": 1795446886338,
+      "files": {
+        "out/f_app.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/52/524134842a8f95dfd7b19410dd5cd5cf1720dc24c8b451d956027f685339b751"
+        },
+        "out/f_logo.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/da/da1605e312e5ab665b00f76684639ed3eb7e1ceda14d819203eae0a597af53d7"
+        },
+        "out/f_members.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a0/a081cf20d2e202f8f90be855e1b4e7b53576370f35de087dba4911789210db9c"
+        },
+        "out/f_problem.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/0b/0b82f9e3482b9bf8a8d25a65f9e0ab738dd962b0d562e5c78b21bc38ef2e86fe"
+        },
+        "out/f_result.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/0f/0fee853f9dfc5310844210ee54f8aeb33bce69aa93f973da8906b3aa6647c6fe"
+        },
+        "out/f_slice.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f6/f62d418dd916ba052c018fba659f69bf275a540ad883f976a163e9073735ea2a"
+        }
+      }
+    },
+    "7f855d89-124c-4f73-879c-03b5a5814492": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447143104,
+      "endedAt": 1795447145394,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6c/6c4847e4dcd10ee757ea5c316888406e2c6f681b1e7e18f8de927bd36787d33d",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8f/8faeec226a1ec720c43ff94d7d6cba8d2b7a776c5f0b4a2f873ae180c102ac2c"
+        },
+        "assets/images/aktivoo_logo.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/41/41aa7b248985e99d3d4df1fef40ab9cb1e6462487233452177b36613573b4ece"
+        },
+        "assets/images/aktivoo_logo.svg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8c/8c64811b3b43d05d30a41b61dfcb1bb8299e7111a79179e07aa6260b9a7275a9"
+        },
+        "assets/images/phone-courses.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/50/50218f3577600db0c105374e4c4d2eab84bbeb55045ec873b3470be7510d6f6b"
+        },
+        "assets/images/phone-events.png": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/bc/bc3f7713a6fd3250578108799f55c16d31de9e57356764c3fa3731b44256c4ca",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/04/04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd"
+        },
+        "assets/images/phone-home.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/04/04008c839d7ab68972a1bbde200d5c79edfd6ea64d37fdf20ed173e03b5baccd"
+        },
+        "assets/images/phone-kalender.png": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/91/915122a5771e8572fdde5133588b5321834f086f61cf17c34b601e58dd27f27f",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/730ff21350a7eb69013dc292e512add84443e0954b466d75c0db7a6b85a79702"
+        }
+      }
+    },
+    "6231d985-dd52-4d7e-9b92-5f33ea996878": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447160442,
+      "endedAt": 1795447162932,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8f/8faeec226a1ec720c43ff94d7d6cba8d2b7a776c5f0b4a2f873ae180c102ac2c",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28c6256dd9c6f4802c2b06bd8e240b5c5cb2a708ed50bed27d93c2f415a2656a"
+        }
+      }
+    },
+    "86de5c13-7235-458a-9a4f-ad6122627cd9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447183449,
+      "endedAt": 1795447186866,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f2/f24830791e96f988eecb5b2312d87119e354642593ee84312a7558855800c889",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/d4/d4b1e06540b7262e8a430e701d15603c37b9af9170788ced674c0779cd05801a"
+        }
+      }
+    },
+    "36e016fe-f29f-49af-9678-86d940713196": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447191747,
+      "endedAt": 1795447195390,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/d4/d4b1e06540b7262e8a430e701d15603c37b9af9170788ced674c0779cd05801a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/22/228bbfd30bf244301b6335ba554b910540b55388e3076301f1a5cd724109343f"
+        }
+      }
+    },
+    "1d5dd4e1-5f07-44dc-a2bf-e0ad688a7d1c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447195932,
+      "endedAt": 1795447197933,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/22/228bbfd30bf244301b6335ba554b910540b55388e3076301f1a5cd724109343f",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c5/c57ec181abcf1a11b14312275157565fa4384ce15fdb47351a7edb78ce398be4"
+        }
+      }
+    },
+    "bff5a9d7-51a9-4b3b-8d96-87fa632d28c8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447211790,
+      "endedAt": 1795447216128,
+      "files": {
+        "compositions/app-showcase.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1a/1a8f1c2050b63dd35488d4775af84c0fc72636162d424bab9965982ad1d0d8ac",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/18/18cbdd565c00261fd23590948741a81b93451359ef522bf613c81ba4df1a471f"
+        },
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/00/0056d2e53e506cd0474f1e14a3292d7b90cf5eee17aff06a265a6aad84edd07d",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/67/67638c1bd5867ac252eadcb361ca602c41c42a14671810a4a7aa977300078875"
+        },
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ac/ac03526f36a7a3afca4f96177c93c74884996400b19b61680afde9896574ed5f",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c834c9094c7a53bc3be9cbc506b89372335103b271dd6be108106642d04b18bf"
+        }
+      }
+    },
+    "8448363c-708d-40fc-b89c-226deec0de33": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447231190,
+      "endedAt": 1795447233689,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28c6256dd9c6f4802c2b06bd8e240b5c5cb2a708ed50bed27d93c2f415a2656a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/3e/3eb044d67d0160a165c59eb5cb128e051298ae9b2469d48ad9991ef6b8e213be"
+        }
+      }
+    },
+    "964c6381-a2e3-47c1-865b-ba4399726e56": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447275683,
+      "endedAt": 1795447277983,
+      "files": {
+        "out/fix_app.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/22/223b0ed6073517f987faad7dc6c741ac26e3a2172a2efe7b0aaa0bcb802dab3e"
+        },
+        "out/fix_slice.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8e/8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5"
+        }
+      }
+    },
+    "200b4e37-25bc-4c3e-bca1-3ea915004bf6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447349015,
+      "endedAt": 1795447351015,
+      "files": {
+        "assets/images/screen-login.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/aa/aa5a35ec87865a196bceb73c2287e2366898f164b06159945283a67eb49df841"
+        }
+      }
+    },
+    "24d03ca3-6891-4158-a449-8c2fe9579b5c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447430988,
+      "endedAt": 1795447432989,
+      "files": {
+        "compositions/app-showcase.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/18/18cbdd565c00261fd23590948741a81b93451359ef522bf613c81ba4df1a471f",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/36/362deb2f3b62ecaa79a2d1421deefb0b9e36d47ebff00d9f04a2aa921c3b13ae"
+        }
+      }
+    },
+    "04d50e53-aba0-4eea-8b19-2c6250883086": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447433707,
+      "endedAt": 1795447435708,
+      "files": {
+        "assets/images/screen-login.png": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/aa/aa5a35ec87865a196bceb73c2287e2366898f164b06159945283a67eb49df841",
+          "after": null
+        }
+      }
+    },
+    "49938eff-abff-47c9-9df3-3492187929e5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447476960,
+      "endedAt": 1795447479259,
+      "files": {
+        "out/fix_app2.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9c/9c72c74f40d68501fcfc167ad3a7a93cadefaaf39321b30c24ab840d0b5c047c"
+        },
+        "out/fix_slice2.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8e/8ecf68fc5026a7e652ab5062b4b7c69e9415e61eedf1d2de49934f65726b53a5"
+        }
+      }
+    },
+    "d2c277e5-1b54-4ef1-9e59-47d004d39922": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447784379,
+      "endedAt": 1795447786379,
+      "files": {
+        "assets/images/aktivoo-infinity.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/6446e3e1bb8fc9a99195fd3da8e8df597cf8a14b87c09a697f2ae346fcdcf39b"
+        }
+      }
+    },
+    "c0a981d5-9df4-4b9c-a36d-169615282695": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447904891,
+      "endedAt": 1795447906891,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/3e/3eb044d67d0160a165c59eb5cb128e051298ae9b2469d48ad9991ef6b8e213be",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "c4fb89e0-d2bd-49ae-a503-9ef05cbe21e1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447908799,
+      "endedAt": 1795447910799,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/029775edde82ad17ff64486ba4ebea3ae180194f8397559aab311a278b475a6b"
+        }
+      }
+    },
+    "5eba9c1f-e41f-4463-b0de-5a39fb66b539": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447913673,
+      "endedAt": 1795447915673,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c834c9094c7a53bc3be9cbc506b89372335103b271dd6be108106642d04b18bf",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/36/363aadf94940d9c50c59c4386125c380fa78b4437c078f66aad07601ba21316c"
+        }
+      }
+    },
+    "419d128b-621a-4642-8102-ebaa9ff55dd9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447927132,
+      "endedAt": 1795447929131,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c5/c57ec181abcf1a11b14312275157565fa4384ce15fdb47351a7edb78ce398be4",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9f/9f00c8b64b54335fd3741ade459a60375d6e6c5681d37cfe2668485747c430ce"
+        }
+      }
+    },
+    "e51ad546-61f1-40a0-8f41-2bc3ce066fc8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447930311,
+      "endedAt": 1795447935251,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9f/9f00c8b64b54335fd3741ade459a60375d6e6c5681d37cfe2668485747c430ce",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/27/27520d9e3ece030d480d048f5d83871ba3737df1abf00a17b95eec1e2b111180"
+        }
+      }
+    },
+    "af17de31-0b2c-4a7c-8d9f-377232c4639f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447950806,
+      "endedAt": 1795447952806,
+      "files": {
+        "compositions/app-showcase.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/36/362deb2f3b62ecaa79a2d1421deefb0b9e36d47ebff00d9f04a2aa921c3b13ae",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/95/9537c23ccde8b85955668aedbc176ab71fbe1ec2377495d45ebd8c7997726d41"
+        }
+      }
+    },
+    "93541f76-c4f1-4467-92f0-3371a2e3a8fe": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447962147,
+      "endedAt": 1795447963705,
+      "files": {
+        "assets/audio/bed.CREDIT.txt": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/30/304d0895fd5db65f0c0910ecc7926621fe5a81d66f96054da89aaca3cc73d8a7"
+        }
+      }
+    },
+    "413ca6c4-a275-4dfa-b351-97c04c2804e2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447978181,
+      "endedAt": 1795447980185,
+      "files": {
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/67/67638c1bd5867ac252eadcb361ca602c41c42a14671810a4a7aa977300078875",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/fd/fd726f4c27f2f57e5f937dc264baae186b5b83046674ac266505671cb254675f"
+        },
+        "compositions/logo-spin.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/00/005d8c9125c8f2c229dc660feda98adb418ecbe87f90fe53e3d78ab8c0196da6",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/49e6db0355fe8c79a1bcd748a67bf32f55d87811dca05b549aa831b1b13a6b02"
+        },
+        "compositions/problem.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9c/9ccab1e2a49c549d0eb0c76a1431e7b6fb687ee18acd248c2e1f0afa905c4458",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c6/c6a909f16fb30a5a3dedadc5b33892d3ba844e0e9858ff55a3616fee4e8b9817"
+        },
+        "compositions/solution-setup.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c8d30d337c4b26a23ce0c243a12c4cdd1274da80bdabe058881a139b79f89432",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/27/275cc2f312cac4ea1ebf586284a75b95e4143605c40ad02488b74eca20c4ba42"
+        }
+      }
+    },
+    "22d637bc-4a65-4b89-96aa-2b30edd4b9e1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795447995751,
+      "endedAt": 1795447998053,
+      "files": {
+        "out/fix_phones30.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e6/e6912382f8f4b4bfca70a39ef738d619c800212ae43d909d46870994aa09e674"
+        },
+        "out/fix_slice30.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/4900d0274b7477b144314a4c221825511fc7000014f005d37e7568350afd1666"
+        }
+      }
+    },
+    "3ea5299d-b59f-4a83-89f6-e4023c347784": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448371472,
+      "endedAt": 1795448373483,
+      "files": {
+        "compositions/components/kinetic-type-swap.html": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e9/e98407ad72306094c3f17f25043924c5214428ef290235db0409c44865e259ba"
+        },
+        "hyperframes.json": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/92/92e464aea296c701232c2bad861745e0ffe0b40ce7dbf7799b7bf7c41db26b37",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/29/29ee42eedf8ec31ec6505e4c601714474851b2319ee94a129d8b8b4ca41b2d7a"
+        },
+        "hyperframes.lock.json": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ee/ee4898eb0ee2709e5217125c884c07eb989ef34dee33e1f520cce09db9b10834",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/46/461cbe9d40438505f3f4b90713b223a8a2f661bc645e9a3235f6258a792c2349"
+        }
+      }
+    },
+    "a0ba36d3-0432-4444-8670-d0a3135d9b90": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448377776,
+      "endedAt": 1795448380074,
+      "files": {
+        "assets/images/funity-logo.svg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a4/a45cc53a9e97cd4438b12860490e7d26c932c46da6ba767bb58196e17813e062"
+        },
+        "assets/images/funity-mark.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b1/b13ff6ed045801ea1d622d1e822753c95b98cfb27353fa5fab3f8e9cfee57f5f"
+        },
+        "assets/images/funity-mark.svg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b1/b100e9a23f0293a1174d75a14ddcf104052d699fd65876b03f903d7a81d53936"
+        }
+      }
+    },
+    "67b90742-e049-4cf2-b71c-02a663e93781": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448413577,
+      "endedAt": 1795448415988,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/029775edde82ad17ff64486ba4ebea3ae180194f8397559aab311a278b475a6b",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "assets/images/aktivoo-wordmark.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/4904712ce2722e6bb8096769071e6b1d0c1ed5d0e59c5b463f2a79f18cde8fca"
+        }
+      }
+    },
+    "cfd90886-efbf-4b9f-aa43-b8bb6244dd8c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448417666,
+      "endedAt": 1795448420789,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6a/6a456bf8fc07d66a87774599b0730db7bdd322fab62d31f85bb2a73d76f1633a"
+        },
+        "compositions/logo-spin.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/49e6db0355fe8c79a1bcd748a67bf32f55d87811dca05b549aa831b1b13a6b02",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a2/a2903c067214925a81cb4aab461f9b469c8a86b6daa92b9960529b7f554ccf6a"
+        }
+      }
+    },
+    "0d4ddf9a-322d-4d63-abd7-d79ed9b576e8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448437866,
+      "endedAt": 1795448439866,
+      "files": {
+        "compositions/webapp-showcase.html": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6e/6eb0232cdbbe5b0cebbfacdab8de441ff3bcc83c34603419a5851eb54f7dce0e"
+        }
+      }
+    },
+    "ed9ce9bf-59e6-4c56-8dfa-366e31988fdc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448453905,
+      "endedAt": 1795448455906,
+      "files": {
+        "compositions/why-summary.html": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/43/436076901b44d1b8e42f866745e61d5d87ca50731e6f1f5606e7b052b65d5d45"
+        }
+      }
+    },
+    "06970a4a-0f1a-46cf-92ee-e5f7897c9540": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448456836,
+      "endedAt": 1795448460319,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/27/27520d9e3ece030d480d048f5d83871ba3737df1abf00a17b95eec1e2b111180",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/2d/2dc7963be2e7d25480a813a89e09eb0bae3b7a8ddf408ad7d8947863cae03d2e"
+        }
+      }
+    },
+    "1f83f8ed-1880-470d-9b55-a1549d8d9de9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448472274,
+      "endedAt": 1795448474274,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/36/363aadf94940d9c50c59c4386125c380fa78b4437c078f66aad07601ba21316c",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c5/c547354da97613bee9732b0df94ffe2287b9141c248ce2054aa68581988c1e71"
+        }
+      }
+    },
+    "f1389e76-7811-482b-8108-0a2d7b702051": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448505389,
+      "endedAt": 1795448507388,
+      "files": {
+        "compositions/why-summary.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/43/436076901b44d1b8e42f866745e61d5d87ca50731e6f1f5606e7b052b65d5d45",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/07/071b9b7d3747e0e590d64173747c55c412f182d78cabcf6ecc7cbb4ccfd6aeaf"
+        }
+      }
+    },
+    "aa4641dd-e317-4791-a862-d319691343fe": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448514546,
+      "endedAt": 1795448516546,
+      "files": {
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/fd/fd726f4c27f2f57e5f937dc264baae186b5b83046674ac266505671cb254675f",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/67/67638c1bd5867ac252eadcb361ca602c41c42a14671810a4a7aa977300078875"
+        }
+      }
+    },
+    "71ded66e-0228-4eb2-ad68-176800867f94": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448540654,
+      "endedAt": 1795448543257,
+      "files": {
+        "out/fix_aktivoo_wm.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28e5c38775e301a3d51f056a6e8e1dadb2455fcdad8a28fd3a58aa2b3e15a3e5"
+        },
+        "out/fix_funity_mark.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/86/86703e86ba23ca8434a6b1c7de2a80dda64a90cfd13741a1dbf970927cc23172"
+        },
+        "out/fix_webapp.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f0/f004a384fb8ee6636d22afcb327e4292dce073ca09551caabaab7fce47431ff0"
+        },
+        "out/fix_why.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c8a4e0441d7fdc17b75e7469b9a59ff279a325e78acbd29814e06948c44e6ac2"
+        }
+      }
+    },
+    "6ebfaec2-c50a-49b5-a9e9-e8fa4fa057fe": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448878042,
+      "endedAt": 1795448880042,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/2d/2dc7963be2e7d25480a813a89e09eb0bae3b7a8ddf408ad7d8947863cae03d2e",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9d/9d453bf33af4ff0430638f447bbb01e01103923bb13c750c347a11c09abdf4d9"
+        }
+      }
+    },
+    "050f801f-cd47-428f-98d8-8f4633ac0f87": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448880322,
+      "endedAt": 1795448882323,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9d/9d453bf33af4ff0430638f447bbb01e01103923bb13c750c347a11c09abdf4d9",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b9/b9d266cc10572139f00f771b6e040d4d81214193ad9280352467d26fbcd225cd"
+        }
+      }
+    },
+    "19e13877-6477-4b31-8c3f-eed5913998ce": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448882417,
+      "endedAt": 1795448884417,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b9/b9d266cc10572139f00f771b6e040d4d81214193ad9280352467d26fbcd225cd",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c6/c6b15e1b7eafb29a626d120ac76cc56135e4f16bc6e28903b1fc56a7530b29e6"
+        }
+      }
+    },
+    "43959657-0761-4dee-9d65-865a8c274155": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448891566,
+      "endedAt": 1795448893566,
+      "files": {
+        "compositions/aktivoo-story-card.html": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1c/1c5147e4b63e834d248772d7dfa69058e8855f08824d0e7006ed4a07e79580ca"
+        }
+      }
+    },
+    "ac419ea4-6029-4ca6-8ab2-47b50b6fa113": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448897087,
+      "endedAt": 1795448899087,
+      "files": {
+        "compositions/logo-spin.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a2/a2903c067214925a81cb4aab461f9b469c8a86b6daa92b9960529b7f554ccf6a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/49f795a581cc8845f9fb492c6f0cedd026b12bc73e3f87f2ea141fe12ae19ba6"
+        }
+      }
+    },
+    "dda2d28f-23e7-41d0-a3d9-0b26264c52f8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448907813,
+      "endedAt": 1795448909814,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c5/c547354da97613bee9732b0df94ffe2287b9141c248ce2054aa68581988c1e71",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/64b8c7db8d4e6717bcc1a69442acdb367970b2c31a70fab3e5bbf4ccfcc77de9"
+        }
+      }
+    },
+    "2698e384-22ce-4d41-a282-3b8844297be0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448915290,
+      "endedAt": 1795448919505,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c6/c6b15e1b7eafb29a626d120ac76cc56135e4f16bc6e28903b1fc56a7530b29e6",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/85/85c8ec8672102ebbf45f62df71c21292554d1e112b787a4425f22798e20f4308"
+        }
+      }
+    },
+    "cea3b569-f289-419f-817d-405f22d06ba7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448925390,
+      "endedAt": 1795448927390,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6a/6a456bf8fc07d66a87774599b0730db7bdd322fab62d31f85bb2a73d76f1633a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "8adf104a-8dc0-49d8-bdf1-0578a3ce8290": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448929005,
+      "endedAt": 1795448930739,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/2c/2c64c8058303e86efc23f5cceb3863fe846e40d81b1e6d36643ad35195a0148e"
+        },
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/67/67638c1bd5867ac252eadcb361ca602c41c42a14671810a4a7aa977300078875",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7e/7ea07b0472d8db5408a945bfde89ec717b5636fdadde2228b439f3c1444a3661"
+        }
+      }
+    },
+    "0b38ada2-6734-4bea-866d-08952e8dd0d3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795448955909,
+      "endedAt": 1795448958210,
+      "files": {
+        "out/fix_intro_aktivoo.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/70/706411fcdccbb54efb23287d57c480ad3252bb736fb7885064f3357cb33e8984"
+        },
+        "out/fix_intro_funity.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/af/af59afddd97be3ded5283a7547a6934f195a8947c9381c40834ce96a5af87ad7"
+        },
+        "out/fix_intro_mark.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c1/c1e553d1cb87ebb8f4f539bb4605ccafb9593bc195619a212f1211f2ea62e721"
+        }
+      }
+    },
+    "3d0f36fe-3cda-4e29-8752-7b4a9bb35259": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449070429,
+      "endedAt": 1795449072430,
+      "files": {
+        "compositions/logo-spin.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/49/49f795a581cc8845f9fb492c6f0cedd026b12bc73e3f87f2ea141fe12ae19ba6",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/8b/8bcddd9622516a08f398183d485b182f4fd11ad115307c39a277f42dc4dcd4df"
+        }
+      }
+    },
+    "1a1c60df-0206-49f4-a6ac-4c0d319cf25b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449086087,
+      "endedAt": 1795449088088,
+      "files": {
+        "compositions/aktivoo-story-card.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1c/1c5147e4b63e834d248772d7dfa69058e8855f08824d0e7006ed4a07e79580ca",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1b/1b0b3f4c15982fa2f44849fe39d874a41426c50d294717a9b8e3b01bb3bc891a"
+        }
+      }
+    },
+    "db1a9257-3aff-4fc5-9af9-e15fa5894dea": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449098744,
+      "endedAt": 1795449100745,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/64b8c7db8d4e6717bcc1a69442acdb367970b2c31a70fab3e5bbf4ccfcc77de9",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ab/ab64e9e76989d71bfbc66b659d60fb50eda2c5d0a17805a2d103857a8e03df92"
+        }
+      }
+    },
+    "8586cdcc-571e-4e18-99a8-55830cdf0aeb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449107359,
+      "endedAt": 1795449109359,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/2c/2c64c8058303e86efc23f5cceb3863fe846e40d81b1e6d36643ad35195a0148e",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "29dc2bce-8ed6-4e24-980f-5f9cf5675a19": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449110926,
+      "endedAt": 1795449112927,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6a/6a456bf8fc07d66a87774599b0730db7bdd322fab62d31f85bb2a73d76f1633a"
+        }
+      }
+    },
+    "451b9765-8803-48f7-a4e8-57817b55aef3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449129303,
+      "endedAt": 1795449131601,
+      "files": {
+        "out/fix_funity_side.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/73f627a887e65a04261d50a4ef627051c89a74fd149b21c7a3319410384c3647"
+        },
+        "out/fix_story_logo.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/de/dec925ac1e0b228dced205f3e21151faaded8e424fb095306cd6fee461139baa"
+        }
+      }
+    },
+    "240c666d-50f4-450c-b658-1525999c1476": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449290263,
+      "endedAt": 1795449292562,
+      "files": {
+        "assets/images/aktivoo-wordmark-white.png": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a6/a6b6d2d5f5f71fed42f5c014c15815b607330087593614ad7539896deea2419e"
+        },
+        "assets/images/aktivoo-wordmark-white.svg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/84/84de6624f8830f1181c8d2700eace67082ada0fe5c92c5a34fc667500cfece6e"
+        }
+      }
+    },
+    "4e2d838d-f518-4c5b-bfda-2d8c6020a9f0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449310970,
+      "endedAt": 1795449312971,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/85/85c8ec8672102ebbf45f62df71c21292554d1e112b787a4425f22798e20f4308",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/91/91b2e9232d6cd9751a03a1186ff767b3977a5a7f6c60c94fe07b4ead9a406605"
+        }
+      }
+    },
+    "e0ee0970-eb96-435e-ab9a-7f4a1db5bf73": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449316972,
+      "endedAt": 1795449318972,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/91/91b2e9232d6cd9751a03a1186ff767b3977a5a7f6c60c94fe07b4ead9a406605",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a8/a8578ccbf01cc46b606eb0ae38860e62be01fcf225d9f65d7bdf338c80c0c122"
+        }
+      }
+    },
+    "899fa0cc-5904-4e93-834d-633723a27593": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449319016,
+      "endedAt": 1795449321016,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a8/a8578ccbf01cc46b606eb0ae38860e62be01fcf225d9f65d7bdf338c80c0c122",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/71/716955b866584335db17ff08dea03ee59c732d5a3cb4c8f61886174dc8dba95a"
+        }
+      }
+    },
+    "d5c5e6ca-a307-49ff-b984-ff321e0dfe13": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449321110,
+      "endedAt": 1795449323111,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/71/716955b866584335db17ff08dea03ee59c732d5a3cb4c8f61886174dc8dba95a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1c/1c1cf4c0a8c095e53e9fc512e31eb4e1f3dd46fa0ee49eb45f3894679731d993"
+        }
+      }
+    },
+    "70837e44-dedd-4598-a96e-6f0d7cc0c7c9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449331321,
+      "endedAt": 1795449333321,
+      "files": {
+        "compositions/funity-opener.html": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c86fbd218b2debc6e12e55507f0053d5d8c82e783853bcff309b444145478aca"
+        }
+      }
+    },
+    "a5b731ce-d479-4532-8b16-b1545e3c25cd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449341770,
+      "endedAt": 1795449343770,
+      "files": {
+        "compositions/aktivoo-story-card.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1b/1b0b3f4c15982fa2f44849fe39d874a41426c50d294717a9b8e3b01bb3bc891a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c856436e8c65c54fc017f7ea48fde52d5b06ad22ef4d319f1af5f519159cf87d"
+        }
+      }
+    },
+    "16e73336-f72f-42e7-b8a9-a1b64c07eb43": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449346504,
+      "endedAt": 1795449349361,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ab/ab64e9e76989d71bfbc66b659d60fb50eda2c5d0a17805a2d103857a8e03df92",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7d/7d9dec27114c50589dfbc78d1f8ff248f203a4df06a5e7a0b3ea37003681a79c"
+        }
+      }
+    },
+    "89be7c76-a79a-4803-8888-880b0e0434b8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449354998,
+      "endedAt": 1795449356998,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7d/7d9dec27114c50589dfbc78d1f8ff248f203a4df06a5e7a0b3ea37003681a79c",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28f74fd7be816ad0faafe56bf0b60c82ae069e763c5695e0b6df3eef9c46e80d"
+        }
+      }
+    },
+    "516ba1a7-9982-43e3-978b-47887cda98fa": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449363217,
+      "endedAt": 1795449365218,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/1c/1c1cf4c0a8c095e53e9fc512e31eb4e1f3dd46fa0ee49eb45f3894679731d993",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/89/8924e602b48ed516183632208a5a8a2d41ab587e0c18e93e7109512b7642f293"
+        }
+      }
+    },
+    "a360fe25-3e5d-44a2-b1a9-cd6e52a7d41b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449370527,
+      "endedAt": 1795449372528,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6a/6a456bf8fc07d66a87774599b0730db7bdd322fab62d31f85bb2a73d76f1633a",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    },
+    "1027aff3-a717-4d09-be5e-93569fc8b6d5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449374402,
+      "endedAt": 1795449376133,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7e/7e3e926fe4710fa1ac8e477e31c5909293d97b1d4533fa9bf4e8a0910f71dcf0"
+        }
+      }
+    },
+    "d0ed9c40-998b-485e-b029-f368984c1725": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449402035,
+      "endedAt": 1795449404335,
+      "files": {
+        "out/fix_dark_intro.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/95/953d5175aa283d423bb03a75eef3266ade6fb6f6fd4fc40a0347a429dd5b9cba"
+        },
+        "out/fix_dark_story.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ac/acf710c17523f186e715831ce50aec5da8562fb0263e7ac0040d9f29dd581b3e"
+        }
+      }
+    },
+    "e15e6055-e0b3-4859-b84e-73e488fbe609": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449416937,
+      "endedAt": 1795449418937,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/89/8924e602b48ed516183632208a5a8a2d41ab587e0c18e93e7109512b7642f293",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6b/6bbc09565aaa9eb2830fe21175f19aa0419d1cfc4b520813c7ec9d92d10f8e6c"
+        }
+      }
+    },
+    "35592b8b-b8fc-4a61-8975-5052aa0e73b1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449419737,
+      "endedAt": 1795449423361,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6b/6bbc09565aaa9eb2830fe21175f19aa0419d1cfc4b520813c7ec9d92d10f8e6c",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/18/18e8a4796d135aea7d4d819d0a61e5c5a3f777a362415eb9b98fe5d753a412b6"
+        },
+        "compositions/funity-opener.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/c8/c86fbd218b2debc6e12e55507f0053d5d8c82e783853bcff309b444145478aca",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/f1/f1bb273615a0f5d95cce513e1c46699e55ea8dbc946c7bde1dece9cb0227c79f"
+        }
+      }
+    },
+    "d34e73ae-c5f1-467b-8f75-76165f07a397": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449529240,
+      "endedAt": 1795449531569,
+      "files": {
+        "out/qa_t0.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/b5/b50f5f3183c0aab891c9b8cbeb36461a3470b7d48911058b75ca96336323b9d9"
+        },
+        "out/qa_t05.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4c/4ccf1dc87529d3e3d942628e3bd5fddafcc9e3553b5aacee9a348b39b372fd39"
+        },
+        "out/qa_t15.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/73/73534be1a3c174bd9c23bec950fbb7837c19c86eba1ec4ad1a81ca09f2bc5df7"
+        }
+      }
+    },
+    "62e9605d-b59f-4e28-9245-b0268d7b60c8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449557407,
+      "endedAt": 1795449559407,
+      "files": {
+        "compositions/code-slice-hero/surface.js": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/69/69e50a34780ab2b42bbfb5ac3a0b0c13efdfb0e430cac7b35a6c89cdc4f02cc9",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/78/7817d7eb17013f4d94c568a22c3532e1207a53885b9227973911d893ac3d1df8"
+        }
+      }
+    },
+    "dae6e128-369b-41ce-b09a-fceae6967d1d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449562787,
+      "endedAt": 1795449565572,
+      "files": {
+        "compositions/code-slice-hero/code-slice-hero.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/18/18e8a4796d135aea7d4d819d0a61e5c5a3f777a362415eb9b98fe5d753a412b6",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/a5/a58467dbbe6f089dfe4c4e28fdcc85bffeda3af619266af750d1175a127e91ef"
+        },
+        "compositions/code-slice-hero/surface.js": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/78/7817d7eb17013f4d94c568a22c3532e1207a53885b9227973911d893ac3d1df8",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/9b/9b24f3cb1730b8070c78feef833f99915e9e8a92bfd247025a9b00f01d7c4862"
+        }
+      }
+    },
+    "dafd0d6b-05ba-48ed-9297-f2b40567f23e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449588040,
+      "endedAt": 1795449590339,
+      "files": {
+        "out/qa_t05b.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/5f/5f6242995a19458ddd93dd2df4f5fcbafc01795ab9aa74b68e79b2776354d7d9"
+        },
+        "out/qa_t25b.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/4b/4b70e34708ac098c62b1586ed4ce80876cdf96f9878fe8afec5abb04c2d7c223"
+        }
+      }
+    },
+    "639d81dd-c945-479b-b7fc-e8b6a61e7a55": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449739331,
+      "endedAt": 1795449741332,
+      "files": {
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7e/7ea07b0472d8db5408a945bfde89ec717b5636fdadde2228b439f3c1444a3661",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/02834e7ede9d16ce747e54e0d6a4e94ce86af1836f4f4733539660d8d1e3ad61"
+        }
+      }
+    },
+    "eeee34e0-b153-41f6-9431-f5b4422206fb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449748275,
+      "endedAt": 1795449750276,
+      "files": {
+        "index.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/28/28f74fd7be816ad0faafe56bf0b60c82ae069e763c5695e0b6df3eef9c46e80d",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/64/64d0551af675975e41d08ac00484bcb16efa9a2317944c4d71eccbc18230dc7b"
+        }
+      }
+    },
+    "498cd2fc-a524-4ae0-a06a-5726d6279b8d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449756466,
+      "endedAt": 1795449758573,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/7e/7e3e926fe4710fa1ac8e477e31c5909293d97b1d4533fa9bf4e8a0910f71dcf0",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "compositions/app-showcase.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/95/9537c23ccde8b85955668aedbc176ab71fbe1ec2377495d45ebd8c7997726d41",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/3c/3cd94b5febc108f7c28f77421ca000b2f8247655cceca19dea801478871f6706"
+        },
+        "compositions/solution-setup.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/27/275cc2f312cac4ea1ebf586284a75b95e4143605c40ad02488b74eca20c4ba42",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/30/30c65ce61657f344513c43f40964bc0a6efe35ec3841a16f666fa229b95cfa74"
+        },
+        "compositions/webapp-showcase.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/6e/6eb0232cdbbe5b0cebbfacdab8de441ff3bcc83c34603419a5851eb54f7dce0e",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/19/19fbdc861d2e4a6428c0d1b33ea9b0d24ffa1ade31ebaf9be49e8499a8710c22"
+        }
+      }
+    },
+    "d92a2fc0-e8aa-4639-9fd7-9306108b323a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449760112,
+      "endedAt": 1795449761943,
+      "files": {
+        "assets/audio/bed.mp3": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/028623e66395b8bc2d6dd18ba270243e300a6fcb9b97093b1492603d38b89161"
+        }
+      }
+    },
+    "d2fa7758-e08c-4caa-ada6-13e4503b6f37": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449782135,
+      "endedAt": 1795449784135,
+      "files": {
+        "out/qa_cta.jpg": {
+          "before": null,
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/ab/ab83f02e69a47089df7ac6bbb4a5e73668e7e380601140e210dc784c94fd7db7"
+        }
+      }
+    },
+    "825705a0-458c-41d6-93be-b2bfbc1caa6e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795449797335,
+      "endedAt": 1795449799986,
+      "files": {
+        "compositions/cta.html": {
+          "before": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/02/02834e7ede9d16ce747e54e0d6a4e94ce86af1836f4f4733539660d8d1e3ad61",
+          "after": "/home/gizmo/Data/web/funity-marketing/.cache/hyperframes-private/history/22d27482-e25f-4bb9-8a9d-1a2dab2f4e16/blobs/dd/ddf149ce8c8b00971bc08846b6a694bff0309624b62fd175be8e7ee8fd77c2b0"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "ab76b519-2464-42a8-9cfd-d6fcc4215dbb"
+    },
+    "revisions": {
+      "8448363c-708d-40fc-b89c-226deec0de33": [
+        {
+          "id": "8288a515-b0be-42ca-a9ac-206e0630183a",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795447248988,
+          "contentHash": "83462ac359ca695deeb0e31987cfa1e7f5867c75afb7ba6892b74ccf50c597c7",
+          "revision": "8448363c-708d-40fc-b89c-226deec0de33",
+          "inputFingerprint": "593cebe5a383406b751cdf0412d825123228d11f5ca98fdef03af9aa643ddacb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "736c780a-30a0-43d0-970d-724f9cbb7115"
+        }
+      ],
+      "93541f76-c4f1-4467-92f0-3371a2e3a8fe": [
+        {
+          "id": "cdf84c1d-cee9-49c2-bb18-2bfca1532e50",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795447967560,
+          "contentHash": "722f516289e78f07b1ee0f79b00d380d038cc36f7f9fdf4b3612b8bb7db217e6",
+          "revision": "93541f76-c4f1-4467-92f0-3371a2e3a8fe",
+          "inputFingerprint": "77bc9a87e950a13bc623cd7d0fbaec94a70689e15826611b1f496c2b59200242",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "736c780a-30a0-43d0-970d-724f9cbb7115"
+        }
+      ],
+      "aa4641dd-e317-4791-a862-d319691343fe": [
+        {
+          "id": "f6c67d33-72aa-421d-a7b3-f0dbd2696be4",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795448520853,
+          "contentHash": "24f21f0532c9b49057a45a13cf47506ade0e0181be8033740070caefd2423daf",
+          "revision": "aa4641dd-e317-4791-a862-d319691343fe",
+          "inputFingerprint": "7c94ae21c39b157c97d85a7277e333573b3e8352e8a671d11271121c2efb47cb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "6cb53467-5fdf-4aab-8842-7e26006cea1c"
+        }
+      ],
+      "8adf104a-8dc0-49d8-bdf1-0578a3ce8290": [
+        {
+          "id": "09218ebd-1dc3-45eb-9f87-95990162bb95",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795448935131,
+          "contentHash": "cce08f85867072fc1ffb653edc6709dcdc384cb98c077d7d118fadcd8490dfca",
+          "revision": "8adf104a-8dc0-49d8-bdf1-0578a3ce8290",
+          "inputFingerprint": "f1963d25f3059d5ee5a5898d72b6e31f1549598eb4bf5659ad9c16490bb2e158",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "3a035ed5-e148-4afd-8f7a-064851f05536"
+        }
+      ],
+      "1027aff3-a717-4d09-be5e-93569fc8b6d5": [
+        {
+          "id": "50383c8f-6ac2-47a9-9146-2b257b5a25cd",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795449380827,
+          "contentHash": "46b0e1058d4733954198a8bd0ed610fe2e6fac5600770135a375322642a671af",
+          "revision": "1027aff3-a717-4d09-be5e-93569fc8b6d5",
+          "inputFingerprint": "5fa9a1e996d92554edc44a28d4444ed3b34c4fcf8e3048b13b0635afe4b18aac",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "d3dc573b-d9bf-4812-90e9-516955a924d1"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "ab76b519-2464-42a8-9cfd-d6fcc4215dbb",
+        "scope": "project",
+        "report": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/.hyperframes/artifacts/checks/ab76b519-2464-42a8-9cfd-d6fcc4215dbb.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795446842790,
+        "contentHash": "2491290de5a4147bbb724143a7688b114a596fae0631318ae2d5428db65e0d56",
+        "revision": null,
+        "inputFingerprint": "65a005080988c81aaa82c0dc32add453335bece9c2d01110fa6e0ea1e7b08c39",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "1474ef64-49f4-42fc-b91a-f483a5e5d315",
+      "completedAt": 1795449823354,
+      "output": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/out/funity-showcase-aktivoo.mp4",
+      "status": "completed",
+      "revision": "825705a0-458c-41d6-93be-b2bfbc1caa6e"
+    },
+    "retainedRevisions": [
+      "825705a0-458c-41d6-93be-b2bfbc1caa6e",
+      "d92a2fc0-e8aa-4639-9fd7-9306108b323a"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

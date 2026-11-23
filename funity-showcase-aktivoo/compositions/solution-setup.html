@@ -1,0 +1,102 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .sol-wash {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        ellipse 75% 60% at 50% 40%,
+        rgba(242, 153, 74, 0.2),
+        transparent 60%
+      );
+    }
+    .sol-kicker {
+      position: absolute;
+      left: 160px;
+      top: 320px;
+      width: 1600px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 26px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .sol-title {
+      position: absolute;
+      left: 160px;
+      top: 400px;
+      width: 1600px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 64px;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+    .sol-sub {
+      position: absolute;
+      left: 260px;
+      top: 620px;
+      width: 1400px;
+      text-align: center;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.78);
+    }
+    .sol-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="solution-setup"
+    data-width="1920"
+    data-height="1080"
+    data-duration="2.2"
+    data-layout-allow-overflow
+  >
+    <div id="sol-wash" class="clip sol-wash" data-start="0" data-duration="2.2" data-track-index="0"></div>
+    <div id="sol-kicker" class="clip sol-kicker" data-start="0" data-duration="2.2" data-track-index="1">
+      <div class="sol-inner" id="sol-kicker-inner">Die Lösung · Gebaut von Funity</div>
+    </div>
+    <div
+      id="sol-title"
+      class="clip sol-title"
+      data-start="0"
+      data-duration="2.2"
+      data-track-index="1"
+      data-layout-allow-caption-zone
+    >
+      <div class="sol-inner" id="sol-title-inner">
+        Eine Plattform für den ganzen<br />Vereinsprozess: aktivoo.
+      </div>
+    </div>
+    <div
+      id="sol-sub"
+      class="clip sol-sub"
+      data-start="0"
+      data-duration="2.2"
+      data-track-index="1"
+      data-layout-allow-caption-zone
+    >
+      <div class="sol-inner" id="sol-sub-inner">
+        Web-Admin für Vorstand &amp; Verwaltung · Native Apps für Mitglieder und Trainer
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sol-kicker-inner", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.15);
+    tl.fromTo("#sol-title-inner", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.35);
+    tl.fromTo("#sol-sub-inner", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.7);
+    window.__timelines["solution-setup"] = tl;
+  </script>
+</template>

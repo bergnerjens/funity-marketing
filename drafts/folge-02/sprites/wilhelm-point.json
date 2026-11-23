@@ -1,0 +1,16 @@
+{
+  "id": "cmwenli2o011t14g7ltnq6e00",
+  "kind": "custom",
+  "name": "Point",
+  "characterId": "cmwenhvyy001m9d76uaqvis8y",
+  "sourceVideoId": "cmweni0ot00vx14g7chg1wbqi",
+  "status": "succeeded",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 25,
+  "columns": 5,
+  "loopStart": null,
+  "loopEnd": null,
+  "speedMultiplier": 1,
+  "createdAt": "2026-11-13T07:26:45.696Z"
+}

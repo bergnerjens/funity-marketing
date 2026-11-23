@@ -1,0 +1,107 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Outfit Bold Local";
+      src: url("assets/fonts/Outfit-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Manrope Medium Local";
+      src: url("assets/fonts/Manrope-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0f1c22;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #schluss-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 40%, #1d3a42 0%, #0f1c22 70%);
+    }
+    #schluss-stack {
+      position: relative;
+      z-index: 2;
+      width: 820px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      text-align: center;
+    }
+    #schluss-logo-card {
+      background: #f7faf8;
+      border-radius: 28px;
+      padding: 36px 48px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+    }
+    #schluss-logo {
+      width: 420px;
+      height: auto;
+      display: block;
+    }
+    #schluss-line {
+      font-family: "Outfit Bold Local", Outfit, sans-serif;
+      font-size: 40px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: #fff8ee;
+      opacity: 0;
+      max-width: 780px;
+    }
+  </style>
+  <div id="root" data-composition-id="schluss" data-width="1080" data-height="1920">
+    <div id="schluss-bg" class="clip" data-start="0" data-duration="2.5" data-track-index="0"></div>
+    <div
+      id="schluss-content"
+      class="clip"
+      data-start="0"
+      data-duration="2.5"
+      data-track-index="1"
+    >
+      <div id="schluss-stack">
+        <div id="schluss-logo-card">
+          <img id="schluss-logo" src="assets/images/funity-logo.png" alt="funity" />
+        </div>
+        <div id="schluss-line" data-var-text="lineSchluss">
+          Wilhelm kämpft noch. Unsere Kunden nicht.
+        </div>
+      </div>
+    </div>
+    <audio
+      id="schluss-outro"
+      class="clip"
+      data-start="0"
+      data-duration="2.2"
+      data-track-index="2"
+      data-volume="0.55"
+      data-fade-in="0.15"
+      data-fade-out="0.4"
+      src="assets/audio/outro_musicgen.wav"
+    ></audio>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#schluss-logo-card",
+      { opacity: 0, y: 18, scale: 0.92 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "power3.out" },
+      0.12,
+    );
+    tl.fromTo(
+      "#schluss-line",
+      { opacity: 0, y: 14 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.35,
+    );
+    window.__timelines["schluss"] = tl;
+  </script>
+</template>

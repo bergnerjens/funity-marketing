@@ -1,0 +1,610 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/compositions/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#spin-logo\" for scale between 1.70s and 1.75s.",
+        "selector": "#spin-logo",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/compositions/logo-spin.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/compositions/problem.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/compositions/result.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/gizmo/Data/web/funity-marketing/funity-showcase-aktivoo/compositions/solution-setup.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "warning",
+        "time": 3.111,
+        "selector": "#csh-surface",
+        "message": "Canvas content touches the frame edge (right).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/code-slice-hero/code-slice-hero.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "firstSeen": 3.111,
+        "lastSeen": 9.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3.111,
+          9.333
+        ]
+      }
+    ],
+    "duration": 56,
+    "samples": [
+      3.111,
+      9.333,
+      15.556,
+      21.778,
+      28,
+      34.222,
+      40.444,
+      46.667,
+      52.889
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.111,
+      15.556,
+      28,
+      40.444,
+      52.889
+    ],
+    "checked": 12,
+    "passed": 12
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.38 s (6.00–10.38 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 6,
+        "seconds": 4.375,
+        "floorSeconds": 3,
+        "until": 10.375
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 4 text elements stay under it for 0.5 s or more, the smallest \"Das Problem\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Das Problem",
+        "selector": "#prob-kicker-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/problem.html",
+        "bbox": {
+          "x": 140,
+          "y": 165.5,
+          "width": 204.3,
+          "height": 30
+        },
+        "time": 10.75,
+        "times": [
+          10.75,
+          11.75,
+          12.125,
+          12.5
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 7.25,
+        "elements": [
+          {
+            "selector": "#prob-kicker-inner",
+            "text": "Das Problem",
+            "fontPx": 24,
+            "time": 10.75,
+            "seconds": 7.25
+          },
+          {
+            "selector": "#prob-card-a > p:nth-of-type(1)",
+            "text": "Mitglieder, Trainings, Events und Kasse liegen an unterschiedlichen Orten.",
+            "fontPx": 24,
+            "time": 11.75,
+            "seconds": 6.25
+          },
+          {
+            "selector": "#prob-card-b > p:nth-of-type(1)",
+            "text": "Wer darf freigeben? Wer sieht SEPA? Freigaben bleiben im Chat stecken.",
+            "fontPx": 24,
+            "time": 12.125,
+            "seconds": 5.875
+          },
+          {
+            "selector": "#prob-card-c > p:nth-of-type(1)",
+            "text": "Verwaltung frisst Zeit, die eigentlich dem Training und den Mitgliedern gehört.",
+            "fontPx": 24,
+            "time": 12.5,
+            "seconds": 5.5
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.63 s (14.25–17.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 14.25,
+        "seconds": 3.625,
+        "floorSeconds": 3,
+        "until": 17.875
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Die Lösung · Gebaut von Funity\" renders at 26 px for 3.00 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Die Lösung · Gebaut von Funity",
+        "selector": "#sol-kicker-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/solution-setup.html",
+        "bbox": {
+          "x": 686.44,
+          "y": 324.71,
+          "width": 547.12,
+          "height": 33
+        },
+        "time": 18.25,
+        "times": [
+          18.25
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 3,
+        "elements": [
+          {
+            "selector": "#sol-kicker-inner",
+            "text": "Die Lösung · Gebaut von Funity",
+            "fontPx": 26,
+            "time": 18.25,
+            "seconds": 3
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Web-Admin für Vorstand & Verwaltung · Native Apps für Mit...\" (11 words) is on screen 2.40 s (±0.01 s), under its 2.85 s floor: hold it about 0.5 s + 0.3 s a word (3.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Web-Admin für Vorstand & Verwaltung · Native Apps für Mitglieder und Trainer",
+        "selector": "#sol-sub-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/solution-setup.html",
+        "bbox": {
+          "x": 402.78,
+          "y": 623.51,
+          "width": 1114.44,
+          "height": 40
+        },
+        "time": 18.805,
+        "words": 11,
+        "seconds": 2.398,
+        "floorSeconds": 2.85,
+        "measured": [
+          {
+            "time": 18.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.625,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.75,
+            "opacity": 0.27,
+            "heightPx": 40
+          },
+          {
+            "time": 18.875,
+            "opacity": 0.84,
+            "heightPx": 40
+          },
+          {
+            "time": 19,
+            "opacity": 0.99,
+            "heightPx": 40
+          },
+          {
+            "time": 19.125,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 19.25,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 20.75,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 20.875,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 21,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 21.125,
+            "opacity": 1,
+            "heightPx": 40
+          },
+          {
+            "time": 21.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.5,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Native App · iOS & Android\" renders at 22 px for 7.50 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Native App · iOS & Android",
+        "selector": "div.s3-caption-kicker",
+        "dataAttributes": {},
+        "sourceFile": "compositions/app-showcase.html",
+        "bbox": {
+          "x": 775.11,
+          "y": 925.93,
+          "width": 369.78,
+          "height": 28
+        },
+        "time": 22.75,
+        "times": [
+          22.75
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 7.5,
+        "elements": [
+          {
+            "selector": "div.s3-caption-kicker",
+            "text": "Native App · iOS & Android",
+            "fontPx": 22,
+            "time": 22.75,
+            "seconds": 7.5
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Mitglieder\" at 22 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Mitglieder",
+        "selector": "#feat-members > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/feature-beat.html",
+        "bbox": {
+          "x": 1270,
+          "y": 283.54,
+          "width": 159.03,
+          "height": 28
+        },
+        "time": 30.75,
+        "times": [
+          30.75,
+          34.125,
+          37.5,
+          40.875,
+          44.25
+        ],
+        "fontPx": 22,
+        "floorPx": 28,
+        "seconds": 2.875,
+        "elements": [
+          {
+            "selector": "#feat-members > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Mitglieder",
+            "fontPx": 22,
+            "time": 30.75,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#feat-calendar > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Kurse & Kalender",
+            "fontPx": 22,
+            "time": 34.125,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#feat-events > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Events",
+            "fontPx": 22,
+            "time": 37.5,
+            "seconds": 3
+          },
+          {
+            "selector": "#feat-finance > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Finanzen",
+            "fontPx": 22,
+            "time": 40.875,
+            "seconds": 3
+          },
+          {
+            "selector": "#feat-dashboard > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Admin",
+            "fontPx": 22,
+            "time": 44.25,
+            "seconds": 3
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Das Ergebnis\" renders at 24 px for 4.88 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Das Ergebnis",
+        "selector": "#res-kicker-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/result.html",
+        "bbox": {
+          "x": 160,
+          "y": 165.15,
+          "width": 211.34,
+          "height": 30
+        },
+        "time": 47.375,
+        "times": [
+          47.375
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 4.875,
+        "elements": [
+          {
+            "selector": "#res-kicker-inner",
+            "text": "Das Ergebnis",
+            "fontPx": 24,
+            "time": 47.375,
+            "seconds": 4.875
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"Digitalisierungspartner für KMU & Vereine in ...\" renders at 26 px for 2.75 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Digitalisierungspartner für KMU & Vereine in Bayern",
+        "selector": "#cta-note-inner",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cta.html",
+        "bbox": {
+          "x": 660.44,
+          "y": 680,
+          "width": 599.12,
+          "height": 33
+        },
+        "time": 53.25,
+        "times": [
+          53.25
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 2.75,
+        "elements": [
+          {
+            "selector": "#cta-note-inner",
+            "text": "Digitalisierungspartner für KMU & Vereine in Bayern",
+            "fontPx": 26,
+            "time": 53.25,
+            "seconds": 2.75
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 448
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

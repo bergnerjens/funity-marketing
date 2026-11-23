@@ -1,0 +1,16 @@
+{
+  "id": "cmweo1q6d019n14g7os9xhi01",
+  "kind": "custom",
+  "name": "Point 3D",
+  "characterId": "cmwenhvyy001m9d76uaqvis8y",
+  "sourceVideoId": "cmweo0unp00uriwui69cybpzg",
+  "status": "succeeded",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "frameCount": 25,
+  "columns": 5,
+  "loopStart": null,
+  "loopEnd": null,
+  "speedMultiplier": 1,
+  "createdAt": "2026-11-13T07:39:22.693Z"
+}

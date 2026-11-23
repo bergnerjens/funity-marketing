@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="de" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #1a120f;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--ground);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="40"
+      data-width="1920"
+      data-height="1080"
+    >
+      <!-- Intro -->
+      <div
+        id="funity-opener"
+        class="clip"
+        data-composition-id="funity-opener"
+        data-composition-src="compositions/funity-opener.html"
+        data-start="0"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="aktivoo-story-card"
+        class="clip"
+        data-composition-id="aktivoo-story-card"
+        data-composition-src="compositions/aktivoo-story-card.html"
+        data-start="4.5"
+        data-duration="3.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Problem -->
+      <div
+        id="problem"
+        class="clip"
+        data-composition-id="problem"
+        data-composition-src="compositions/problem.html"
+        data-start="7.7"
+        data-duration="4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Solution: held longer to read -->
+      <div
+        id="solution-setup"
+        class="clip"
+        data-composition-id="solution-setup"
+        data-composition-src="compositions/solution-setup.html"
+        data-start="11.7"
+        data-duration="2.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="app-showcase"
+        class="clip"
+        data-composition-id="app-showcase"
+        data-composition-src="compositions/app-showcase.html"
+        data-start="13.9"
+        data-duration="7.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="webapp-showcase"
+        class="clip"
+        data-composition-id="webapp-showcase"
+        data-composition-src="compositions/webapp-showcase.html"
+        data-start="21.4"
+        data-duration="6.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <!-- Why + CTA -->
+      <div
+        id="why-summary"
+        class="clip"
+        data-composition-id="why-summary"
+        data-composition-src="compositions/why-summary.html"
+        data-start="27.9"
+        data-duration="5.3"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+      <div
+        id="cta"
+        class="clip"
+        data-composition-id="cta"
+        data-composition-src="compositions/cta.html"
+        data-start="33.2"
+        data-duration="6.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <audio
+        id="bed"
+        class="clip"
+        src="assets/audio/bed.mp3"
+        data-start="0"
+        data-duration="40"
+        data-track-index="1"
+        data-track-kind="audio"
+      ></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

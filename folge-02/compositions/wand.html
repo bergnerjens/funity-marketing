@@ -1,0 +1,552 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Outfit Bold Local";
+      src: url("assets/fonts/Outfit-Bold.ttf") format("truetype");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Manrope Medium Local";
+      src: url("assets/fonts/Manrope-Medium.ttf") format("truetype");
+      font-weight: 500;
+      font-style: normal;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120c;
+      font-family: "Manrope Medium Local", sans-serif;
+      color: #fff8ee;
+    }
+    #wand-office {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+      z-index: 1;
+    }
+    #wand-notes {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .note {
+      position: absolute;
+      width: 92px;
+      height: 92px;
+      border-radius: 4px;
+      box-shadow: 0 8px 18px rgba(20, 10, 0, 0.35);
+      overflow: hidden;
+    }
+    .note-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 4px;
+      position: relative;
+    }
+    .note-scribble {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      height: 3px;
+      border-radius: 2px;
+      background: rgba(80, 55, 25, 0.45);
+    }
+    .note-scribble:nth-child(1) {
+      top: 24px;
+      width: 54%;
+    }
+    .note-scribble:nth-child(2) {
+      top: 42px;
+      width: 68%;
+    }
+    .note-scribble:nth-child(3) {
+      top: 60px;
+      width: 42%;
+    }
+    #note-01 .note-inner {
+      background: #f5d042;
+    }
+    #note-02 .note-inner {
+      background: #ffe68c;
+    }
+    #note-03 .note-inner {
+      background: #bad69e;
+    }
+    #note-04 .note-inner {
+      background: #f4b094;
+    }
+    #note-05 .note-inner {
+      background: #a8c6d6;
+    }
+    #note-06 .note-inner {
+      background: #e8c45c;
+    }
+    #note-07 .note-inner {
+      background: #f5d042;
+    }
+    #note-08 .note-inner {
+      background: #bad69e;
+    }
+    #note-09 .note-inner {
+      background: #ffe68c;
+    }
+    #note-10 .note-inner {
+      background: #f4b094;
+    }
+    #note-11 .note-inner {
+      background: #a8c6d6;
+    }
+    #note-12 .note-inner {
+      background: #e8c45c;
+    }
+    #note-13 .note-inner {
+      background: #f5d042;
+    }
+    #note-14 .note-inner {
+      background: #bad69e;
+    }
+    #note-15 .note-inner {
+      background: #ffe68c;
+    }
+    #note-01 {
+      left: 48px;
+      top: 280px;
+    }
+    #note-02 {
+      left: 148px;
+      top: 268px;
+    }
+    #note-03 {
+      left: 248px;
+      top: 286px;
+    }
+    #note-04 {
+      left: 40px;
+      top: 392px;
+    }
+    #note-05 {
+      left: 142px;
+      top: 404px;
+    }
+    #note-06 {
+      left: 246px;
+      top: 388px;
+    }
+    #note-07 {
+      left: 52px;
+      top: 508px;
+    }
+    #note-08 {
+      left: 154px;
+      top: 520px;
+    }
+    #note-09 {
+      left: 252px;
+      top: 500px;
+    }
+    #note-10 {
+      left: 44px;
+      top: 624px;
+    }
+    #note-11 {
+      left: 146px;
+      top: 636px;
+    }
+    #note-12 {
+      left: 248px;
+      top: 616px;
+    }
+    #note-13 {
+      left: 56px;
+      top: 740px;
+    }
+    #note-14 {
+      left: 158px;
+      top: 752px;
+    }
+    #note-15 {
+      left: 256px;
+      top: 732px;
+    }
+    #wand-vent-air {
+      position: absolute;
+      left: 620px;
+      top: 120px;
+      width: 180px;
+      height: 40px;
+      border-radius: 20px;
+      background: linear-gradient(
+        90deg,
+        rgba(255, 240, 210, 0) 0%,
+        rgba(255, 240, 210, 0.35) 50%,
+        rgba(255, 240, 210, 0) 100%
+      );
+      opacity: 0;
+      z-index: 3;
+      pointer-events: none;
+    }
+    #wand-calendar {
+      position: absolute;
+      left: 620px;
+      top: 1080px;
+      width: 300px;
+      height: 300px;
+      z-index: 4;
+      pointer-events: none;
+    }
+    #wand-calendar-card {
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      background: #f7fbff;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+      padding: 24px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      opacity: 0;
+    }
+    #wand-calendar-header {
+      height: 18px;
+      width: 46%;
+      border-radius: 9px;
+      background: #2a6f7a;
+    }
+    #wand-calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 10px;
+      flex: 1;
+    }
+    .cal-cell {
+      border-radius: 8px;
+      background: rgba(42, 111, 122, 0.12);
+    }
+    .cal-cell.is-today {
+      background: #2a6f7a;
+    }
+    .line {
+      position: absolute;
+      left: 150px;
+      width: 780px;
+      text-align: center;
+      font-family: "Outfit Bold Local", Outfit, sans-serif;
+      font-size: 42px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #fff8ee;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
+      z-index: 5;
+    }
+    .line-inner {
+      opacity: 0;
+    }
+    #wand-line-wand {
+      top: 1188px;
+    }
+    #wand-line-sturm {
+      top: 1188px;
+    }
+    #wand-line-kalender {
+      top: 1188px;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="wand"
+    data-width="1080"
+    data-height="1920"
+    data-layout-allow-overflow
+  >
+    <img
+      id="wand-office"
+      class="clip"
+      data-start="0"
+      data-duration="11.5"
+      data-track-index="0"
+      src="assets/images/office.png"
+      alt=""
+    />
+
+    <div
+      id="wand-notes"
+      class="clip"
+      data-start="0"
+      data-duration="8"
+      data-track-index="1"
+      data-layout-allow-overflow
+    >
+      <div id="note-01" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-02" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-03" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-04" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-05" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-06" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-07" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-08" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-09" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-10" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-11" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-12" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-13" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-14" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+      <div id="note-15" class="note">
+        <div class="note-inner">
+          <span class="note-scribble"></span><span class="note-scribble"></span
+          ><span class="note-scribble"></span>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="wand-vent"
+      class="clip"
+      data-start="3.8"
+      data-duration="3.2"
+      data-track-index="2"
+      data-layout-ignore
+    >
+      <div id="wand-vent-air"></div>
+    </div>
+
+    <div
+      id="wand-calendar"
+      class="clip"
+      data-start="8"
+      data-duration="3.5"
+      data-track-index="3"
+    >
+      <div id="wand-calendar-card">
+        <div id="wand-calendar-header"></div>
+        <div id="wand-calendar-grid">
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell is-today"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+          <div class="cal-cell"></div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="wand-line-wand"
+      class="clip line"
+      data-start="0.35"
+      data-duration="3.4"
+      data-track-index="4"
+      data-track-kind="captions"
+      data-layout-allow-caption-zone
+    >
+      <div class="line-inner" data-var-text="lineWand">Der Kalender hängt an der Wand.</div>
+    </div>
+    <div
+      id="wand-line-sturm"
+      class="clip line"
+      data-start="4.1"
+      data-duration="3.5"
+      data-track-index="4"
+      data-track-kind="captions"
+      data-layout-allow-caption-zone
+    >
+      <div class="line-inner" data-var-text="lineSturm">Die Termine fliegen davon.</div>
+    </div>
+    <div
+      id="wand-line-kalender"
+      class="clip line"
+      data-start="8.15"
+      data-duration="3.2"
+      data-track-index="4"
+      data-track-kind="captions"
+      data-layout-allow-caption-zone
+    >
+      <div class="line-inner" data-var-text="lineKalender">Hier. Der ganze Monat.</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    const noteFly = [
+      { id: "#note-01", x: -40, startRot: -4, endRot: -28 },
+      { id: "#note-02", x: 30, startRot: 3, endRot: 36 },
+      { id: "#note-03", x: 70, startRot: -2, endRot: -22 },
+      { id: "#note-04", x: -80, startRot: 5, endRot: 40 },
+      { id: "#note-05", x: 20, startRot: -3, endRot: -34 },
+      { id: "#note-06", x: 90, startRot: 2, endRot: 24 },
+      { id: "#note-07", x: -50, startRot: -5, endRot: -42 },
+      { id: "#note-08", x: 40, startRot: 4, endRot: 30 },
+      { id: "#note-09", x: 110, startRot: -1, endRot: -18 },
+      { id: "#note-10", x: -90, startRot: 3, endRot: 38 },
+      { id: "#note-11", x: 10, startRot: -4, endRot: -40 },
+      { id: "#note-12", x: 80, startRot: 2, endRot: 26 },
+      { id: "#note-13", x: -60, startRot: -2, endRot: -32 },
+      { id: "#note-14", x: 50, startRot: 5, endRot: 44 },
+      { id: "#note-15", x: 100, startRot: -3, endRot: -26 },
+    ];
+
+    noteFly.forEach((n, i) => {
+      gsap.set(n.id + " .note-inner", { rotation: n.startRot, transformOrigin: "50% 50%" });
+      tl.fromTo(
+        n.id,
+        { y: 0, x: 0, opacity: 1 },
+        {
+          y: -1180,
+          x: n.x,
+          opacity: 0,
+          duration: 1.35,
+          ease: "power2.in",
+        },
+        4.05 + i * 0.12,
+      );
+      tl.fromTo(
+        n.id + " .note-inner",
+        { rotation: n.startRot },
+        {
+          rotation: n.endRot,
+          duration: 1.35,
+          ease: "power1.in",
+          transformOrigin: "50% 50%",
+        },
+        4.05 + i * 0.12,
+      );
+    });
+
+    tl.fromTo(
+      "#wand-vent-air",
+      { opacity: 0, scaleX: 0.6 },
+      { opacity: 0.9, scaleX: 1.2, duration: 0.35, ease: "power2.out" },
+      3.9,
+    );
+    tl.to("#wand-vent-air", { opacity: 0, duration: 0.8, ease: "power1.in" }, 5.4);
+
+    tl.fromTo(
+      "#wand-calendar-card",
+      { opacity: 0, scale: 0.55, y: 40 },
+      { opacity: 1, scale: 1, y: 0, duration: 0.55, ease: "back.out(1.6)" },
+      8.05,
+    );
+
+    tl.fromTo(
+      "#wand-line-wand .line-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      0.4,
+    );
+    tl.to("#wand-line-wand .line-inner", { opacity: 0, duration: 0.25, ease: "power2.in" }, 3.5);
+
+    tl.fromTo(
+      "#wand-line-sturm .line-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      4.15,
+    );
+    tl.to("#wand-line-sturm .line-inner", { opacity: 0, duration: 0.25, ease: "power2.in" }, 7.3);
+
+    tl.fromTo(
+      "#wand-line-kalender .line-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      8.2,
+    );
+
+    window.__timelines["wand"] = tl;
+  </script>
+</template>

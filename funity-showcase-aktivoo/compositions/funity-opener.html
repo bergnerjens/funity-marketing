@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>funity-opener</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #1a120f;
+      }
+      [data-composition-id="funity-opener"] {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #1a120f;
+        perspective: 1400px;
+      }
+      .fo-wash {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 70% 55% at 38% 48%,
+          rgba(242, 153, 74, 0.16),
+          transparent 62%
+        );
+      }
+      .fo-logo-wrap {
+        position: absolute;
+        left: 220px;
+        top: 360px;
+        width: 320px;
+        height: 320px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 5;
+        transform-style: preserve-3d;
+        pointer-events: none;
+      }
+      .fo-logo {
+        width: 280px;
+        height: 280px;
+        transform-style: preserve-3d;
+        backface-visibility: hidden;
+      }
+      #fo-slice {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="funity-opener"
+      data-width="1920"
+      data-height="1080"
+      data-start="0"
+      data-duration="4.8"
+      data-layout-allow-overflow
+    >
+      <div id="fo-wash" class="clip fo-wash" data-start="0" data-duration="4.8" data-track-index="0"></div>
+      <div
+        id="fo-slice"
+        class="clip"
+        data-composition-id="code-slice-hero"
+        data-composition-src="compositions/code-slice-hero/code-slice-hero.html"
+        data-start="0.15"
+        data-duration="4.6"
+        data-track-index="1"
+        data-width="1920"
+        data-height="1080"
+        data-variable-values='{"headline":"","reverseHeadline":"FUNITY","inkColor":"#f7f1e8","tileBg":"#1a120f","behindColor":"#1a120f","logoSrc":"none","textOffsetX":220,"direction":"left-to-right","fontSize":260,"cellSize":88,"sweepDuration":2.9}'
+      ></div>
+      <div id="fo-logo-wrap" class="clip fo-logo-wrap" data-start="0" data-duration="4.8" data-track-index="2">
+        <img
+          id="fo-logo"
+          class="fo-logo"
+          src="assets/images/funity-mark.png"
+          alt="funity"
+        />
+      </div>
+      <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+      <script>
+        (function () {
+          const tl = gsap.timeline({ paused: true });
+          gsap.set("#fo-logo", {
+            opacity: 0,
+            scale: 0.78,
+            rotateY: -150,
+            rotateZ: -10,
+            transformPerspective: 1400,
+          });
+          tl.to(
+            "#fo-logo",
+            {
+              opacity: 1,
+              scale: 1,
+              rotateY: 0,
+              rotateZ: 0,
+              duration: 1.45,
+              ease: "power3.out",
+            },
+            0.08,
+          );
+          tl.to(
+            "#fo-logo",
+            { rotateY: 14, duration: 1.05, ease: "sine.inOut", yoyo: true, repeat: 1 },
+            1.6,
+          );
+          window.__timelines["funity-opener"] = tl;
+        })();
+      </script>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #0e1418;
+    }
+    .case-bg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1100px;
+      object-fit: cover;
+      object-position: center;
+    }
+    .case-veil {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(14, 20, 24, 0.45) 0%,
+        rgba(14, 20, 24, 0.55) 42%,
+        rgba(14, 20, 24, 0.94) 72%,
+        #0e1418 100%
+      );
+    }
+    .case-ui {
+      position: absolute;
+      left: 90px;
+      top: 520px;
+      width: 900px;
+      height: 480px;
+      object-fit: cover;
+      object-position: left top;
+      border-radius: 18px;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+    }
+    .case-label {
+      position: absolute;
+      left: 120px;
+      top: 1180px;
+      font-family: Outfit, sans-serif;
+      font-weight: 700;
+      font-size: 26px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #7ec8c8;
+    }
+    .case-title {
+      position: absolute;
+      left: 120px;
+      top: 1230px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      color: #f2f7f8;
+    }
+    .case-line {
+      position: absolute;
+      left: 120px;
+      top: 1420px;
+      width: 840px;
+      font-family: Outfit, sans-serif;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 1.3;
+      color: rgba(242, 247, 248, 0.82);
+    }
+    .case-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="case-pcube"
+    data-width="1080"
+    data-height="1920"
+    data-duration="6.2"
+    data-layout-allow-overflow
+  >
+    <img
+      id="pcube-bg"
+      class="clip case-bg"
+      src="assets/images/pcube-cover.png"
+      data-var-src="pcubeCover"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="0"
+      alt=""
+    />
+    <div id="case-veil" class="clip case-veil" data-start="0" data-duration="6.2" data-track-index="1"></div>
+    <img
+      id="pcube-ui"
+      class="clip case-ui"
+      src="assets/images/pcube-ui.png"
+      data-var-src="pcubeUi"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="2"
+      alt="p-cube Timeline"
+    />
+    <div id="case-label" class="clip case-label" data-start="0" data-duration="6.2" data-track-index="3">
+      <div class="case-inner" id="pcube-label-inner">GMP &amp; Facility</div>
+    </div>
+    <div id="case-title"
+      class="clip case-title"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="3"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="pcube-title-inner" data-var-text="pcubeTitle">p-cube</div>
+    </div>
+    <div id="case-line"
+      class="clip case-line"
+      data-start="0"
+      data-duration="6.2"
+      data-track-index="3"
+      data-layout-allow-caption-zone
+    >
+      <div class="case-inner" id="pcube-line-inner" data-var-text="pcubeLine">
+        Equipment, Räume und Dokumente als ein Modell — statt Tool-Silos.
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#pcube-bg",
+      { scale: 1.1, x: -20 },
+      { scale: 1.0, x: 0, duration: 6.2, ease: "none" },
+      0,
+    );
+    tl.fromTo(
+      "#pcube-ui",
+      { opacity: 0, y: 48, scale: 0.96 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power3.out" },
+      0.25,
+    );
+    tl.fromTo(
+      "#pcube-label-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0.5,
+    );
+    tl.fromTo(
+      "#pcube-title-inner",
+      { opacity: 0, y: 22 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.6,
+    );
+    tl.fromTo(
+      "#pcube-line-inner",
+      { opacity: 0, y: 18 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.75,
+    );
+    window.__timelines["case-pcube"] = tl;
+  </script>
+</template>
