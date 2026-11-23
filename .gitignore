@@ -1,0 +1,8 @@
+# Gerenderte Videos bleiben lokal, werden nicht gepusht.
+*.mp4
+*.webm
+*.mov
+*.mkv
+
+# Render-Zwischenergebnisse und lokale Tool-Umgebungen (u. a. Whisper/PyTorch).
+.cache/

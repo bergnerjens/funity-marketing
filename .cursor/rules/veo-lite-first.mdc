@@ -1,0 +1,16 @@
+---
+description: Video-Drafts immer zuerst mit Veo Lite/Fast; teures Modell erst nach Freigabe
+globs: funity-marketing/**
+alwaysApply: true
+---
+
+# Veo: Lite-first Drafts
+
+Für alle Video-Generierungen in `funity-marketing/`:
+
+1. **Erster Wurf / Prompt-Tuning / Drafts:** immer `google/veo-3.1-fast` (Lite/Fast).
+2. **Teures Modell** (`google/veo-3.1` oder vergleichbar): **nur nach expliziter User-Freigabe** des Drafts.
+3. Keyframes weiterhin freigeben lassen, bevor Video generiert wird.
+4. Draft-Outputs klar benennen (z. B. `*_draft.mp4` oder unter `videos/3d/`), Final erst nach OK überschreiben bzw. neu rendern.
+
+Kein teures Veo-Modell „auf Verdacht“ oder parallel zum ersten Draft.
