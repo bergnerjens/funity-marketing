@@ -1,0 +1,1 @@
+../funity-showcase-kultur10/AGENTS.md

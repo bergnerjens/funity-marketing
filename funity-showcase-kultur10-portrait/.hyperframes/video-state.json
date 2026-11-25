@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "historyId": "0acbddd6-8e9f-4319-aca0-040003a32929",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "README.md": {
+      "hash": "7d6cc8de96f7666c6f0bb3cd31353a4cddce64106f4abe6db121dbd64c51ef34",
+      "content": "/Users/michael/.cache/hyperframes/history/0acbddd6-8e9f-4319-aca0-040003a32929/blobs/7d/7d6cc8de96f7666c6f0bb3cd31353a4cddce64106f4abe6db121dbd64c51ef34"
+    },
+    "hyperframes.json": {
+      "hash": "b9d52a297dd2da975b52ea48c4b1c56cae8ef7ed62a34f28504f1d830f03a46b",
+      "content": "/Users/michael/.cache/hyperframes/history/0acbddd6-8e9f-4319-aca0-040003a32929/blobs/b9/b9d52a297dd2da975b52ea48c4b1c56cae8ef7ed62a34f28504f1d830f03a46b"
+    },
+    "index.html": {
+      "hash": "3271b246961c8126cbdd6ec3b4d1208c87a57c0e790358db65d984a2100a9825",
+      "content": "/Users/michael/.cache/hyperframes/history/0acbddd6-8e9f-4319-aca0-040003a32929/blobs/32/3271b246961c8126cbdd6ec3b4d1208c87a57c0e790358db65d984a2100a9825"
+    },
+    "meta.json": {
+      "hash": "72abcd9b0d2544cc3de806dafaf119ffd56f04629b55de267b5fee604686d278",
+      "content": "/Users/michael/.cache/hyperframes/history/0acbddd6-8e9f-4319-aca0-040003a32929/blobs/72/72abcd9b0d2544cc3de806dafaf119ffd56f04629b55de267b5fee604686d278"
+    },
+    "package.json": {
+      "hash": "d1f9772297cd8b4cdbdf44c485049114e60bc2532e6c8ddf43b98613a9ac2b75",
+      "content": "/Users/michael/.cache/hyperframes/history/0acbddd6-8e9f-4319-aca0-040003a32929/blobs/d1/d1f9772297cd8b4cdbdf44c485049114e60bc2532e6c8ddf43b98613a9ac2b75"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "dac7e14f-cffc-4d86-bd6f-bfa5af441250"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "dac7e14f-cffc-4d86-bd6f-bfa5af441250",
+        "scope": "project",
+        "report": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/checks/dac7e14f-cffc-4d86-bd6f-bfa5af441250.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795619171892,
+        "contentHash": "31ddf282469b31059b215de24fbdb92213037737d735e28dcb7dfcf2ed72bbfd",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "38ea8050-8633-4c16-9a82-d16228018b5b-6"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-0",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-00-at-1s.png",
+        "time": 1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "f8c582a4f6016bd5ef32ddf930725ca0a3ff165e44e6a611faf86f37339e6343",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-1",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-01-at-5s.png",
+        "time": 5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "a7a0c2f3d63daa642b61e13aac861e685c0284bfd1e98264fdb31dff482ff80c",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-2",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-02-at-12s.png",
+        "time": 12,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "c6dbb32722cbfd11db4b2517b0bf78aa4919af4bf513d17e87d5532e5814fa1b",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-3",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-03-at-17s.png",
+        "time": 17,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "cce8bc0a162588df97002e703ef8e5fa1510f5ea01704371c57993638ad6e38c",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-4",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-04-at-26s.png",
+        "time": 26,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "241c6ffb8cad2d7b6aa496f22b7bd5f371105fb19273ae08cd51bad8b846e05f",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-5",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-05-at-36s.png",
+        "time": 36,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "168bc7ea414f69e03676f8b8cf72d2791c5e01a56742a122384fad2557bbc520",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "38ea8050-8633-4c16-9a82-d16228018b5b-6",
+        "image": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/.hyperframes/artifacts/snapshots/7a3dfdf3-50c1-40db-ab69-e1c89d1382aa/frame-06-at-39.75s.png",
+        "time": 39.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795619188745,
+        "contentHash": "932b880f5a8f381033c92b803e13a31a23810b95f18a3439dc5741c21d3e55d7",
+        "revision": null,
+        "inputFingerprint": "c18eea62b14dc478b77bd39a11a8b2526346ca705ec50adcfd123f5fc9e037dc",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

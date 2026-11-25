@@ -1,0 +1,164 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .ar-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 90% 58% at 50% 36%, rgba(242, 153, 74, 0.16), transparent 72%),
+        linear-gradient(180deg, #1a120f 0%, #14100e 55%, #0f0b09 100%);
+    }
+    .ar-copy {
+      position: absolute;
+      left: 48px;
+      right: 48px;
+      top: 160px;
+    }
+    .ar-kicker {
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #f2994a;
+      margin-bottom: 18px;
+    }
+    .ar-title {
+      font-weight: 800;
+      font-size: 56px;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .ar-line {
+      font-weight: 600;
+      font-size: 30px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.92);
+    }
+    .ar-stage {
+      position: absolute;
+      left: 40px;
+      right: 40px;
+      top: 560px;
+      height: 1080px;
+      border-radius: 18px;
+      overflow: hidden;
+      isolation: isolate;
+      background: #1c1816;
+      box-shadow: 0 28px 56px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .ar-stage::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 96px;
+      z-index: 5;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(15, 11, 9, 0) 0%, #0f0b09 100%);
+    }
+    .ar-chrome {
+      height: 44px;
+      background: #2a2420;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 16px;
+      position: relative;
+      z-index: 3;
+    }
+    .ar-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #5a5048;
+    }
+    .ar-dot:nth-child(1) {
+      background: #e8796a;
+    }
+    .ar-dot:nth-child(2) {
+      background: #e6b35a;
+    }
+    .ar-dot:nth-child(3) {
+      background: #6fbf7a;
+    }
+    .ar-url {
+      margin-left: 14px;
+      flex: 1;
+      height: 26px;
+      border-radius: 8px;
+      background: #161210;
+      color: #f2994a;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+    }
+    .ar-screen {
+      position: absolute;
+      inset: 44px 0 0 0;
+      width: 100%;
+      height: calc(100% - 44px);
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #1c1816;
+    }
+    .ar-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="after-reveal-portrait"
+    data-width="1080"
+    data-height="1920"
+    data-duration="7"
+    data-layout-allow-overflow
+  >
+    <div id="ar-bg" class="clip ar-bg" data-start="0" data-duration="7" data-track-index="0"></div>
+    <div id="ar-copy" class="clip ar-copy" data-start="0" data-duration="7" data-track-index="2">
+      <div class="ar-inner" id="ar-copy-inner">
+        <div class="ar-kicker">Nachher</div>
+        <div class="ar-title">Komplett modernisiert.</div>
+        <div class="ar-line">Klarer Fokus, starke Typografie, Programm als Bühne — gebaut mit Funity.</div>
+      </div>
+    </div>
+    <div id="ar-stage" class="ar-stage">
+      <div class="ar-chrome">
+        <span class="ar-dot"></span>
+        <span class="ar-dot"></span>
+        <span class="ar-dot"></span>
+        <div class="ar-url">kultur10.de — nachher</div>
+      </div>
+      <video
+        id="ar-video"
+        class="clip ar-screen"
+        src="assets/video/after-scroll.mp4"
+        muted
+        playsinline
+        data-start="0"
+        data-duration="7"
+        data-track-index="1"
+      ></video>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#ar-stage", { opacity: 0, y: 28, scale: 0.97 });
+    gsap.set("#ar-copy-inner", { opacity: 0, y: 18 });
+    tl.to("#ar-copy-inner", { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+    tl.to("#ar-stage", { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power3.out" }, 0.28);
+    window.__timelines["after-reveal-portrait"] = tl;
+  </script>
+</template>

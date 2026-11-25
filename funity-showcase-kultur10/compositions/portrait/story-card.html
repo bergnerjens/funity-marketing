@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .sc-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 90% 58% at 50% 46%, rgba(242, 153, 74, 0.22), transparent 72%),
+        linear-gradient(180deg, #1a120f 0%, #14100e 55%, #0f0b09 100%);
+    }
+    .sc-kicker {
+      position: absolute;
+      left: 40px;
+      right: 40px;
+      top: 680px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 28px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #f2994a;
+    }
+    .sc-title {
+      position: absolute;
+      left: 40px;
+      right: 40px;
+      top: 780px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 120px;
+      letter-spacing: -0.04em;
+      line-height: 1;
+    }
+    .sc-sub {
+      position: absolute;
+      left: 56px;
+      right: 56px;
+      top: 960px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.88);
+      letter-spacing: -0.01em;
+    }
+    .sc-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="story-card-portrait"
+    data-width="1080"
+    data-height="1920"
+    data-duration="3.2"
+    data-layout-allow-overflow
+  >
+    <div id="sc-wash" class="clip sc-wash" data-start="0" data-duration="3.2" data-track-index="0"></div>
+    <div id="sc-kicker" class="clip sc-kicker" data-start="0" data-duration="3.2" data-track-index="1">
+      <div class="sc-inner" id="sc-kicker-inner">Showcase Story</div>
+    </div>
+    <div id="sc-title" class="clip sc-title" data-start="0" data-duration="3.2" data-track-index="2">
+      <div class="sc-inner" id="sc-title-inner">Kultur10</div>
+    </div>
+    <div id="sc-sub" class="clip sc-sub" data-start="0" data-duration="3.2" data-track-index="3">
+      <div class="sc-inner" id="sc-sub-inner">Veranstalter für Baar-Ebenhausen · komplett neu gedacht</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#sc-wash", { opacity: 0 });
+    gsap.set("#sc-kicker-inner", { opacity: 0, y: 14 });
+    gsap.set("#sc-title-inner", { opacity: 0, y: 22, scale: 0.94 });
+    gsap.set("#sc-sub-inner", { opacity: 0, y: 14 });
+    tl.to("#sc-wash", { opacity: 1, duration: 0.45, ease: "power2.out" }, 0);
+    tl.to("#sc-kicker-inner", { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.15);
+    tl.to(
+      "#sc-title-inner",
+      { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: "back.out(1.35)" },
+      0.35,
+    );
+    tl.to("#sc-sub-inner", { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.7);
+    window.__timelines["story-card-portrait"] = tl;
+  </script>
+</template>

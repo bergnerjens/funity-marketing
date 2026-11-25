@@ -4,5 +4,13 @@
 *.mov
 *.mkv
 
+# Source-Assets (z. B. Scroll-Captures) gehören ins Repo.
+!**/assets/**/*.mp4
+!**/assets/**/*.webm
+!**/assets/**/*.mov
+!**/assets/**/*.mkv
+
 # Render-Zwischenergebnisse und lokale Tool-Umgebungen (u. a. Whisper/PyTorch).
 .cache/
+.hf-home/
+**/node_modules/

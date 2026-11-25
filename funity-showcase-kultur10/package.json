@@ -1,0 +1,13 @@
+{
+  "name": "funity-showcase-kultur10",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.9.85 preview",
+    "dev:portrait": "npx --yes hyperframes@0.9.85 preview -c index-portrait.html",
+    "check": "npx --yes hyperframes@0.9.85 check",
+    "render": "npx --yes hyperframes@0.9.85 render",
+    "render:portrait": "npx --yes hyperframes@0.9.85 render -c index-portrait.html",
+    "publish": "npx --yes hyperframes@0.9.85 publish"
+  }
+}

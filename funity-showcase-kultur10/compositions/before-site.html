@@ -1,0 +1,156 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #14100e;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .bf-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 65% 50% at 38% 40%, rgba(242, 153, 74, 0.1), transparent 62%),
+        linear-gradient(180deg, #1a120f 0%, #0f0b09 100%);
+    }
+    .bf-browser {
+      position: absolute;
+      left: 90px;
+      top: 100px;
+      width: 1180px;
+      height: 780px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #1c1816;
+      box-shadow: 0 32px 64px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .bf-chrome {
+      height: 44px;
+      background: #2a2420;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 16px;
+    }
+    .bf-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #5a5048;
+    }
+    .bf-dot:nth-child(1) {
+      background: #e8796a;
+    }
+    .bf-dot:nth-child(2) {
+      background: #e6b35a;
+    }
+    .bf-dot:nth-child(3) {
+      background: #6fbf7a;
+    }
+    .bf-url {
+      margin-left: 14px;
+      flex: 1;
+      height: 26px;
+      border-radius: 8px;
+      background: #161210;
+      color: rgba(247, 241, 232, 0.55);
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+    }
+    .bf-screen {
+      /* Override .clip full-frame so the video stays under the chrome */
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 44px;
+      bottom: 0;
+      width: 100%;
+      height: auto;
+      inset: auto;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #111;
+      filter: saturate(0.82) contrast(0.95);
+    }
+    .bf-copy {
+      position: absolute;
+      right: 90px;
+      top: 300px;
+      width: 520px;
+    }
+    .bf-kicker {
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(247, 241, 232, 0.55);
+      margin-bottom: 18px;
+    }
+    .bf-title {
+      font-weight: 800;
+      font-size: 52px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 22px;
+    }
+    .bf-line {
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .bf-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="before-site"
+    data-width="1920"
+    data-height="1080"
+    data-duration="5.2"
+    data-layout-allow-overflow
+  >
+    <div id="bf-bg" class="clip bf-bg" data-start="0" data-duration="5.2" data-track-index="0"></div>
+    <div id="bf-browser" class="bf-browser">
+      <div class="bf-chrome">
+        <span class="bf-dot"></span>
+        <span class="bf-dot"></span>
+        <span class="bf-dot"></span>
+        <div class="bf-url">kultur10.de — vorher</div>
+      </div>
+      <video
+        id="bf-video"
+        class="clip bf-screen"
+        src="assets/video/before-scroll.mp4"
+        muted
+        playsinline
+        data-start="0"
+        data-duration="5.2"
+        data-track-index="1"
+      ></video>
+    </div>
+    <div id="bf-copy" class="clip bf-copy" data-start="0" data-duration="5.2" data-track-index="2">
+      <div class="bf-inner" id="bf-copy-inner">
+        <div class="bf-kicker">Vorher</div>
+        <div class="bf-title">Gewachsene WordPress-Struktur.</div>
+        <div class="bf-line">Funktional — aber nicht mehr die Bühne, die Kultur10 verdient.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#bf-browser", { opacity: 0, y: 28, scale: 0.97 });
+    gsap.set("#bf-copy-inner", { opacity: 0, y: 20 });
+    tl.to("#bf-browser", { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "power3.out" }, 0.08);
+    tl.to("#bf-copy-inner", { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.4);
+    window.__timelines["before-site"] = tl;
+  </script>
+</template>

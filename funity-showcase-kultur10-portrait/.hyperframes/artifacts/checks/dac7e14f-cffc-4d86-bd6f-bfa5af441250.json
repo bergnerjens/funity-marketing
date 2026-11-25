@@ -1,0 +1,837 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/compositions/portrait/context.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 5 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/compositions/portrait/cta.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/compositions/portrait/editorial.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/michael/Documents/ppWorkspace/funity-marketing/funity-showcase-kultur10-portrait/compositions/portrait/story-card.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 11
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 12,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#sc-sub-inner",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 214.72,
+          "y": 942,
+          "width": 650.56,
+          "height": 30
+        },
+        "time": 6.667,
+        "rect": {
+          "left": 214.72,
+          "top": 942,
+          "right": 865.28,
+          "bottom": 972,
+          "width": 650.56,
+          "height": 30
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Veranstalter für Baar-Ebenhausen · komplett neu ",
+        "message": "<div> \"Veranstalter für Baar-Ebenhausen · komplett neu \" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.667,
+        "lastSeen": 6.667,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.667
+        ]
+      },
+      {
+        "selector": "div.bf-kicker",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 180,
+          "width": 99.97,
+          "height": 22
+        },
+        "time": 11.111,
+        "rect": {
+          "left": 56,
+          "top": 180,
+          "right": 155.97,
+          "bottom": 202,
+          "width": 99.97,
+          "height": 22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Vorher",
+        "message": "<div> \"Vorher\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.111,
+        "lastSeen": 11.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.111
+        ]
+      },
+      {
+        "selector": "div.bf-title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 218,
+          "width": 668.72,
+          "height": 49
+        },
+        "time": 11.111,
+        "rect": {
+          "left": 56,
+          "top": 218,
+          "right": 724.72,
+          "bottom": 267,
+          "width": 668.72,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Gewachsene WordPress-Struktur.",
+        "message": "<div> \"Gewachsene WordPress-Struktur.\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.111,
+        "lastSeen": 11.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.111
+        ]
+      },
+      {
+        "selector": "div.bf-line",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 286.52,
+          "width": 669.72,
+          "height": 27
+        },
+        "time": 11.111,
+        "rect": {
+          "left": 56,
+          "top": 286.52,
+          "right": 725.72,
+          "bottom": 313.52,
+          "width": 669.72,
+          "height": 27
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Funktional — aber nicht mehr die Bühne, die Kult",
+        "message": "<div> \"Funktional — aber nicht mehr die Bühne, die Kult\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.111,
+        "lastSeen": 11.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          11.111
+        ]
+      },
+      {
+        "selector": "div.ar-kicker",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 180,
+          "width": 116.81,
+          "height": 22
+        },
+        "time": 15.556,
+        "rect": {
+          "left": 56,
+          "top": 180,
+          "right": 172.81,
+          "bottom": 202,
+          "width": 116.81,
+          "height": 22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Nachher",
+        "message": "<div> \"Nachher\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.556,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          15.556,
+          20
+        ]
+      },
+      {
+        "selector": "div.ar-title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 218,
+          "width": 452.58,
+          "height": 49
+        },
+        "time": 15.556,
+        "rect": {
+          "left": 56,
+          "top": 218,
+          "right": 508.58,
+          "bottom": 267,
+          "width": 452.58,
+          "height": 49
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Komplett modernisiert.",
+        "message": "<div> \"Komplett modernisiert.\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.556,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          15.556,
+          20
+        ]
+      },
+      {
+        "selector": "div.ar-line",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 286.52,
+          "width": 798.13,
+          "height": 27
+        },
+        "time": 15.556,
+        "rect": {
+          "left": 56,
+          "top": 286.52,
+          "right": 854.13,
+          "bottom": 313.52,
+          "width": 798.13,
+          "height": 27
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Klarer Fokus, starke Typografie, Programm als Bü",
+        "message": "<div> \"Klarer Fokus, starke Typografie, Programm als Bü\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.556,
+        "lastSeen": 20,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          15.556,
+          20
+        ]
+      },
+      {
+        "selector": "div.al-kicker",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 180,
+          "width": 140.31,
+          "height": 22
+        },
+        "time": 24.444,
+        "rect": {
+          "left": 56,
+          "top": 180,
+          "right": 196.31,
+          "bottom": 202,
+          "width": 140.31,
+          "height": 22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Programm",
+        "message": "<div> \"Programm\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.444,
+        "lastSeen": 24.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.444
+        ]
+      },
+      {
+        "selector": "div.al-title",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 218,
+          "width": 609,
+          "height": 47
+        },
+        "time": 24.444,
+        "rect": {
+          "left": 56,
+          "top": 218,
+          "right": 665,
+          "bottom": 265,
+          "width": 609,
+          "height": 47
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Termine, klar und durchsuchbar.",
+        "message": "<div> \"Termine, klar und durchsuchbar.\" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.444,
+        "lastSeen": 24.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.444
+        ]
+      },
+      {
+        "selector": "div.al-line",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 56,
+          "y": 282.36,
+          "width": 425.59,
+          "height": 27
+        },
+        "time": 24.444,
+        "rect": {
+          "left": 56,
+          "top": 282.36,
+          "right": 481.59,
+          "bottom": 309.36,
+          "width": 425.59,
+          "height": 27
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Karten, Orte und Inhalte auf einen Blick.",
+        "message": "<div> \"Karten, Orte und Inhalte auf einen Blick.\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.444,
+        "lastSeen": 24.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.444
+        ]
+      },
+      {
+        "selector": "#cta-line-inner",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 104.7,
+          "y": 863,
+          "width": 870.6,
+          "height": 68.8
+        },
+        "time": 37.778,
+        "rect": {
+          "left": 104.7,
+          "top": 863,
+          "right": 975.3,
+          "bottom": 931.8,
+          "width": 870.6,
+          "height": 68.8
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Website modernisiert. Redaktion neu gedacht. Fer",
+        "message": "<div> \"Website modernisiert. Redaktion neu gedacht. Fer\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 37.778,
+        "lastSeen": 37.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          37.778
+        ]
+      },
+      {
+        "selector": "#cta-note-inner",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 286.88,
+          "y": 1162,
+          "width": 506.25,
+          "height": 25
+        },
+        "time": 37.778,
+        "rect": {
+          "left": 286.88,
+          "top": 1162,
+          "right": 793.13,
+          "bottom": 1187,
+          "width": 506.25,
+          "height": 25
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Digitalisierungspartner für KMU & Vereine in Bay",
+        "message": "<div> \"Digitalisierungspartner für KMU & Vereine in Bay\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 37.778,
+        "lastSeen": 37.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          37.778
+        ]
+      }
+    ],
+    "duration": 40,
+    "samples": [
+      2.222,
+      6.667,
+      11.111,
+      15.556,
+      20,
+      24.444,
+      28.889,
+      33.333,
+      37.778
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 12,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.222,
+      11.111,
+      20,
+      28.889,
+      37.778
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Funity hat Kultur10 nicht nur repariert — sondern Website...\" (12 words) is on screen 2.40 s (±0.01 s), under its 3.07 s floor: hold it about 0.5 s + 0.3 s a word (4.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Funity hat Kultur10 nicht nur repariert — sondern Website und Redaktion neu aufgesetzt.",
+        "selector": "#cx-line-inner",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 64,
+          "y": 929.59,
+          "width": 889.81,
+          "height": 66.38999999999999
+        },
+        "time": 7.602,
+        "words": 12,
+        "seconds": 2.398,
+        "floorSeconds": 3.075,
+        "measured": [
+          {
+            "time": 7.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.625,
+            "opacity": 0.63,
+            "heightPx": 66
+          },
+          {
+            "time": 7.75,
+            "opacity": 0.95,
+            "heightPx": 66
+          },
+          {
+            "time": 7.875,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 8,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 9.5,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 9.625,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 9.75,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 9.875,
+            "opacity": 1,
+            "heightPx": 66
+          },
+          {
+            "time": 10,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.25,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 19 text elements stay under it for 0.5 s or more, the smallest \"kultur10.de — vorher\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "kultur10.de — vorher",
+        "selector": "div.bf-url",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 142.84,
+          "y": 556.26,
+          "width": 128.84,
+          "height": 15.77
+        },
+        "time": 10.375,
+        "times": [
+          4.25,
+          4.875,
+          7,
+          7.625,
+          10.25,
+          10.25,
+          10.375,
+          14.75,
+          14.75,
+          15,
+          20.75,
+          20.75,
+          21,
+          25,
+          25.625,
+          25.875,
+          26,
+          29,
+          35
+        ],
+        "fontPx": 13.8,
+        "floorPx": 28,
+        "seconds": 4.125,
+        "elements": [
+          {
+            "selector": "div.bf-url",
+            "text": "kultur10.de — vorher",
+            "fontPx": 13.8,
+            "time": 10.375,
+            "seconds": 4.125
+          },
+          {
+            "selector": "div.ar-url",
+            "text": "kultur10.de — nachher",
+            "fontPx": 13.91,
+            "time": 15,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.al-url",
+            "text": "/veranstaltungen",
+            "fontPx": 13.91,
+            "time": 21,
+            "seconds": 3.875
+          },
+          {
+            "selector": "div.bf-kicker",
+            "text": "Vorher",
+            "fontPx": 20,
+            "time": 10.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.ar-kicker",
+            "text": "Nachher",
+            "fontPx": 20,
+            "time": 14.75,
+            "seconds": 5.75
+          },
+          {
+            "selector": "div.al-kicker",
+            "text": "Programm",
+            "fontPx": 20,
+            "time": 20.75,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#sc-kicker-inner",
+            "text": "Showcase Story",
+            "fontPx": 22,
+            "time": 4.25,
+            "seconds": 2.625
+          },
+          {
+            "selector": "#cx-kicker-inner",
+            "text": "Ausgangslage",
+            "fontPx": 22,
+            "time": 7,
+            "seconds": 3
+          },
+          {
+            "selector": "#ed-kicker-inner",
+            "text": "Dazu neu",
+            "fontPx": 22,
+            "time": 25,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#why-kicker-inner",
+            "text": "Was Funity geliefert hat",
+            "fontPx": 22,
+            "time": 29,
+            "seconds": 4.5
+          },
+          {
+            "selector": "#cta-note-inner",
+            "text": "Digitalisierungspartner für KMU & Vereine in Bayern",
+            "fontPx": 22,
+            "time": 35,
+            "seconds": 5
+          },
+          {
+            "selector": "div.bf-line",
+            "text": "Funktional — aber nicht mehr die Bühne, die Kultur10 verdient.",
+            "fontPx": 24,
+            "time": 10.25,
+            "seconds": 4.25
+          },
+          {
+            "selector": "div.ar-line",
+            "text": "Klarer Fokus, starke Typografie, Programm als Bühne — gebaut mit Funity.",
+            "fontPx": 24,
+            "time": 14.75,
+            "seconds": 5.75
+          },
+          {
+            "selector": "div.al-line",
+            "text": "Karten, Orte und Inhalte auf einen Blick.",
+            "fontPx": 24,
+            "time": 20.75,
+            "seconds": 4.125
+          },
+          {
+            "selector": "#ed-card-1 > p:nth-of-type(1)",
+            "text": "Events, Texte und Medien zentral pflegen — ohne Theme-Chaos.",
+            "fontPx": 24,
+            "time": 25.625,
+            "seconds": 3.25
+          },
+          {
+            "selector": "#ed-card-2 > p:nth-of-type(1)",
+            "text": "Login-geschützt fürs Team. Klarer Workflow statt WordPress-Patchwork.",
+            "fontPx": 24,
+            "time": 25.875,
+            "seconds": 3
+          },
+          {
+            "selector": "#ed-card-3 > p:nth-of-type(1)",
+            "text": "Was die Redaktion pflegt, erscheint modern auf der Website.",
+            "fontPx": 24,
+            "time": 26,
+            "seconds": 2.875
+          },
+          {
+            "selector": "#sc-sub-inner",
+            "text": "Veranstalter für Baar-Ebenhausen · komplett neu gedacht",
+            "fontPx": 26,
+            "time": 4.875,
+            "seconds": 2
+          },
+          {
+            "selector": "#cx-line-inner",
+            "text": "Funity hat Kultur10 nicht nur repariert — sondern Website und Redaktion neu aufgesetzt.",
+            "fontPx": 26,
+            "time": 7.625,
+            "seconds": 2.375
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 320
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

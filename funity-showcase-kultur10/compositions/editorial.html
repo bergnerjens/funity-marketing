@@ -1,0 +1,110 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #120e0c;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .ed-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 70% 55% at 70% 40%, rgba(79, 110, 247, 0.16), transparent 62%),
+        radial-gradient(ellipse 50% 45% at 20% 60%, rgba(242, 153, 74, 0.12), transparent 60%),
+        linear-gradient(180deg, #1a120f 0%, #0c0908 100%);
+    }
+    .ed-kicker {
+      position: absolute;
+      left: 140px;
+      top: 240px;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #4f6ef7;
+    }
+    .ed-title {
+      position: absolute;
+      left: 140px;
+      top: 320px;
+      width: 1400px;
+      font-weight: 800;
+      font-size: 64px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+    .ed-cards {
+      position: absolute;
+      left: 140px;
+      top: 560px;
+      display: flex;
+      gap: 28px;
+    }
+    .ed-card {
+      width: 500px;
+      padding: 34px 32px;
+      border-radius: 18px;
+      background: rgba(247, 241, 232, 0.06);
+      border: 1px solid rgba(247, 241, 232, 0.12);
+    }
+    .ed-card h3 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    .ed-card p {
+      font-size: 24px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.78);
+      font-weight: 500;
+    }
+    .ed-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="editorial"
+    data-width="1920"
+    data-height="1080"
+    data-duration="5"
+    data-layout-allow-overflow
+  >
+    <div id="ed-wash" class="clip ed-wash" data-start="0" data-duration="5" data-track-index="0"></div>
+    <div id="ed-kicker" class="clip ed-kicker" data-start="0" data-duration="5" data-track-index="1">
+      <div class="ed-inner" id="ed-kicker-inner">Dazu neu</div>
+    </div>
+    <div id="ed-title" class="clip ed-title" data-start="0" data-duration="5" data-track-index="2">
+      <div class="ed-inner" id="ed-title-inner">Ein völlig neues Redaktionserlebnis.</div>
+    </div>
+    <div id="ed-cards" class="clip ed-cards" data-start="0" data-duration="5" data-track-index="3">
+      <div class="ed-card ed-inner" id="ed-card-1">
+        <h3>Inhalte steuern</h3>
+        <p>Events, Texte und Medien zentral pflegen — ohne Theme-Chaos.</p>
+      </div>
+      <div class="ed-card ed-inner" id="ed-card-2">
+        <h3>Sicher arbeiten</h3>
+        <p>Login-geschützt fürs Team. Klarer Workflow statt WordPress-Patchwork.</p>
+      </div>
+      <div class="ed-card ed-inner" id="ed-card-3">
+        <h3>Sofort live</h3>
+        <p>Was die Redaktion pflegt, erscheint modern auf der Website.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set(["#ed-kicker-inner", "#ed-title-inner"], { opacity: 0, y: 16 });
+    gsap.set(["#ed-card-1", "#ed-card-2", "#ed-card-3"], { opacity: 0, y: 24 });
+    tl.to("#ed-kicker-inner", { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.to("#ed-title-inner", { opacity: 1, y: 0, duration: 0.55, ease: "power3.out" }, 0.28);
+    tl.to("#ed-card-1", { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.7);
+    tl.to("#ed-card-2", { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0.9);
+    tl.to("#ed-card-3", { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 1.1);
+    window.__timelines["editorial"] = tl;
+  </script>
+</template>

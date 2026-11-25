@@ -1,0 +1,155 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #14100e;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .al-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 65% 50% at 55% 42%, rgba(242, 153, 74, 0.12), transparent 62%),
+        linear-gradient(180deg, #1a120f 0%, #0f0b09 100%);
+    }
+    .al-browser {
+      position: absolute;
+      left: 420px;
+      top: 90px;
+      width: 1320px;
+      height: 820px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #1c1816;
+      box-shadow: 0 32px 64px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .al-chrome {
+      height: 44px;
+      background: #2a2420;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 16px;
+    }
+    .al-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #5a5048;
+    }
+    .al-dot:nth-child(1) {
+      background: #e8796a;
+    }
+    .al-dot:nth-child(2) {
+      background: #e6b35a;
+    }
+    .al-dot:nth-child(3) {
+      background: #6fbf7a;
+    }
+    .al-url {
+      margin-left: 14px;
+      flex: 1;
+      height: 26px;
+      border-radius: 8px;
+      background: #161210;
+      color: rgba(247, 241, 232, 0.55);
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+    }
+    .al-screen {
+      /* Override .clip full-frame so the video stays under the chrome */
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 44px;
+      bottom: 0;
+      width: 100%;
+      height: auto;
+      inset: auto;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      background: #f5f2e8;
+    }
+    .al-copy {
+      position: absolute;
+      left: 90px;
+      top: 320px;
+      width: 300px;
+    }
+    .al-kicker {
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #f2994a;
+      margin-bottom: 18px;
+    }
+    .al-title {
+      font-weight: 800;
+      font-size: 48px;
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+    .al-line {
+      font-weight: 500;
+      font-size: 26px;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.82);
+    }
+    .al-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="after-listing"
+    data-width="1920"
+    data-height="1080"
+    data-duration="5.2"
+    data-layout-allow-overflow
+  >
+    <div id="al-bg" class="clip al-bg" data-start="0" data-duration="5.2" data-track-index="0"></div>
+    <div id="al-copy" class="clip al-copy" data-start="0" data-duration="5.2" data-track-index="1">
+      <div class="al-inner" id="al-copy-inner">
+        <div class="al-kicker">Programm</div>
+        <div class="al-title">Termine, klar und durchsuchbar.</div>
+        <div class="al-line">Karten, Orte und Inhalte auf einen Blick.</div>
+      </div>
+    </div>
+    <div id="al-browser" class="al-browser">
+      <div class="al-chrome">
+        <span class="al-dot"></span>
+        <span class="al-dot"></span>
+        <span class="al-dot"></span>
+        <div class="al-url">/veranstaltungen</div>
+      </div>
+      <video
+        id="al-video"
+        class="clip al-screen"
+        src="assets/video/after-listing-scroll.mp4"
+        muted
+        playsinline
+        data-start="0"
+        data-duration="5.2"
+        data-track-index="2"
+      ></video>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#al-browser", { opacity: 0, x: 36, scale: 0.97 });
+    gsap.set("#al-copy-inner", { opacity: 0, y: 18 });
+    tl.to("#al-copy-inner", { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.12);
+    tl.to("#al-browser", { opacity: 1, x: 0, scale: 1, duration: 0.7, ease: "power3.out" }, 0.25);
+    window.__timelines["after-listing"] = tl;
+  </script>
+</template>

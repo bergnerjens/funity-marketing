@@ -1,0 +1,175 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a120f;
+      font-family: Outfit, sans-serif;
+      color: #f7f1e8;
+    }
+    .cta-wash {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 90% 55% at 50% 42%, rgba(242, 153, 74, 0.18), transparent 72%),
+        radial-gradient(ellipse 70% 40% at 50% 62%, rgba(79, 110, 247, 0.1), transparent 70%),
+        linear-gradient(180deg, #1a120f 0%, #14100e 55%, #0f0b09 100%);
+    }
+    .cta-love {
+      position: absolute;
+      left: 40px;
+      right: 40px;
+      top: 640px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 58px;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .cta-love .heart {
+      color: #f2994a;
+      font-size: 64px;
+      display: inline-block;
+      transform-origin: center;
+    }
+    .cta-love .brand-a {
+      color: #f7f1e8;
+    }
+    .cta-love .brand-b {
+      color: #f2994a;
+    }
+    .cta-line {
+      position: absolute;
+      left: 48px;
+      right: 48px;
+      top: 860px;
+      text-align: center;
+      font-weight: 700;
+      font-size: 34px;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      color: rgba(247, 241, 232, 0.94);
+    }
+    .cta-urls {
+      position: absolute;
+      left: 40px;
+      right: 40px;
+      top: 1080px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 40px;
+      color: #f2994a;
+      letter-spacing: -0.02em;
+    }
+    .cta-note {
+      position: absolute;
+      left: 48px;
+      right: 48px;
+      top: 1220px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 26px;
+      line-height: 1.4;
+      color: rgba(247, 241, 232, 0.7);
+    }
+    .cta-inner {
+      opacity: 0;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="cta-portrait"
+    data-width="1080"
+    data-height="1920"
+    data-duration="6.5"
+    data-layout-allow-overflow
+  >
+    <div id="cta-wash" class="clip cta-wash" data-start="0" data-duration="6.5" data-track-index="0"></div>
+    <div
+      id="cta-love"
+      class="clip cta-love"
+      data-start="0"
+      data-duration="6.5"
+      data-track-index="1"
+      data-layout-allow-caption-zone
+    >
+      <div class="cta-inner" id="cta-love-inner">
+        <span class="brand-a">Funity loves</span>
+        <span class="heart" id="cta-heart">♥</span>
+        <span class="brand-b">Kultur10</span>
+      </div>
+    </div>
+    <div
+      id="cta-line"
+      class="clip cta-line"
+      data-start="0"
+      data-duration="6.5"
+      data-track-index="2"
+      data-layout-allow-caption-zone
+    >
+      <div class="cta-inner" id="cta-line-inner">
+        Website modernisiert. Redaktion neu gedacht. Fertig für die nächste Saison.
+      </div>
+    </div>
+    <div
+      id="cta-urls"
+      class="clip cta-urls"
+      data-start="0"
+      data-duration="6.5"
+      data-track-index="2"
+      data-layout-allow-caption-zone
+    >
+      <div class="cta-inner" id="cta-urls-inner">kultur10.de · funity.io</div>
+    </div>
+    <div id="cta-note" class="clip cta-note" data-start="0" data-duration="6.5" data-track-index="2">
+      <div class="cta-inner" id="cta-note-inner">
+        Digitalisierungspartner für KMU &amp; Vereine in Bayern
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#cta-heart", { scale: 0.6 });
+    tl.fromTo(
+      "#cta-love-inner",
+      { opacity: 0, y: 22, scale: 0.96 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.65, ease: "power3.out" },
+      0.15,
+    );
+    tl.to(
+      "#cta-heart",
+      { scale: 1.18, duration: 0.35, ease: "back.out(2.4)" },
+      0.45,
+    );
+    tl.to(
+      "#cta-heart",
+      { scale: 1, duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 3 },
+      0.85,
+    );
+    tl.fromTo(
+      "#cta-line-inner",
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0.85,
+    );
+    tl.fromTo(
+      "#cta-urls-inner",
+      { opacity: 0, y: 14 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      1.15,
+    );
+    tl.fromTo(
+      "#cta-note-inner",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.35, ease: "power2.out" },
+      1.4,
+    );
+    window.__timelines["cta-portrait"] = tl;
+  </script>
+</template>

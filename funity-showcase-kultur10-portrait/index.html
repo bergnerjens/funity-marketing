@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #1a120f;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--ground);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main-portrait"
+      data-start="0"
+      data-duration="40"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div
+        id="funity-opener-portrait"
+        class="clip"
+        data-composition-id="funity-opener-portrait"
+        data-composition-src="compositions/portrait/funity-opener.html"
+        data-start="0"
+        data-duration="4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="story-card-portrait"
+        class="clip"
+        data-composition-id="story-card-portrait"
+        data-composition-src="compositions/portrait/story-card.html"
+        data-start="4"
+        data-duration="2.8"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="context-portrait"
+        class="clip"
+        data-composition-id="context-portrait"
+        data-composition-src="compositions/portrait/context.html"
+        data-start="6.8"
+        data-duration="3.2"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="before-site-portrait"
+        class="clip"
+        data-composition-id="before-site-portrait"
+        data-composition-src="compositions/portrait/before-site.html"
+        data-start="10"
+        data-duration="4.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="after-reveal-portrait"
+        class="clip"
+        data-composition-id="after-reveal-portrait"
+        data-composition-src="compositions/portrait/after-reveal.html"
+        data-start="14.5"
+        data-duration="6"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="after-listing-portrait"
+        class="clip"
+        data-composition-id="after-listing-portrait"
+        data-composition-src="compositions/portrait/after-listing.html"
+        data-start="20.5"
+        data-duration="4.3"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="editorial-portrait"
+        class="clip"
+        data-composition-id="editorial-portrait"
+        data-composition-src="compositions/portrait/editorial.html"
+        data-start="24.8"
+        data-duration="4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="why-summary-portrait"
+        class="clip"
+        data-composition-id="why-summary-portrait"
+        data-composition-src="compositions/portrait/why-summary.html"
+        data-start="28.8"
+        data-duration="4.7"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+      <div
+        id="cta-portrait"
+        class="clip"
+        data-composition-id="cta-portrait"
+        data-composition-src="compositions/portrait/cta.html"
+        data-start="33.5"
+        data-duration="6.5"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1080"
+        data-height="1920"
+      ></div>
+
+      <audio
+        id="bed"
+        class="clip"
+        src="assets/audio/bed.mp3"
+        data-start="0"
+        data-duration="40"
+        data-track-index="1"
+        data-track-kind="audio"
+      ></audio>
+    </div>
+    <script>
+      window.__timelines["main-portrait"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
